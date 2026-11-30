@@ -57,13 +57,13 @@ const how = id =>
       "Pads light up one after the other. Repeat the order. Each level adds a pad, and one wrong pad ends the run."
     ),
     chimp: t(
-      "Numbers are scattered on the board. Touch them in order from 1: once you touch the 1, the others are hidden. Three strikes end the run."
+      "Numbers are scattered on the board. You have 5 seconds to remember where they are: then, or as soon as you touch the 1, they are hidden. Touch them in order from 1. Three strikes end the run."
     ),
     aim: t(
       "A target appears; hit it and the next one appears somewhere else. Thirty targets. A click next to the target adds 150 ms to it."
     ),
     tracking: t(
-      "Some balls light up, then all of them look the same and move. When they stop, touch the ones that were lit. Each level adds a ball; three lives."
+      "Some balls light up, then all of them look the same and move. When they stop, touch the ones that were lit. Each level adds a ball to follow and more balls on the field; three lives."
     ),
     discern: t(
       "Units appear for one second. Hit the red ones (enemies) and leave the blue ones (allies) alone. Thirty units."

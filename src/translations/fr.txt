@@ -2974,3 +2974,5 @@
 3141|Trop d'essais sur ce compte. Réessayez plus tard.
 3139|Trop d'essais sur ce compte. Vous pourrez réessayer à {time}.
 3140|Trop d'essais sur ce compte. Vous pourrez réessayer le {date}.
+3142|Des chiffres sont éparpillés sur le plateau. Tu as 5 secondes pour retenir où ils sont : ensuite, ou dès que tu touches le 1, ils sont cachés. Touche-les dans l'ordre à partir de 1. Trois erreurs mettent fin à la partie.
+3143|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touche celles qui étaient allumées. Chaque niveau ajoute une balle à suivre et plus de balles sur le terrain ; trois vies.

@@ -6,6 +6,7 @@ import { describe, test } from "node:test";
 import {
   AIM_SIZE,
   CHIMP_COLUMNS,
+  CHIMP_MEMORY_MS,
   CHIMP_ROWS,
   DISCERN_ALLY,
   DISCERN_SHOWN,
@@ -27,6 +28,7 @@ import {
   stepBalls,
   targetSpot,
   timingOffset,
+  trackingBalls,
   trackingSpeed
 } from "./logic.js";
 import { filesUnder } from "../../../../testing/sources.js";
@@ -88,6 +90,10 @@ describe("the chimp test", () => {
       assert.equal(new Set(cells).size, count, "no two numbers on one cell");
       assert.ok(cells.every(cell => cell >= 0 && cell < CHIMP_COLUMNS * CHIMP_ROWS));
     }
+  });
+
+  test("the numbers stay in sight 5 seconds at most (owner, 2026-11-30)", () => {
+    assert.equal(CHIMP_MEMORY_MS, 5000);
   });
 });
 
@@ -156,6 +162,10 @@ describe("tracking", () => {
     const targets = pickTargets(10, 4, seeded(2));
     assert.equal(targets.size, 4);
     assert.ok([...targets].every(index => index >= 0 && index < 10));
+  });
+
+  test("10 balls for 3 to follow, and the same 10/3 for every level up to 27 balls (owner, 2026-11-30)", () => {
+    assert.deepEqual([3, 4, 5, 6, 7, 8].map(trackingBalls), [10, 13, 17, 20, 23, 27]);
   });
 });
 

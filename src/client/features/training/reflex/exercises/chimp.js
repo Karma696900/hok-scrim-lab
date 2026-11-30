@@ -1,8 +1,15 @@
-// The chimp test: numbers are scattered on a board. Touch them in order; once you touch the 1, the
-// others are hidden and you must remember where they were. Three strikes. The score is the most
-// numbers you cleared on a board.
+// The chimp test: numbers are scattered on a board. Touch them in order; once you touch the 1, or
+// after 5 seconds, the others are hidden and you must remember where they were (the bar above runs
+// down the time left to look). Three strikes. The score is the most numbers you cleared on a board.
 import { t } from "../../../../app/browser-i18n.js";
-import { CHIMP_COLUMNS, CHIMP_ROWS, CHIMP_START, CHIMP_STRIKES, chimpBoard } from "../logic.js";
+import {
+  CHIMP_COLUMNS,
+  CHIMP_MEMORY_MS,
+  CHIMP_ROWS,
+  CHIMP_START,
+  CHIMP_STRIKES,
+  chimpBoard
+} from "../logic.js";
 import { createRun } from "./frame.js";
 import { noHud } from "../hud.js";
 
@@ -14,15 +21,37 @@ export function startChimp({ stage, finish, random, hud = noHud }) {
   let strikes = 0;
   let next = 1;
   let locked = false;
+  let dealt = 0; // boards dealt so far: a countdown only runs for the board it was started for
 
   stage.innerHTML = `<p class="rx-status" role="status" aria-live="polite"></p><div class="rx-chimp"></div>`;
   const status = stage.querySelector(".rx-status");
   const board = stage.querySelector(".rx-chimp");
 
+  /** Hides the numbers that are not touched yet; the time to look at them is over. */
+  function hide() {
+    board.classList.add("rx-hidden");
+    hud.progress(0);
+  }
+
+  /** The bar runs down the time left to look at this board; at the end the numbers are hidden. */
+  function countDown(which, start) {
+    const left = 1 - (performance.now() - start) / CHIMP_MEMORY_MS;
+    if (run.stopped || which !== dealt || board.classList.contains("rx-hidden")) {
+      return;
+    }
+    if (left <= 0) {
+      hide();
+      return;
+    }
+    hud.progress(left);
+    requestAnimationFrame(() => countDown(which, start));
+  }
+
   function deal() {
     const numbers = new Map(chimpBoard(count, random).map(entry => [entry.cell, entry.number]));
     next = 1;
     locked = false;
+    dealt += 1;
     board.classList.remove("rx-hidden");
     board.innerHTML = Array.from({ length: cells }, (_, cell) =>
       numbers.has(cell)
@@ -32,6 +61,8 @@ export function startChimp({ stage, finish, random, hud = noHud }) {
     status.textContent = t("Touch 1 to {count} in order", { count });
     hud.count(count, null, "hash");
     hud.lives(CHIMP_STRIKES - strikes, CHIMP_STRIKES);
+    hud.progress(1);
+    countDown(dealt, performance.now());
   }
 
   async function press(event) {
@@ -42,7 +73,7 @@ export function startChimp({ stage, finish, random, hud = noHud }) {
     if (Number(button.dataset.n) === next) {
       button.classList.add("done");
       if (next === 1) {
-        board.classList.add("rx-hidden");
+        hide();
       }
       next += 1;
       if (next > count) {

@@ -1,8 +1,8 @@
 // Tracking: some of the balls light up, then every ball looks the same and they all move. When they
-// stop, touch the ones that were lit. One more ball to follow at each level; three lives. The score
+// stop, touch the ones that were lit. One more ball to follow at each level, and more balls on the field
+// (10/3 for each one to follow); three lives. The score
 // is the most balls you followed without a mistake.
-import { t } from "../../../../app/browser-i18n.js";
-import { TRACKING_BALLS, TRACKING_LIVES, TRACKING_START } from "../logic.js";
+import { TRACKING_LIVES, TRACKING_START } from "../logic.js";
 import { createRun } from "./frame.js";
 import { noHud } from "../hud.js";
 import { bindTo } from "../../../../../shared/bind-to.js";
@@ -20,14 +20,10 @@ export function startTracking({ stage, finish, random, hud = noHud }) {
   game.lit = new Set();
   game.picked = new Set();
 
-  stage.innerHTML = `<p class="rx-status" role="status" aria-live="polite"></p><div class="rx-field">${Array.from(
-    { length: TRACKING_BALLS },
-    (_, index) =>
-      `<button type="button" class="rx-ball" data-ball="${index}" aria-label="${t("Ball {number}", { number: index + 1 })}"></button>`
-  ).join("")}</div>`;
+  stage.innerHTML = `<p class="rx-status" role="status" aria-live="polite"></p><div class="rx-field"></div>`;
   game.status = stage.querySelector(".rx-status");
   game.field = stage.querySelector(".rx-field");
-  game.nodes = [...game.field.querySelectorAll(".rx-ball")];
+  game.nodes = [];
 
   game.field.addEventListener("pointerdown", game.press, { signal: game.run.signal });
   game.field.addEventListener(

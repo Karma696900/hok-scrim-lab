@@ -2974,3 +2974,5 @@
 3141|Troppi tentativi su questo account. Riprova più tardi.
 3139|Troppi tentativi su questo account. Potrai riprovare alle {time}.
 3140|Troppi tentativi su questo account. Potrai riprovare {date}.
+3142|Dei numeri sono sparsi sul tabellone. Hai 5 secondi per ricordare dove sono: dopo, o appena tocchi l'1, vengono nascosti. Toccali in ordine partendo da 1. Tre errori chiudono la partita.
+3143|Alcune palline si illuminano, poi diventano tutte uguali e si muovono. Quando si fermano, tocca quelle che erano illuminate. Ogni livello aggiunge una pallina da seguire e più palline sul campo; tre vite.

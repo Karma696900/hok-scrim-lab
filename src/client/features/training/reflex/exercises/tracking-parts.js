@@ -1,11 +1,11 @@
-// tracking, small helpers: bounds, draw, move, round, and 2 more.
+// tracking, small helpers: bounds, draw, move, layBalls, round, and 2 more.
 import {
-  TRACKING_BALLS,
   TRACKING_LIVES,
   TRACKING_MAX,
   makeBalls,
   pickTargets,
   stepBalls,
+  trackingBalls,
   trackingSpeed
 } from "../logic.js";
 import { t } from "../../../../app/browser-i18n.js";
@@ -44,9 +44,24 @@ export function move(game, duration) {
   });
 }
 
+/** The buttons of the field, as many as the level has balls: built again only when the count changes. */
+export function layBalls(game, count) {
+  if (game.nodes.length === count) {
+    return;
+  }
+  game.field.innerHTML = Array.from(
+    { length: count },
+    (_, index) =>
+      `<button type="button" class="rx-ball" data-ball="${index}" aria-label="${t("Ball {number}", { number: index + 1 })}"></button>`
+  ).join("");
+  game.nodes = [...game.field.querySelectorAll(".rx-ball")];
+}
+
 export async function round(game) {
-  game.balls = makeBalls(TRACKING_BALLS, game.bounds(), trackingSpeed(game.following), game.random);
-  game.lit = pickTargets(TRACKING_BALLS, game.following, game.random);
+  const count = trackingBalls(game.following);
+  game.layBalls(count);
+  game.balls = makeBalls(count, game.bounds(), trackingSpeed(game.following), game.random);
+  game.lit = pickTargets(count, game.following, game.random);
   game.picked = new Set();
   for (const [index, node] of game.nodes.entries()) {
     node.className = `rx-ball${game.lit.has(index) ? " hot" : ""}`;
@@ -121,4 +136,4 @@ const SHOWN = 2200;
 const MOVING = 5000;
 
 /** What this file does on the page: bindTo registers them on the view, so that the other files call them as view.name(...). */
-export const onView = { bounds, draw, move, round, judge, press };
+export const onView = { bounds, draw, move, layBalls, round, judge, press };

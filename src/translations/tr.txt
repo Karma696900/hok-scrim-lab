@@ -2974,3 +2974,5 @@
 3141|Bu hesapta çok fazla deneme yapıldı. Daha sonra tekrar dene.
 3139|Bu hesapta çok fazla deneme yapıldı. {time} itibarıyla tekrar deneyebilirsin.
 3140|Bu hesapta çok fazla deneme yapıldı. {date} itibarıyla tekrar deneyebilirsin.
+3142|Sayılar tahtaya dağılmış durumda. Nerede olduklarını hatırlamak için 5 saniyen var: sonra, ya da 1'e dokunduğun anda gizlenirler. 1'den başlayarak sırayla dokun. Üç hata oyunu bitirir.
+3143|Bazı toplar yanar, sonra hepsi aynı görünür ve hareket eder. Durduklarında yanmış olanlara dokun. Her seviye takip edilecek bir top ve sahaya daha fazla top ekler; üç can.

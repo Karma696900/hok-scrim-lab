@@ -2974,3 +2974,5 @@
 3141|Terlalu banyak percobaan pada akun ini. Coba lagi nanti.
 3139|Terlalu banyak percobaan pada akun ini. Kamu bisa mencoba lagi pukul {time}.
 3140|Terlalu banyak percobaan pada akun ini. Kamu bisa mencoba lagi pada {date}.
+3142|Angka-angka tersebar di papan. Kamu punya 5 detik untuk mengingat letaknya: setelah itu, atau begitu kamu menyentuh angka 1, angka-angka itu disembunyikan. Sentuh berurutan mulai dari 1. Tiga kesalahan mengakhiri permainan.
+3143|Beberapa bola menyala, lalu semuanya terlihat sama dan bergerak. Saat berhenti, sentuh bola yang tadi menyala. Setiap level menambah satu bola untuk diikuti dan lebih banyak bola di lapangan; tiga nyawa.

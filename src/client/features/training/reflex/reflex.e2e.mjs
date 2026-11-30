@@ -526,6 +526,15 @@ check(
   "a cleared board gives a new one with one number more",
   /Touch 1 to 5/.test(await text(page, ".rx-status"))
 );
+{
+  const shownAt = Date.now();
+  await page.waitForSelector(".rx-chimp.rx-hidden", { timeout: 8000 });
+  const after = Date.now() - shownAt;
+  check(
+    `chimp test: untouched, the numbers hide on their own after 5 s (${after} ms), with no strike`,
+    after >= 3500 && after <= 6500 && !/Strike/.test(await text(page, ".rx-status"))
+  );
+}
 for (let strike = 1; strike <= 3; strike += 1) {
   await page.waitForFunction(
     () =>
@@ -752,8 +761,9 @@ await tracker.waitForFunction(
   { timeout: 6000 }
 );
 check(
-  "tracking: the right three are found, the next level has four to follow",
-  (await tracker.locator(".rx-ball.hot").count()) === 4
+  "tracking: the right three are found, the next level has four to follow among thirteen balls (10/3 a ball)",
+  (await tracker.locator(".rx-ball.hot").count()) === 4 &&
+    (await tracker.locator(".rx-ball").count()) === 13
 );
 await calm(tracker, since, "tracking");
 await tracker.click("[data-quit]");

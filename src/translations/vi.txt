@@ -2974,3 +2974,5 @@
 3141|Tài khoản này đã thử quá nhiều lần. Hãy thử lại sau.
 3139|Tài khoản này đã thử quá nhiều lần. Bạn có thể thử lại lúc {time}.
 3140|Tài khoản này đã thử quá nhiều lần. Bạn có thể thử lại vào {date}.
+3142|Các con số nằm rải rác trên bảng. Bạn có 5 giây để nhớ vị trí của chúng: sau đó, hoặc ngay khi bạn chạm vào số 1, chúng sẽ bị che đi. Chạm theo thứ tự từ 1. Ba lần sai sẽ kết thúc lượt chơi.
+3143|Một số quả bóng sáng lên, sau đó tất cả trông giống nhau và di chuyển. Khi chúng dừng lại, hãy chạm vào những quả đã sáng. Mỗi cấp thêm một quả bóng cần theo dõi và thêm bóng trên sân; ba mạng.

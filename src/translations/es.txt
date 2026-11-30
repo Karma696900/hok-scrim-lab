@@ -2974,3 +2974,5 @@
 3141|Demasiados intentos en esta cuenta. Vuelve a intentarlo más tarde.
 3139|Demasiados intentos en esta cuenta. Podrás volver a intentarlo a las {time}.
 3140|Demasiados intentos en esta cuenta. Podrás volver a intentarlo el {date}.
+3142|Hay números repartidos por el tablero. Tienes 5 segundos para recordar dónde están: después, o en cuanto toques el 1, se ocultan. Tócalos en orden desde el 1. Tres fallos terminan la partida.
+3143|Algunas bolas se iluminan, luego todas se ven iguales y se mueven. Cuando se detengan, toca las que estaban iluminadas. Cada nivel añade una bola que seguir y más bolas en el campo; tres vidas.

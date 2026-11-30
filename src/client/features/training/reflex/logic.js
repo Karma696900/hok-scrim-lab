@@ -27,11 +27,13 @@ export const extendSequence = (sequence, random = Math.random) => [
   pick(SEQUENCE_PADS, random)
 ];
 
-// ---- the chimp test: numbers on a board, hidden once the first one is touched ----------------------
+// ---- the chimp test: numbers on a board, hidden once the first one is touched or the time is up -----
 export const CHIMP_COLUMNS = 8;
 export const CHIMP_ROWS = 5;
 export const CHIMP_START = 4;
 export const CHIMP_STRIKES = 3;
+/** How long the numbers of a board stay in sight at most (owner, 2026-11-30). */
+export const CHIMP_MEMORY_MS = 5000;
 
 /** Where each number from 1 to `count` sits on the board: `count` different cells. */
 export const chimpBoard = (count, random = Math.random) =>
@@ -63,10 +65,12 @@ export function targetSpot({ width, height }, size, random = Math.random, last =
 }
 
 // ---- tracking: balls that move, a few of them to follow ---------------------------------------------
-export const TRACKING_BALLS = 10;
 export const TRACKING_START = 3;
 export const TRACKING_MAX = 8;
 export const TRACKING_LIVES = 3;
+
+/** How many balls are on the field: 10 for 3 to follow, and the same 10/3 at every level (owner, 2026-11-30). */
+export const trackingBalls = targets => Math.round((targets * 10) / 3);
 
 /** How fast the balls go, in pixels a second: a little faster with each ball to follow. */
 export const trackingSpeed = targets => 110 + 12 * targets;

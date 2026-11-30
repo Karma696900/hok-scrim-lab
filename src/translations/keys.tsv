@@ -2974,3 +2974,5 @@
 3139	Too many tries on this account. You can try again at {time}.
 3140	Too many tries on this account. You can try again on {date}.
 3141	Too many tries on this account. Try again later.
+3142	Numbers are scattered on the board. You have 5 seconds to remember where they are: then, or as soon as you touch the 1, they are hidden. Touch them in order from 1. Three strikes end the run.
+3143	Some balls light up, then all of them look the same and move. When they stop, touch the ones that were lit. Each level adds a ball to follow and more balls on the field; three lives.

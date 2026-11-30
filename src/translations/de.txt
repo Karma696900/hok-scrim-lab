@@ -2974,3 +2974,5 @@
 3141|Zu viele Versuche für dieses Konto. Versuche es später erneut.
 3139|Zu viele Versuche für dieses Konto. Du kannst es um {time} erneut versuchen.
 3140|Zu viele Versuche für dieses Konto. Du kannst es am {date} erneut versuchen.
+3142|Zahlen sind auf dem Brett verteilt. Du hast 5 Sekunden, um dir zu merken, wo sie sind: danach, oder sobald du die 1 berührst, werden sie verdeckt. Tippe sie der Reihe nach ab 1 an. Drei Fehler beenden den Durchgang.
+3143|Einige Kugeln leuchten auf, dann sehen alle gleich aus und bewegen sich. Wenn sie stehen bleiben, tippe die an, die geleuchtet haben. Jedes Level fügt eine zu verfolgende Kugel und mehr Kugeln auf dem Feld hinzu; drei Leben.

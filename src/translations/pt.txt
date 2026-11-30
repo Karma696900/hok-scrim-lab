@@ -2974,3 +2974,5 @@
 3141|Tentativas demais nesta conta. Tente novamente mais tarde.
 3139|Tentativas demais nesta conta. Você poderá tentar novamente às {time}.
 3140|Tentativas demais nesta conta. Você poderá tentar novamente em {date}.
+3142|Há números espalhados pelo tabuleiro. Você tem 5 segundos para lembrar onde estão: depois disso, ou assim que tocar no 1, eles ficam ocultos. Toque neles em ordem a partir do 1. Três erros encerram a partida.
+3143|Algumas bolas acendem, depois todas ficam iguais e se movem. Quando pararem, toque nas que estavam acesas. Cada nível adiciona uma bola para seguir e mais bolas no campo; três vidas.
