@@ -5,11 +5,10 @@
   --s: 36px;
 }
 .pt.avatar {
-  background: radial-gradient(circle at 30% 25%, #2f6fe8, #173a7a 72%);
-  box-shadow: 0 0 0 1.5px rgba(138, 182, 255, 0.55);
+  background: none;
+  box-shadow: 0 0 0 1.5px var(--tint-3);
 }
 .pt.avatar img {
   padding: 17%;
   object-fit: contain;
-  filter: drop-shadow(0 0 6px rgba(25, 211, 243, 0.45));
 }

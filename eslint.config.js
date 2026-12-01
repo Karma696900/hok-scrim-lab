@@ -59,6 +59,7 @@ export default [
   {
     files: [
       "src/server/platform/http/prerender*.js",
+      "src/server/platform/share/share-image.js",
       "src/server/features/heroes/sync/hero-sync.js",
       "src/**/*.e2e.mjs",
       "scripts/performance/*.mjs",

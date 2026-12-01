@@ -90,7 +90,7 @@
     z-index: 6;
     grid-column: 1 / -1;
     order: -1;
-    padding: 12px 16px 17px; /* room for the state in words under the bar */
+    padding: 12px 16px 16px; /* room for the state in words under the bar */
   }
   .dr-clock__dial {
     min-width: 0;
@@ -157,6 +157,9 @@
   }
   .dr-side__head h2 {
     font-size: 16px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    text-transform: none;
   }
   .team-side-label {
     font-size: 12px;
@@ -249,12 +252,6 @@
     align-items: flex-start;
     text-align: start !important;
   }
-}
-
-/* corner brackets of the clock: the room stays dark in both themes */
-.dr-clock.card--feature::before,
-.dr-clock.card--feature::after {
-  border-color: var(--brand-ink);
 }
 
 /* the narrowest phones: five lane tabs of the pool of heroes have about 55 px each: the icon alone, the count goes */

@@ -26,8 +26,10 @@ export function tick(view, ctx) {
     stopwatch
       ? view.formatDuration(gameClock(game, now))
       : state.name === "idle"
-        ? view.formatDuration(draft.secondsPerAction) // the time every action will have
-        : state.name === "done"
+        ? draft.timed === false
+          ? t("No timer")
+          : view.formatDuration(draft.secondsPerAction) // the time every action will have
+        : state.name === "done" || state.name === "untimed"
           ? t(state.label)
           : state.label
   );
@@ -41,7 +43,7 @@ export function tick(view, ctx) {
           ? 1
           : 0;
   view.refs.bar.style.setProperty("--p", String(Math.round(share * 1000) / 10));
-  const className = `timer timer--${state.name}`;
+  const className = `timer timer--${draft.timed === false && state.name === "idle" ? "untimed" : state.name}`;
   if (view.refs.timer.className !== className) {
     view.refs.timer.className = className;
   }

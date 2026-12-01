@@ -8,7 +8,6 @@
 }
 .sc-new h2 {
   font: 700 30px/1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 .sc-form {
   display: grid;
@@ -51,9 +50,7 @@
   color: var(--faint);
 }
 .sc-rule b {
-  font: 700 18px/1.05 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 18px/1.05 var(--font-body);
 }
 .sc-rule small {
   align-self: end;
@@ -87,12 +84,12 @@
 .sc-order {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px 12px;
+  gap: 4px 12px;
   margin-top: 12px;
 }
 .sc-order__run {
   display: inline-flex;
-  gap: 3px;
+  gap: 4px;
 }
 .sc-order i,
 .sc-legend i {
@@ -162,7 +159,7 @@
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
   gap: 2px 12px;
-  padding: 11px 14px;
+  padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: var(--r-md);
   background: var(--panel-soft);
@@ -198,7 +195,7 @@
 }
 .sc-control[aria-pressed="true"]::before {
   border-color: var(--brand);
-  background: radial-gradient(circle, var(--brand) 0 3px, transparent 4px);
+  background: none;
 }
 .sc-note:empty {
   display: none;
@@ -293,7 +290,7 @@
   .sc-picks,
   .sc-picks--a,
   .sc-picks--b {
-    gap: 3px;
+    gap: 4px;
   }
 }
 
@@ -394,10 +391,4 @@
   .sc-pair {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-
-/* corner brackets of a stage that stays dark in both themes */
-.sc-scene.card--feature::before,
-.sc-scene.card--feature::after {
-  border-color: var(--brand-ink);
 }

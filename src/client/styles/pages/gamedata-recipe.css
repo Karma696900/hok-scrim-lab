@@ -7,7 +7,9 @@
   margin: 14px 0 8px;
   color: var(--muted);
   font-size: 15px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .gd-recipe h3:first-child {
   margin-top: 0;

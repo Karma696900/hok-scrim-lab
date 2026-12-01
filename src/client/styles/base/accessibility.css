@@ -1,14 +1,14 @@
 /* Skip link, visually hidden text, and the thin bar shown while a page loads. */
 .skip-link {
   position: absolute;
-  inset-inline-start: -999px;
+  inset-inline-start: -1000px;
   top: 8px;
   z-index: 120;
   padding: 10px 14px;
   border-radius: var(--r-sm);
   background: var(--brand-strong);
   color: #fff;
-  font-weight: 700;
+  font-weight: 600;
 }
 .skip-link:focus {
   inset-inline-start: 12px;

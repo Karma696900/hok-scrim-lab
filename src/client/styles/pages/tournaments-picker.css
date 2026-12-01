@@ -53,17 +53,14 @@
   padding: 18px 4px 4px;
   overflow: hidden;
   background: linear-gradient(0deg, rgba(5, 9, 16, 0.94) 40%, transparent);
-  font: 700 13px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
+  font: 600 13px/1.1 var(--font-body);
   text-align: center;
   text-overflow: ellipsis;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 .tn-games .picker-hero:hover:not(:disabled),
 .tn-games .picker-hero:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .tn-games .picker-hero:disabled {
   opacity: 0.32;
@@ -116,9 +113,7 @@
 .matchups-title {
   margin: 20px 0 10px;
   color: var(--muted);
-  font: 700 15px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 15px/1.2 var(--font-body);
 }
 .matchups {
   display: grid;

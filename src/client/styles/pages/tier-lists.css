@@ -18,13 +18,7 @@
   padding: 30px 34px 24px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      120% 90% at 85% 0%,
-      color-mix(in srgb, var(--brand) 22%, transparent),
-      transparent 60%
-    ),
-    linear-gradient(135deg, #14233f 0%, #0a111a 100%);
+  background: linear-gradient(135deg, #14233f 0%, #0a111a 100%);
   color: #fff;
   overflow: hidden;
 }
@@ -111,7 +105,6 @@
   box-shadow: none;
   color: #fff;
   font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .tl-stage .lane-tab img {
@@ -161,7 +154,6 @@
 }
 .tl-card:hover {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .tl-card.is-active {
   border-color: var(--brand);
@@ -170,10 +162,8 @@
 }
 .tl-card b {
   overflow: hidden;
-  font: 700 18px/1.15 var(--font-display);
-  letter-spacing: 0.04em;
+  font: 600 18px/1.15 var(--font-body);
   text-overflow: ellipsis;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 .tl-card small {
@@ -201,7 +191,7 @@
 .tl-card__faces em {
   margin-inline-start: 14px;
   color: #b9c6dc;
-  font: 700 13px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
 }
 .tl-card__none {
@@ -245,7 +235,6 @@
   background: transparent;
   color: var(--ink);
   font: 700 28px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
   transition: border-color 160ms;
 }
@@ -283,9 +272,7 @@
   border-radius: var(--r-md);
   background: transparent;
   color: var(--muted);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
   transition:
     border-color 160ms,
     color 160ms;
@@ -371,7 +358,7 @@
   z-index: 1;
   width: 22px;
   height: 22px;
-  padding: 3px;
+  padding: 4px;
   border-radius: 50%;
   background: rgba(6, 12, 22, 0.88);
 }
@@ -423,7 +410,6 @@
   align-items: center;
   gap: 10px;
   font: 700 20px/1 var(--font-display);
-  letter-spacing: 0.05em;
 }
 .tier-reserve__head .field {
   width: 260px;
@@ -445,9 +431,7 @@
   border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
   transition:
     border-color 160ms,
     background 160ms;
@@ -466,7 +450,7 @@
   object-fit: contain;
 }
 [data-theme="light"] .tier-reserve__lanes img {
-  padding: 3px;
+  padding: 4px;
   border-radius: 6px;
   background: #2a3d63;
 }

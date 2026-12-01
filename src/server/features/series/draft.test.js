@@ -306,3 +306,59 @@ describe("Free For All: picks only", () => {
     assert.equal(global.currentGame.draft.picksOnly, undefined);
   });
 });
+
+describe("No timer (owner, 2026-11-30: every kind of draft can be played without a clock)", () => {
+  test("an untimed draft never gets a deadline, so nothing is ever auto-picked or skipped", () => {
+    const draft = createDraft({ blueTeam: "A", redTeam: "B", timed: false });
+    assert.equal(draft.timed, false);
+    markDraftReady(draft, null, { now: 1000, localStart: true });
+    assert.equal(draft.started, true);
+    assert.equal(draft.deadline, null);
+    applyDraftAction(draft, "first-ban", { now: 10_000_000 });
+    assert.equal(draft.deadline, null);
+    advanceDraft(draft, 99_000_000, { heroes: [] });
+    assert.equal(draft.stepIndex, 1, "a whole day later the turn still waits for the player");
+    assert.equal(
+      draft.actions.some(action => action.timedOut),
+      false
+    );
+  });
+
+  test("the waiting phase of an untimed draft ends only when someone finishes it", async () => {
+    const { finishWaiting } = await import("./series-draft.js");
+    const draft = createDraft({ blueTeam: "A", redTeam: "B", timed: false });
+    startDraftTimer(draft, 1000);
+    for (let index = 0; index < DRAFT_STEPS.length; index += 1) {
+      applyDraftAction(draft, `hero-${index}`, { now: 1001 + index });
+    }
+    assert.equal(draft.phase, "waiting");
+    assert.equal(draft.deadline, null);
+    advanceDraft(draft, 99_000_000);
+    assert.equal(draft.phase, "waiting");
+    finishWaiting(draft);
+    assert.equal(draft.phase, "complete");
+  });
+
+  test("a timed draft keeps its clock and only stores the flag when it is off", () => {
+    const draft = createDraft({ blueTeam: "A", redTeam: "B" });
+    assert.equal(draft.timed, undefined);
+    startDraftTimer(draft, 1000);
+    assert.equal(draft.deadline, 31_000);
+  });
+
+  test("the choice is made for the whole series, for all three rules", async () => {
+    const { createSeries, startNextGame } = await import("./series.js");
+    for (const gameMode of ["global-ban-pick", "free-for-all", "classic"]) {
+      const series = createSeries({ teamA: "A", teamB: "B", bestOf: 3, gameMode, timed: false });
+      assert.equal(series.timed, false);
+      startNextGame(series);
+      assert.equal(series.currentGame.draft.timed, false, gameMode);
+    }
+    const timed = createSeries({ teamA: "A", teamB: "B", bestOf: 3, gameMode: "classic" });
+    assert.equal(timed.timed, undefined);
+    assert.throws(
+      () => createSeries({ teamA: "A", teamB: "B", bestOf: 3, gameMode: "classic", timed: "no" }),
+      /timer/i
+    );
+  });
+});

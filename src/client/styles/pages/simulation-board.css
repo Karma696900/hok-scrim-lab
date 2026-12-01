@@ -78,14 +78,14 @@ html:has(.sim-layer) {
   inset: 0;
   display: grid;
   place-items: center;
-  font: 800 13px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .sim-ally__timer[hidden] {
   display: none;
 }
 .sim-ally__bars {
   display: grid;
-  gap: 3px;
+  gap: 4px;
   width: 64px;
 }
 .sim-clock {
@@ -303,11 +303,11 @@ html:has(.sim-layer) {
   position: absolute;
   top: -6px;
   right: -8px;
-  padding: 0 3px;
+  padding: 0 4px;
   border-radius: 6px;
   background: var(--warn);
   color: #111;
-  font: 800 12px/1.2 var(--font-body);
+  font: 600 12px/1.2 var(--font-body);
   font-style: normal;
 }
 .sim-dot__cast {
@@ -323,7 +323,7 @@ html:has(.sim-layer) {
   border: 1px solid var(--gild-line);
   border-radius: 6px;
   background: #0b1220;
-  font: 800 12px/1 var(--font-body);
+  font: 600 12px/1 var(--font-body);
 }
 .sim-dot__cast[hidden] {
   display: none;
@@ -344,7 +344,7 @@ html:has(.sim-layer) {
   translate: -50% -50%;
   rotate: 45deg;
   border-radius: 50% 0 50% 50%;
-  background: radial-gradient(circle at 35% 35%, #c8f7c5, #3fbf5a 55%, #1f7a3a);
+  background: none;
   box-shadow: 0 0 0 1px rgba(5, 10, 16, 0.6);
   transition: opacity 0.3s;
 }
@@ -376,7 +376,7 @@ html:has(.sim-layer) {
   padding: 6px 14px;
   border-radius: 999px;
   background: rgba(10, 16, 28, 0.9);
-  font: 700 14px/1.2 var(--font-body);
+  font: 600 14px/1.2 var(--font-body);
 }
 .sim-death p {
   margin: 0;
@@ -502,7 +502,7 @@ html:has(.sim-layer) {
   height: 36px;
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--r-sm);
-  font: 800 13px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .sim-skill__cd {
   position: absolute;

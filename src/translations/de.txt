@@ -2976,3 +2976,12 @@
 3140|Zu viele Versuche für dieses Konto. Du kannst es am {date} erneut versuchen.
 3142|Zahlen sind auf dem Brett verteilt. Du hast 5 Sekunden, um dir zu merken, wo sie sind: danach, oder sobald du die 1 berührst, werden sie verdeckt. Tippe sie der Reihe nach ab 1 an. Drei Fehler beenden den Durchgang.
 3143|Einige Kugeln leuchten auf, dann sehen alle gleich aus und bewegen sich. Wenn sie stehen bleiben, tippe die an, die geleuchtet haben. Jedes Level fügt eine zu verfolgende Kugel und mehr Kugeln auf dem Feld hinzu; drei Leben.
+3144|Ohne Timer
+3148|30 Sekunden pro Aktion
+3149|Wie im Spiel: Läuft die Zeit ab, wird ein Held für dich gewählt und ein Bann übersprungen.
+3150|Nimm dir alle Zeit, die du brauchst: Nichts wird für dich gewählt oder übersprungen.
+3147|Draft-Timer
+3145|Jeder Held kann gewählt werden, egal welche Rolle · ohne Timer: lass dir Zeit
+3146|Wähle einen Helden zum Bannen · ohne Timer: lass dir Zeit
+3151|Wähle einen Draft-Timer: 30 Sekunden pro Aktion oder ohne Timer.
+3152|Wähle ein Teil, um seine Details zu sehen

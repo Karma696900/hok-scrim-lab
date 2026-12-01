@@ -2976,3 +2976,12 @@
 3140|Troppi tentativi su questo account. Potrai riprovare {date}.
 3142|Dei numeri sono sparsi sul tabellone. Hai 5 secondi per ricordare dove sono: dopo, o appena tocchi l'1, vengono nascosti. Toccali in ordine partendo da 1. Tre errori chiudono la partita.
 3143|Alcune palline si illuminano, poi diventano tutte uguali e si muovono. Quando si fermano, tocca quelle che erano illuminate. Ogni livello aggiunge una pallina da seguire e più palline sul campo; tre vite.
+3144|Senza timer
+3148|30 secondi per azione
+3149|Come nel gioco: allo scadere del tempo un eroe viene scelto per te e il ban viene saltato.
+3150|Prenditi tutto il tempo che serve: niente viene scelto o saltato al posto tuo.
+3147|Timer del draft
+3145|Si può scegliere qualsiasi eroe, qualunque sia il ruolo · senza timer: prenditi il tuo tempo
+3146|Scegli un eroe da bannare · senza timer: prenditi il tuo tempo
+3151|Scegli un timer del draft: 30 secondi per azione o senza timer.
+3152|Scegli un pezzo per vederne i dettagli

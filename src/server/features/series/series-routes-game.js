@@ -1,7 +1,13 @@
 // series routes, game: registerGameRoutes.
 import { DomainError, badRequest, notFound } from "../../platform/errors.js";
 import { HERO_ID_PATTERN, plainObject } from "../../platform/validation.js";
-import { advanceDraft, applyDraftAction, markDraftReady, stepsOf } from "./series-draft.js";
+import {
+  advanceDraft,
+  applyDraftAction,
+  finishWaiting,
+  markDraftReady,
+  stepsOf
+} from "./series-draft.js";
 import { usedHeroes } from "../../../shared/draft-model.js";
 import { editGameDraft, startNextGame } from "./series.js";
 import { draftEdit } from "./series-routes-teams-series.js";
@@ -89,6 +95,10 @@ export function registerGameRoutes(env) {
       "advance",
       ({ series, heroes }) => {
         const game = requireGame(series);
+        if (game.draft.timed === false && game.draft.phase === "waiting") {
+          finishWaiting(game.draft);
+          return undefined;
+        }
         const now = Date.now();
         const expired = game.draft.deadline !== null && now >= game.draft.deadline;
         if (!expired) {

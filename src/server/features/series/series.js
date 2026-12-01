@@ -38,7 +38,7 @@ export function normalizeTeamNames(teamA, teamB) {
   return [first, second];
 }
 
-export function createSeries({ teamA, teamB, bestOf, gameMode, draftMode = "solo" }) {
+export function createSeries({ teamA, teamB, bestOf, gameMode, draftMode = "solo", timed = true }) {
   const maximumGames = Number(bestOf);
   if (!Number.isInteger(maximumGames) || maximumGames < 1 || maximumGames > 99) {
     throw new DomainError("Best-of must be a whole number between 1 and 99.");
@@ -48,6 +48,9 @@ export function createSeries({ teamA, teamB, bestOf, gameMode, draftMode = "solo
   }
   if (!DRAFT_MODES.includes(draftMode)) {
     throw new DomainError("Choose a supported draft control mode.");
+  }
+  if (typeof timed !== "boolean") {
+    throw new DomainError("Choose a draft timer: 30 seconds per action or no timer.");
   }
   const [teamAName, teamBName] = normalizeTeamNames(teamA, teamB);
 
@@ -62,6 +65,7 @@ export function createSeries({ teamA, teamB, bestOf, gameMode, draftMode = "solo
     winsRequired: Math.floor(maximumGames / 2) + 1,
     gameMode,
     draftMode,
+    ...(timed ? {} : { timed: false }),
     status: "active",
     games: [],
     currentGame: null
@@ -92,7 +96,8 @@ export function startNextGame(series, blueTeamName) {
     teamA: teamAName,
     teamB: teamBName,
     gameMode: series.gameMode,
-    picksOnly: series.gameMode !== "global-ban-pick"
+    picksOnly: series.gameMode !== "global-ban-pick",
+    timed: series.timed !== false
   });
   series.currentGame = {
     id: randomUUID(),

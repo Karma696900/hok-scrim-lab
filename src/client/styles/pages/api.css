@@ -63,7 +63,7 @@
   height: 36px;
   padding: 0 14px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel);
   color: var(--muted);
   font: 600 14px/1 var(--font-body);
@@ -114,9 +114,7 @@
   justify-content: space-between;
   gap: 12px;
   color: var(--brand-ink);
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 15px/1 var(--font-body);
 }
 .ak-curl,
 .ak-example,
@@ -141,7 +139,7 @@
 }
 .ak-curl__cmd {
   color: var(--brand-ink);
-  font-weight: 700;
+  font-weight: 600;
 }
 .ak-curl__flag {
   color: var(--muted);
@@ -178,14 +176,13 @@
 }
 .ak-title {
   font: 700 26px/1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .ak-secret {
   display: grid;
   gap: 12px;
   padding: 20px;
-  border: 1px solid var(--brand);
+  border: 1px solid var(--line);
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--brand) 10%, var(--panel));
 }
@@ -256,7 +253,6 @@
 }
 .ak-key__name b {
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
 }
@@ -353,7 +349,6 @@
 .dev-section h2 {
   margin: 0;
   font: 700 24px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 .api-visitor {
   grid-template-columns: auto minmax(0, 1fr);
@@ -394,7 +389,8 @@
 }
 .api-ai__client h3 {
   margin: 0;
-  font: 700 18px/1.2 var(--font-display);
+  font: 600 18px/1.2 var(--font-body);
+  text-transform: none;
 }
 .api-ai__client p,
 .api-ai__then {
@@ -491,6 +487,7 @@
 .dev-scope h3 code {
   color: var(--muted);
   font-size: 14px;
+  font-weight: 400;
 }
 .dev-op {
   display: grid;
@@ -511,11 +508,11 @@
   gap: 10px;
 }
 .dev-method {
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--brand) 18%, transparent);
   color: var(--brand-ink);
-  font: 700 13px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
 }
 .dev-op__path {
   overflow-wrap: anywhere;

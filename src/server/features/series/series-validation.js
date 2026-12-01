@@ -38,7 +38,8 @@ export function parseSeriesCreate(body, { online = false } = {}) {
     teamB: input.teamB,
     bestOf: input.bestOf,
     gameMode: input.gameMode,
-    draftMode
+    draftMode,
+    timed: input.timed ?? true
   });
 }
 

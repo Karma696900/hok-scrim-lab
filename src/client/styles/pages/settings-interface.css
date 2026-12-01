@@ -12,9 +12,8 @@
 }
 .st-block h3 {
   color: var(--muted);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
+  text-transform: none;
 }
 .st-block h3 + .seg {
   justify-self: start;
@@ -79,9 +78,7 @@
 }
 .st-theme__name {
   color: var(--ink);
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 15px/1 var(--font-body);
 }
 /* a small window drawn with the tokens of the theme it shows (the light one carries data-theme="light") */
 .st-shot {
@@ -181,7 +178,6 @@
 }
 .st-link:hover {
   border-color: var(--brand);
-  transform: translateY(-1px);
 }
 .st-link__text {
   display: grid;
@@ -190,9 +186,7 @@
   min-width: 0;
 }
 .st-link__text b {
-  font: 700 17px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font: 600 17px/1.1 var(--font-body);
 }
 .st-link__text small {
   color: var(--muted);
@@ -211,7 +205,6 @@
 .st-me b {
   display: block;
   font: 700 24px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
 }
@@ -237,7 +230,6 @@
   padding: 14px 20px;
   border-top: 1px solid var(--gild-line);
   background: var(--chrome);
-  backdrop-filter: blur(14px);
   box-shadow: 0 -14px 40px rgba(0, 0, 0, 0.3);
   animation: popUp 260ms var(--ease) both;
 }

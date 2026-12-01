@@ -134,6 +134,9 @@ export function timerState(draft, now) {
   if (draft.phase === "complete") {
     return { name: "done", label: message("Ready") };
   }
+  if (draft.timed === false) {
+    return { name: "untimed", label: message("No timer") };
+  }
   if (draft.deadline === null || draft.deadline === undefined) {
     return { name: "idle", label: "--:--" };
   }

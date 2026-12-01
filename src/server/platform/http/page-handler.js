@@ -16,6 +16,7 @@ import {
   loadManifest
 } from "./page-handler-assets.js";
 import { escapeHtml } from "./page-handler-shared.js";
+import { shareImagePath } from "../share/share-route.js";
 import { structuredData } from "./page-handler-seo.js";
 import {
   addressesOf,
@@ -50,6 +51,10 @@ const withVisitorButtons = (html, request, language, config) =>
     () =>
       `<div id="account-control" class="account-control">${visitorAccountButtons(request.originalUrl, escapeHtml(tr(language, "Sign in")), config?.registrationEnabled === false ? "" : escapeHtml(tr(language, "Create account")))}</div>`
   );
+
+/** The picture a shared link to the page shows: its own (platform/share), the site's for a page that is not there. */
+const sharedPicture = (base, request, language, info) =>
+  info.status === 200 ? `${base}${shareImagePath(request.path, language)}` : `${base}/og-image.png`;
 
 /**
  * Serves the app shell for every real route with ITS OWN title, description, canonical URL and
@@ -119,7 +124,7 @@ export function createPageHandler({
         // only makes the audits of the crawlers (Lighthouse "is crawlable") fail a page that is meant to answer 404.
         ROBOTS:
           info.index || request.user || info.status === 404 ? "index, follow" : "noindex, nofollow",
-        OG_IMAGE: escapeHtml(info.image || `${base}/og-image.png`),
+        OG_IMAGE: escapeHtml(sharedPicture(base, request, language, info)),
         SITE_NAME: escapeHtml(SITE_NAME),
         CRITICAL_CSS: inline.css,
         LANG: language,

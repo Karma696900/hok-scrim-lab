@@ -24,7 +24,6 @@
 .ws-panel__head h2 {
   min-width: 0;
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .ws-panel__body {
@@ -61,9 +60,8 @@
   padding-top: 14px;
   border-top: 1px solid var(--line-soft);
   color: var(--muted);
-  font: 700 15px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 15px/1.2 var(--font-body);
+  text-transform: none;
 }
 .ws-form h3:first-child {
   margin-top: 0;
@@ -148,7 +146,6 @@
 /* a short title above a block of a page, in the face of the headings */
 .ws-title {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
@@ -184,16 +181,13 @@
   padding: 22px 8px 8px;
   overflow: hidden;
   background: linear-gradient(0deg, rgba(5, 9, 16, 0.94) 38%, transparent);
-  font: 700 15px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
+  font: 600 15px/1.1 var(--font-body);
   text-overflow: ellipsis;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 .ws-hero-tile:hover:not(:disabled),
 .ws-hero-tile:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-3px);
 }
 .ws-hero-tile:disabled {
   opacity: 0.38;

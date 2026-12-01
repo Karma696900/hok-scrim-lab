@@ -73,16 +73,6 @@ function whenLabel(time) {
   return `${day} · ${hour}`;
 }
 
-const greeting = name => {
-  const hour = new Date().getHours();
-  const params = { name: escapeHtml(name) };
-  return hour >= 5 && hour < 12
-    ? t("Good morning, {name}.", params)
-    : hour >= 12 && hour < 18
-      ? t("Good afternoon, {name}.", params)
-      : t("Good evening, {name}.", params);
-};
-
 const modeLabel = mode =>
   mode === "global-ban-pick" ? "GBP" : mode === "classic" ? t("Classic") : "FFA";
 
@@ -120,12 +110,12 @@ function whosComing(event) {
   return `<aside class="checkin"><div class="between hstack"><b>${t("Who's coming")}</b><span class="pill">${t("{going} of {total} going", { going, total })}</span></div><div class="bar"><i data-p="${percent}"></i></div>${mine}</aside>`;
 }
 
-function personalSlide(user) {
+function personalSlide() {
   const next = upcomingEvents()[0];
   if (!next) {
-    return `<div class="hello__body"><span class="eyebrow">${t("Nothing planned")}</span><h2 class="hello__title">${greeting(user.name)}</h2><p>${t("Create a series to start a draft, or find a team to play against.")}</p><div class="hstack wrap"><button class="btn btn--primary" data-action="new-series">${t("New series")}${icon("plus")}</button><a class="btn btn--ghost" href="/find">${icon("search")}${t("Find a scrim")}</a></div></div>`;
+    return `<div class="hello__body"><h2 class="hello__title">${t("Nothing planned")}</h2><p>${t("Create a series to start a draft, or find a team to play against.")}</p><div class="hstack wrap"><button class="btn btn--primary" data-action="new-series">${t("New series")}${icon("plus")}</button><a class="btn btn--ghost" href="/find">${icon("search")}${t("Find a scrim")}</a></div></div>`;
   }
-  return `<div class="hello__body"><span class="eyebrow">${escapeHtml(whenLabel(next.startsAt))} · ${escapeHtml(kindLabel(next.kind))}</span><h2 class="hello__title">${greeting(user.name)}</h2><p>${t(
+  return `<div class="hello__body"><span class="eyebrow">${escapeHtml(whenLabel(next.startsAt))} · ${escapeHtml(kindLabel(next.kind))}</span><h2 class="hello__title">${escapeHtml(next.title)}</h2><p>${t(
     "Next up: {title} with {team}, {when}.",
     {
       title: `<b>${escapeHtml(next.title)}</b>`,
@@ -155,7 +145,7 @@ function banner() {
   const user = state.auth.user;
   const live = state.overview.active[0];
   const slides = user
-    ? [personalSlide(user), live ? liveSlide(live) : "", brandSlide()]
+    ? [personalSlide(), live ? liveSlide(live) : "", brandSlide()]
     : [brandSlide(), joinSlide()];
   const shown = slides.filter(Boolean);
   return `<section class="hello card--blue keep-dark rise" id="hello" aria-roledescription="carousel" aria-label="${t("Highlights")}">${bannerArt()}${heroCredit()}${shown

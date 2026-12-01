@@ -25,6 +25,7 @@ import { createApiRouter } from "./app-api.js";
 import { mountSignIn } from "./app-sign-in.js";
 import { botsSockets } from "./features/simulation/bots-link.js";
 import { registerPictureRoutes } from "./app-media.js";
+import { registerShareRoute } from "./platform/share/share-route.js";
 import {
   SAFE_METHODS,
   bootstrapOf,
@@ -48,6 +49,7 @@ export function createApp({
   imageProxy = null,
   mediaProbe = undefined,
   prerender = null,
+  shareImages = null,
   discordService = null,
   translations = null,
   logger = defaultLogger,
@@ -85,6 +87,7 @@ export function createApp({
   app.get("/index.html", (_request, response) => response.redirect(301, "/")); // the shell has placeholders: never served as a file
   serveAssets(app);
   registerPictureRoutes(app, { store: ctx.store, limiters, imageProxy });
+  registerShareRoute(app, { shareImages, limiters });
 
   app.use(createInteractionsRouter({ store: ctx.store, discord, notifier, logger: ctx.logger })); // signed by Discord, read as raw bytes: before the JSON parser
   app.use(express.json({ limit: "1mb" }));

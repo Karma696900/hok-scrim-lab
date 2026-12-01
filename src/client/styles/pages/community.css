@@ -16,17 +16,11 @@
   padding: 38px 40px 34px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      110% 120% at 88% 0%,
-      color-mix(in srgb, var(--brand) 26%, transparent),
-      transparent 62%
-    ),
-    linear-gradient(
-      135deg,
-      color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
-      var(--panel-soft)
-    );
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
+    var(--panel-soft)
+  );
   color: var(--ink);
   overflow: hidden;
 }
@@ -121,7 +115,6 @@
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--panel-soft) 82%, transparent);
-  backdrop-filter: blur(6px);
 }
 .cm-figures li {
   display: grid;
@@ -138,9 +131,7 @@
 }
 .cm-figures span {
   color: var(--brand-ink);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 
 /* ---------- two columns (the filters or a side panel on the left or the right), three with both ---------- */
@@ -206,9 +197,7 @@
 .cm-group > legend {
   padding: 0;
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 .cm-group .field {
   width: 100%;
@@ -236,7 +225,7 @@
   height: 34px;
   padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
   font: 600 13px/1 var(--font-body);
@@ -351,8 +340,8 @@
 }
 .cm-steps__icon i {
   position: absolute;
-  inset-block-start: -9px;
-  inset-inline-end: -9px;
+  inset-block-start: -8px;
+  inset-inline-end: -8px;
   display: grid;
   place-items: center;
   width: 22px;
@@ -360,13 +349,12 @@
   border-radius: 50%;
   background: var(--brand-strong);
   color: #fff;
-  font: 700 12px/1 var(--font-body);
+  font: 600 12px/1 var(--font-body);
   font-style: normal;
 }
 .cm-steps b {
   align-self: end;
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .cm-steps li > span:last-child {
@@ -444,9 +432,7 @@
 }
 span.cm-date small {
   color: color-mix(in srgb, var(--ec, var(--brand)) 35%, var(--ink));
-  font: 700 12px/1 var(--font-body);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 12px/1 var(--font-body);
 }
 
 @media (max-width: 1280px) {
@@ -478,7 +464,6 @@ span.cm-date small {
   }
   .cm-figures span {
     font-size: 12px;
-    letter-spacing: 0.06em;
     overflow-wrap: anywhere;
   }
   .cm-layout,

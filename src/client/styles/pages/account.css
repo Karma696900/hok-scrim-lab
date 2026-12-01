@@ -13,17 +13,11 @@
   padding: 34px 40px 30px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      110% 120% at 88% 0%,
-      color-mix(in srgb, var(--brand) 26%, transparent),
-      transparent 62%
-    ),
-    linear-gradient(
-      135deg,
-      color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
-      var(--panel-soft)
-    );
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
+    var(--panel-soft)
+  );
   color: var(--ink);
   overflow: hidden;
 }
@@ -87,7 +81,6 @@
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--panel-soft) 82%, transparent);
-  backdrop-filter: blur(6px);
 }
 .ac-figures li {
   display: grid;
@@ -105,9 +98,7 @@
 }
 .ac-figures span {
   color: var(--brand-ink);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 
 /* ---------- the blocks ---------- */
@@ -152,7 +143,6 @@
   min-width: 0;
   overflow-wrap: anywhere;
   font: 700 26px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .ac-ico {
@@ -200,14 +190,12 @@
 }
 .ac-left > span:not(.ac-ticks) {
   color: var(--brand-ink);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .ac-ticks {
   display: flex;
   flex-basis: 100%;
-  gap: 5px;
+  gap: 4px;
 }
 .ac-ticks i {
   flex: 1;
@@ -244,9 +232,7 @@
 }
 .ac-me b {
   display: block;
-  font: 700 19px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 19px/1.1 var(--font-body);
   overflow-wrap: anywhere;
 }
 .ac-me small {
@@ -322,7 +308,7 @@
   }
   .auth-table tr {
     display: grid;
-    gap: 3px;
+    gap: 4px;
     padding: 12px 0;
     border-top: 1px solid var(--line-soft);
   }
@@ -344,7 +330,6 @@
   }
   .ac-figures span {
     font-size: 12px;
-    letter-spacing: 0.04em;
     overflow-wrap: anywhere;
   }
   .ac-figures li {

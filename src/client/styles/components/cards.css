@@ -9,28 +9,6 @@
   background: var(--card-bg);
   box-shadow: var(--edge);
 }
-/* a card that leads a page: corner brackets in gold */
-.card--feature::before,
-.card--feature::after {
-  content: "";
-  position: absolute;
-  inline-size: 16px;
-  block-size: 16px;
-  pointer-events: none;
-  border: 2px solid var(--brand);
-}
-.card--feature::before {
-  inset-block-start: -1px;
-  inset-inline-start: -1px;
-  border-inline-end: 0;
-  border-block-end: 0;
-}
-.card--feature::after {
-  inset-block-end: -1px;
-  inset-inline-end: -1px;
-  border-inline-start: 0;
-  border-block-start: 0;
-}
 .card--blue {
   background: var(--card-blue);
   border-color: var(--gild-line);
@@ -50,7 +28,6 @@
 .card__head h2,
 .card__head h3 {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .card__head .tools {

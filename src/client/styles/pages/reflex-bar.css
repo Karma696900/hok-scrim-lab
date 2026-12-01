@@ -16,9 +16,7 @@
   border-radius: var(--r-md);
   background: var(--tint-1);
   color: var(--ink);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .rx-hud__stop:hover {
   border-color: var(--brand);
@@ -28,7 +26,6 @@
   min-width: 0;
   overflow: hidden;
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-align: center;
   text-overflow: ellipsis;
   text-transform: uppercase;
@@ -78,7 +75,7 @@
 .rx-hud__bar i {
   display: block;
   height: 100%;
-  background: linear-gradient(90deg, var(--brand-strong), var(--cyan));
+  background: var(--brand);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 240ms var(--ease);
@@ -137,13 +134,7 @@
   padding: clamp(18px, 3vw, 32px);
   border: 1px solid var(--gild-line);
   border-radius: var(--r-lg);
-  background:
-    radial-gradient(
-      110% 140% at 0% 0%,
-      color-mix(in srgb, var(--brand-strong) 30%, transparent),
-      transparent 62%
-    ),
-    #070d17;
+  background: #070d17;
   color: var(--ink);
 }
 .rx-result__main {
@@ -235,7 +226,6 @@
 }
 .rx-pad b {
   font: 700 clamp(38px, 7vw, 76px) / 1.05 var(--font-display);
-  letter-spacing: 0.02em;
 }
 .rx-pad small {
   font-size: clamp(16px, 2.2vw, 20px);
@@ -281,9 +271,7 @@
 .rx-pad-cell.lit {
   border-color: #d6e6ff;
   background: linear-gradient(180deg, #6aa5ff, #2f6fe8);
-  box-shadow:
-    0 0 0 4px rgba(91, 155, 255, 0.3),
-    0 0 40px rgba(91, 155, 255, 0.75);
+  box-shadow: 0 0 0 2px rgb(91, 155, 255);
 }
 .rx-pad-cell.wrong {
   border-color: #ffc2c8;
@@ -338,8 +326,7 @@
   border-radius: var(--r-lg);
   background:
     linear-gradient(rgba(91, 155, 255, 0.08) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(90deg, rgba(91, 155, 255, 0.08) 1px, transparent 1px) 0 0 / 44px 44px,
-    radial-gradient(circle at 50% 45%, #14233d, #0a1220 75%);
+    linear-gradient(90deg, rgba(91, 155, 255, 0.08) 1px, transparent 1px) 0 0 / 44px 44px;
   overflow: hidden;
   touch-action: none;
 }
@@ -372,16 +359,8 @@
   width: 56px;
   height: 56px;
   border: 0;
-  background: radial-gradient(
-    circle,
-    #fff 0 12%,
-    var(--team-red) 12% 36%,
-    #fff 36% 58%,
-    var(--team-red) 58%
-  );
-  box-shadow:
-    0 0 0 3px #060b13,
-    0 0 26px rgba(255, 90, 105, 0.6);
+  background: none;
+  box-shadow: 0 0 0 3px #060b13;
 }
 .rx-unit {
   width: 60px;
@@ -416,14 +395,12 @@
 .rx-ball.hot {
   border-color: #7af0bd;
   background: #1fbf80;
-  box-shadow:
-    0 0 0 4px rgba(52, 211, 153, 0.28),
-    0 0 22px rgba(52, 211, 153, 0.8);
+  box-shadow: 0 0 0 2px rgb(52, 211, 153);
 }
 .rx-ball.picked {
   border-color: #d6e6ff;
   background: #3f7df0;
-  box-shadow: 0 0 0 4px rgba(91, 155, 255, 0.35);
+  box-shadow: 0 0 0 2px rgb(91, 155, 255);
 }
 .rx-ball.wrong {
   border-color: #ffc2c8;

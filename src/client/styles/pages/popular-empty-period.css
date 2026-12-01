@@ -58,7 +58,6 @@
 }
 .pop-steps b {
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .pop-steps span {
@@ -83,16 +82,14 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font: 600 18px/1 var(--font-body);
 }
 .pop-lane__name small {
   color: var(--muted);
   font: 600 13px/1 var(--font-body);
 }
 [data-theme="light"] .pop-lane__name img {
-  padding: 3px;
+  padding: 4px;
   border-radius: 6px;
   background: #2a3d63;
 }

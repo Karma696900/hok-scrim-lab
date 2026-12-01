@@ -570,6 +570,44 @@ check(
   (await page.locator(".game-chip.current.active").count()) === 1
 );
 
+// ---- no timer (owner, 2026-11-30) --------------------------------------------------------------
+const calm = (
+  await me.browser.post("/api/series", {
+    teamA: "Calm",
+    teamB: "Still",
+    bestOf: 1,
+    gameMode: "classic",
+    timed: false
+  })
+).body;
+await me.browser.post(`/api/series/${calm.id}/game`, { blueTeam: "Calm" });
+await page.setViewportSize({ width: 1440, height: 900 });
+await openSeries("Calm");
+await page.waitForSelector(".draft-area");
+check(
+  "an untimed draft says so on its clock before the start",
+  (await page.locator("#draft-timer.timer--untimed").innerText()).trim() === "No timer"
+);
+await page.click('[data-action="start-local-draft"]');
+await page.waitForTimeout(1500);
+check(
+  "and once it runs: no countdown, no deadline",
+  (await page.locator("#draft-timer.timer--untimed").count()) === 1 &&
+    (await me.browser.get(`/api/series/${calm.id}`)).body.currentGame.draft.deadline === null
+);
+await page.goto(app.baseUrl);
+await goNav(page, '.nav-link:has-text("Scrims")');
+await page.waitForSelector("#new-series-form");
+const timerRow = page.locator("#new-series-form [data-timer]");
+check("the new-series form offers 30 seconds or no timer", (await timerRow.count()) === 2);
+if ((await timerRow.count()) === 2) {
+  await page.click('#new-series-form [data-timer="untimed"]');
+  check(
+    "the choice is remembered for the next series",
+    (await page.evaluate(() => localStorage.getItem("hok.draftTimer"))) === "untimed"
+  );
+}
+
 // ---- responsive ---------------------------------------------------------------------------------
 for (const [width, height] of [
   [390, 844],

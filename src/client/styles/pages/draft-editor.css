@@ -46,9 +46,7 @@
   gap: 8px;
 }
 .editor-row-label {
-  font: 700 14px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 14px/1.2 var(--font-body);
 }
 .editor-row-label.blue {
   color: var(--team-blue-text);
@@ -99,8 +97,8 @@
 }
 .editor-clear {
   position: absolute;
-  inset-block-start: -7px;
-  inset-inline-end: -7px;
+  inset-block-start: -8px;
+  inset-inline-end: -8px;
   width: 22px;
   height: 22px;
   border: 0;

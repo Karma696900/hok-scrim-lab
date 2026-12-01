@@ -44,9 +44,7 @@
 }
 .hs-gap__text b {
   color: var(--ink);
-  font: 700 16px/1.2 var(--font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font: 600 16px/1.2 var(--font-body);
 }
 .hs-gap strong,
 .hs-note strong {
@@ -111,7 +109,7 @@
   place-items: center;
   width: 32px;
   height: 32px;
-  border: 1px solid var(--brand);
+  border: 1px solid var(--line);
   border-radius: 50%;
   color: var(--brand-ink);
   font: 700 17px/1 var(--font-display);
@@ -165,14 +163,13 @@
 .hs-skill__icon {
   width: 84px;
   height: 84px;
-  border: 2px solid var(--brand);
+  border: 2px solid var(--line);
   border-radius: 16px;
   background: var(--panel);
   object-fit: cover;
   transition: transform 220ms var(--ease);
 }
 .hs-skill:hover .hs-skill__icon {
-  transform: scale(1.05);
 }
 .hs-skill__main {
   display: grid;
@@ -187,7 +184,6 @@
 }
 .hs-skill__title b {
   font: 700 24px/1.05 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .hs-skill__title small {
@@ -238,7 +234,7 @@
   height: 88px;
   margin: auto;
   padding: 0;
-  border: 2px solid var(--brand);
+  border: 2px solid rgba(255, 255, 255, 0.7);
   border-radius: 50%;
   background: color-mix(in srgb, var(--shade) 72%, transparent);
   color: #fff;
@@ -253,7 +249,6 @@
 }
 .hs-player__play:hover {
   background: var(--brand-strong);
-  transform: scale(1.06);
 }
 .hs-player.is-playing .hs-player__play {
   display: none;
@@ -281,7 +276,6 @@
 }
 .hs-profile__big b {
   font: 700 40px/1 var(--font-display);
-  letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 .hs-profile__big small {
@@ -309,7 +303,6 @@
 .hs-facts dd {
   margin: 0;
   font: 700 18px/1.2 var(--font-display);
-  letter-spacing: 0.03em;
   text-align: end;
 }
 
@@ -365,10 +358,8 @@
   inset-inline: 0;
   bottom: 0;
   z-index: 1;
-  padding: 8px 8px 9px;
-  font: 700 15px/1.05 var(--font-display);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  padding: 8px 8px 8px;
+  font: 600 15px/1.05 var(--font-body);
   overflow-wrap: anywhere;
 }
 .hs-peer:hover,
@@ -456,7 +447,6 @@
 }
 .hs-lost h1 {
   font: 700 56px/1 var(--font-display);
-  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 .hs-lost + .hl-more {

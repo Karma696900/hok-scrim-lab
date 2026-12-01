@@ -51,6 +51,22 @@ describe(
       assert.equal((await me.post("/api/series", { ...CREATE_BODY, teamA: 12 })).status, 400);
     });
 
+    test("a series without timer: no deadline, and Finish wait ends the waiting phase at once", async () => {
+      const me = app.browser();
+      assert.equal((await me.post("/api/series", { ...CREATE_BODY, timed: "no" })).status, 400);
+      const { body: series } = await me.post("/api/series", { ...CREATE_BODY, timed: false });
+      assert.equal(series.timed, false);
+      const base = `/api/series/${series.id}`;
+      await me.post(`${base}/game`, { blueTeam: "Alpha" });
+      const ready = (await me.post(`${base}/game/ready`)).body.currentGame.draft;
+      assert.equal(ready.deadline, null);
+      await playFullDraft(me, series.id);
+      assert.equal(
+        (await me.post(`${base}/game/advance`)).body.currentGame.draft.phase,
+        "complete"
+      );
+    });
+
     test("a full local game: ready check, 20 actions, wait, result", async () => {
       const me = app.browser();
       const { body: series } = await me.post("/api/series", { ...CREATE_BODY, bestOf: 1 });

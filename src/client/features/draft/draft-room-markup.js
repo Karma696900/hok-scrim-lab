@@ -163,6 +163,11 @@ export function actionMarkup(ctx, step, actingTeam, canAct) {
     if (!canAct) {
       return `<span class="muted">${t("Waiting for {actingTeam}", { actingTeam: escapeHtml(actingTeam) })}</span>`;
     }
+    if (draft.timed === false) {
+      return step.action === "pick"
+        ? `<span class="muted">${t("Any hero can be picked, whatever its role · no timer: take your time")}</span>`
+        : `<span class="muted">${t("Select a hero to ban · no timer: take your time")}</span>`;
+    }
     return step.action === "pick"
       ? `<span class="muted">${t("Any hero can be picked, whatever its role · on time-out the auto-pick takes a {lane} hero", { lane: escapeHtml(lane ? laneLabel(lane) : t("free")) })}</span>`
       : `<span class="muted">${t("Select a hero to ban · if time runs out the ban is skipped (you can edit it later)")}</span>`;

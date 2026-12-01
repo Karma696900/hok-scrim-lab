@@ -44,7 +44,6 @@
   background: var(--panel-soft);
   color: var(--ink);
   font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-align: start;
   text-transform: uppercase;
   transition:
@@ -74,7 +73,7 @@
   height: 38px;
   padding: 0 12px 0 4px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--ink);
   font: 600 13px/1 var(--font-body);
@@ -101,9 +100,7 @@
   align-items: center;
   gap: 6px;
   color: var(--brand-ink);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .trn-label-line {
   display: flex;
@@ -159,7 +156,6 @@
 }
 .cb-pal:hover:not(:disabled) {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .cb-pal:disabled {
   opacity: 0.45;
@@ -185,7 +181,7 @@
   border-radius: 50%;
   background: var(--brand-strong);
   color: #fff;
-  font: 700 12px/1 var(--font-body);
+  font: 600 12px/1 var(--font-body);
 }
 .step-editor .field {
   flex: 1;
@@ -222,7 +218,6 @@
 }
 .trn-kind b {
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .trn-kind__icon {
@@ -281,7 +276,6 @@
 .trn-sit:hover,
 .trn-sit:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .trn-sit__map {
   display: block;
@@ -307,7 +301,6 @@
 }
 .trn-sit .scenario-title {
   font: 700 26px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
 }
@@ -361,7 +354,7 @@
   place-items: center;
   width: 32px;
   height: 32px;
-  border: 2px solid var(--warn);
+  border: 2px solid var(--line);
   border-radius: 50%;
   background: var(--warn);
   color: #231a05;
@@ -441,9 +434,7 @@
 }
 .trn-pager__link b {
   overflow: hidden;
-  font: 700 16px/1.2 var(--font-display);
-  letter-spacing: 0.03em;
+  font: 600 16px/1.2 var(--font-body);
   text-overflow: ellipsis;
-  text-transform: uppercase;
   white-space: nowrap;
 }

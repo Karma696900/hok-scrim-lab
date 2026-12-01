@@ -62,7 +62,7 @@
 }
 .tile:hover {
   transform: translateY(-3px) scale(1.06);
-  box-shadow: 0 10px 24px color-mix(in srgb, var(--tc, var(--brand)) 55%, transparent);
+  box-shadow: none;
   z-index: 2;
 }
 .tile:hover > img {
@@ -71,14 +71,14 @@
 .tile .lane {
   --ls: 18px;
   position: absolute;
-  inset-inline-start: 3px;
+  inset-inline-start: 4px;
   bottom: 3px;
   padding: 2px;
   background: rgba(6, 12, 22, 0.8);
 }
 .tile .lanes {
   position: absolute;
-  inset-inline-start: 3px;
+  inset-inline-start: 4px;
   bottom: 3px;
   gap: 2px;
 }

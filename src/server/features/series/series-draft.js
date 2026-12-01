@@ -21,10 +21,14 @@ export function createDraft({
   secondsPerAction = 30,
   waitingSeconds = 30,
   gameMode = "free-for-all",
-  picksOnly = false
+  picksOnly = false,
+  timed = true
 }) {
   return {
     ...(picksOnly ? { picksOnly: true } : {}),
+    // No timer (owner, 2026-11-30): no deadline is ever set, so nothing is auto-picked or skipped and
+    // the waiting phase ends with "Finish wait". Stored only when off, like picksOnly.
+    ...(timed === false ? { timed: false } : {}),
     blueTeam,
     redTeam,
     teamA,
@@ -48,7 +52,7 @@ export function createDraft({
 export function startDraftTimer(draft, now = Date.now()) {
   if (draft.phase === "draft" && draft.deadline === null) {
     draft.started = true;
-    draft.deadline = now + draft.secondsPerAction * 1000;
+    draft.deadline = draft.timed === false ? null : now + draft.secondsPerAction * 1000;
   }
   return draft;
 }
@@ -75,11 +79,20 @@ export function markDraftReady(draft, side, { now = Date.now(), localStart = fal
 
 function moveToNextStep(draft, now) {
   draft.stepIndex += 1;
+  const seconds =
+    draft.stepIndex >= stepsOf(draft).length ? draft.waitingSeconds : draft.secondsPerAction;
   if (draft.stepIndex >= stepsOf(draft).length) {
     draft.phase = "waiting";
-    draft.deadline = now + draft.waitingSeconds * 1000;
-  } else {
-    draft.deadline = now + draft.secondsPerAction * 1000;
+  }
+  draft.deadline = draft.timed === false ? null : now + seconds * 1000;
+  return draft;
+}
+
+/** Ends the waiting phase of an untimed draft (its "Finish wait" button); a timed one ends on its clock. */
+export function finishWaiting(draft) {
+  if (draft.timed === false && draft.phase === "waiting") {
+    draft.phase = "complete";
+    draft.deadline = null;
   }
   return draft;
 }

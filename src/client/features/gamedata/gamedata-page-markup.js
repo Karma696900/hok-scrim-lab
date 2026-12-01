@@ -185,7 +185,7 @@ export function overview(view) {
         .join("")}</ul>`;
     })
     .join("");
-  return `<div class="gd-overview"><h2>${t("Choose a piece to see its details.")}</h2>${lists}</div>`;
+  return `<div class="gd-overview"><h2>${t("Choose a piece to see its details")}</h2>${lists}</div>`;
 }
 
 /** The way into the build lab with this piece already in a build. */

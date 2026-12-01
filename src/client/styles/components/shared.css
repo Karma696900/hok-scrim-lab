@@ -19,7 +19,6 @@ button.match:hover,
 a.match:hover {
   border-color: rgba(91, 155, 255, 0.5);
   background: rgba(91, 155, 255, 0.07);
-  transform: translateY(-1px);
 }
 .match__date b {
   display: block;
@@ -80,7 +79,6 @@ button.event:hover,
 a.event:hover {
   border-color: rgba(91, 155, 255, 0.5);
   background: rgba(91, 155, 255, 0.07);
-  transform: translateY(-1px);
 }
 .event .stack .emblem {
   --s: 46px;
@@ -91,7 +89,7 @@ a.event:hover {
 }
 .event small {
   display: block;
-  margin-top: 3px;
+  margin-top: 4px;
   color: var(--muted);
   font-size: 12px;
 }
@@ -122,7 +120,6 @@ a.event:hover {
 button.teamrow:hover,
 a.teamrow:hover {
   border-color: rgba(91, 155, 255, 0.5);
-  transform: translateY(-1px);
 }
 .teamrow .emblem {
   --s: 46px;
@@ -161,7 +158,6 @@ a.teamrow:hover {
 .quick:hover {
   border-color: rgba(91, 155, 255, 0.55);
   background: rgba(91, 155, 255, 0.08);
-  transform: translateY(-2px);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
 }
 .quick .ico {
@@ -180,7 +176,7 @@ a.teamrow:hover {
 .quick:hover .ico {
   background: var(--brand-strong);
   color: #fff;
-  box-shadow: var(--glow);
+  box-shadow: none;
 }
 .quick b {
   display: block;
@@ -214,7 +210,6 @@ a.teamrow:hover {
 }
 .article:hover {
   border-color: rgba(91, 155, 255, 0.5);
-  transform: translateY(-2px);
 }
 
 .article b {
@@ -251,8 +246,7 @@ a.teamrow:hover {
 }
 .hcard:hover {
   border-color: var(--brand);
-  transform: translateY(-4px);
-  box-shadow: 0 14px 34px rgba(47, 111, 232, 0.28);
+  box-shadow: none;
 }
 /* ---------- chat bubbles ---------- */
 .bubble {
@@ -279,7 +273,7 @@ a.teamrow:hover {
 .bubble--me .bubble__text {
   border-color: transparent;
   border-radius: 14px 14px 4px 14px;
-  background: linear-gradient(180deg, #3270eb, var(--brand-strong));
+  background: var(--brand-strong);
   color: #fff;
 }
 .bubble small {
@@ -315,7 +309,7 @@ a.teamrow:hover {
 }
 .steps i.on,
 .steps li.on {
-  background: linear-gradient(90deg, var(--brand-strong), var(--cyan));
+  background: var(--brand-strong);
 }
 
 /* ---------- small helpers ---------- */

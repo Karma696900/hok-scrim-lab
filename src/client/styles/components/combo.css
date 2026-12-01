@@ -42,8 +42,8 @@
 }
 .combo-step__num {
   position: absolute;
-  inset-block-end: -3px;
-  inset-inline-end: -5px;
+  inset-block-end: -4px;
+  inset-inline-end: -4px;
   display: grid;
   place-items: center;
   min-width: 18px;
@@ -52,7 +52,7 @@
   border-radius: 9px;
   background: var(--brand-strong);
   color: #fff;
-  font: 700 12px/1 var(--font-body);
+  font: 600 12px/1 var(--font-body);
 }
 .combo-step__hint {
   color: var(--muted);

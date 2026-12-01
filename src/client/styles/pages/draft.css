@@ -38,33 +38,17 @@
 }
 .dr-glow-side.blue {
   inset-inline-start: 0;
-  background: radial-gradient(
-    ellipse at 0% 30%,
-    color-mix(in srgb, var(--team-blue) 22%, transparent),
-    transparent 70%
-  );
+  background: none;
 }
 .dr-glow-side.red {
   inset-inline-end: 0;
-  background: radial-gradient(
-    ellipse at 100% 30%,
-    color-mix(in srgb, var(--team-red) 22%, transparent),
-    transparent 70%
-  );
+  background: none;
 }
 [dir="rtl"] .dr-glow-side.blue {
-  background: radial-gradient(
-    ellipse at 100% 30%,
-    color-mix(in srgb, var(--team-blue) 22%, transparent),
-    transparent 70%
-  );
+  background: none;
 }
 [dir="rtl"] .dr-glow-side.red {
-  background: radial-gradient(
-    ellipse at 0% 30%,
-    color-mix(in srgb, var(--team-red) 22%, transparent),
-    transparent 70%
-  );
+  background: none;
 }
 
 /* ---------- a side ---------- */
@@ -108,7 +92,6 @@
   display: -webkit-box;
   overflow: hidden;
   font: 700 clamp(19px, 1.6vw, 24px) / 1.05 var(--font-display);
-  letter-spacing: 0.03em;
   overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
@@ -117,9 +100,7 @@
 .team-side-label {
   display: block;
   margin-top: 4px;
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 .team-side-label.blue {
   color: var(--team-blue-text);
@@ -146,8 +127,8 @@
 }
 .team-slot-label h3 {
   color: var(--ink);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
+  font: 600 14px/1 var(--font-body);
+  text-transform: none;
 }
 .ban-slot-row {
   display: grid;
@@ -362,7 +343,7 @@
   height: 60px;
   align-content: center;
   justify-items: center;
-  gap: 3px;
+  gap: 4px;
   color: var(--ink);
   font-size: 12px;
 }
@@ -375,10 +356,8 @@
   max-width: 100%;
   min-height: 14px;
   overflow: hidden;
-  font: 700 12px/14px var(--font-display);
-  letter-spacing: 0.06em;
+  font: 600 12px/14px var(--font-body);
   text-overflow: ellipsis;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 .pick-role .lanes {
@@ -386,7 +365,7 @@
   justify-content: center;
   max-width: 100%;
   padding: 4px;
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--panel-soft) 70%, transparent);
 }
 .pick-role .lane {
@@ -401,7 +380,7 @@
   inset-block-end: 8px;
   inset-inline: 14px;
   display: grid;
-  gap: 3px;
+  gap: 4px;
   min-width: 0;
 }
 .dr-side.red .slot-words {
@@ -415,7 +394,6 @@
 .hero-slot .slot-words b {
   overflow: hidden;
   font: 700 clamp(18px, 1.5vw, 24px) / 1.05 var(--font-display);
-  letter-spacing: 0.03em;
   text-overflow: ellipsis;
   text-transform: uppercase;
   white-space: nowrap;

@@ -2976,3 +2976,12 @@
 3140|Demasiados intentos en esta cuenta. Podrás volver a intentarlo el {date}.
 3142|Hay números repartidos por el tablero. Tienes 5 segundos para recordar dónde están: después, o en cuanto toques el 1, se ocultan. Tócalos en orden desde el 1. Tres fallos terminan la partida.
 3143|Algunas bolas se iluminan, luego todas se ven iguales y se mueven. Cuando se detengan, toca las que estaban iluminadas. Cada nivel añade una bola que seguir y más bolas en el campo; tres vidas.
+3144|Sin temporizador
+3148|30 segundos por acción
+3149|Como en el juego: si se acaba el tiempo, se elige un héroe por ti y se omite el baneo.
+3150|Tómate todo el tiempo que necesites: nada se elige ni se omite por ti.
+3147|Temporizador del draft
+3145|Se puede elegir cualquier héroe, sea cual sea su rol · sin temporizador: tómate tu tiempo
+3146|Elige un héroe para banear · sin temporizador: tómate tu tiempo
+3151|Elige un temporizador de draft: 30 segundos por acción o sin temporizador.
+3152|Elige una pieza para ver sus detalles

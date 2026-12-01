@@ -7,7 +7,6 @@
   z-index: 85;
   inset: 0;
   background: var(--scrim);
-  backdrop-filter: blur(3px);
   animation: fade 200ms ease both;
 }
 
@@ -42,7 +41,7 @@
   }
   .nav-home,
   .nav-group__btn {
-    --nav-pad: 9px;
+    --nav-pad: 8px;
     font-size: 14px;
   }
 }
@@ -55,7 +54,6 @@
   .topbar {
     /* a blurred bar would become the containing block of the fixed drawer inside it; without the blur a bar that lets
        the page show through makes the text read under the buttons, so it is opaque */
-    backdrop-filter: none;
     background: var(--canvas);
     grid-template-columns: auto minmax(0, 1fr) auto;
     gap: 8px;
@@ -205,7 +203,6 @@
     padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line-soft);
     background: var(--chrome);
-    backdrop-filter: blur(14px);
   }
   .tabbar .tab {
     position: relative;
@@ -223,7 +220,6 @@
     color: var(--brand-ink);
   }
   .tabbar .tab.active .i {
-    filter: drop-shadow(0 0 8px var(--brand));
   }
   .tabbar .live {
     color: #fff;
@@ -232,10 +228,10 @@
     width: 44px;
     height: 44px;
     margin-top: -22px;
-    padding: 11px;
+    padding: 12px;
     border-radius: 50%;
-    background: linear-gradient(180deg, #3270eb, var(--brand-strong));
-    box-shadow: var(--glow);
+    background: var(--brand-strong);
+    box-shadow: none;
     color: #fff;
   }
   .tabbar .live span {
@@ -270,7 +266,6 @@
   .account-control .btn {
     padding-inline: 10px;
     font-size: 15px;
-    letter-spacing: 0.02em;
   }
   .topbar .field {
     min-width: 0;

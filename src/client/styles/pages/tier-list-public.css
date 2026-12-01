@@ -71,9 +71,6 @@
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
-.tlp-hero[data-source="editors"] small {
-  font-style: italic;
-}
 .tlp-unranked {
   margin: 0;
   color: var(--muted);
@@ -107,6 +104,9 @@
 .tlp-faq h3 {
   margin: 10px 0 0;
   font-size: 16px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .tlp-faq p {
   max-width: 75ch;

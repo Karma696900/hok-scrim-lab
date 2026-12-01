@@ -20,7 +20,7 @@
   position: absolute;
   inline-size: 16px;
   block-size: 16px;
-  border: 2px solid var(--brand);
+  border: 2px solid var(--line);
 }
 .au-qr__code::before {
   inset-block-start: 0;
@@ -70,7 +70,6 @@
     "Cascadia Code",
     Consolas,
     monospace;
-  letter-spacing: 0.08em;
   overflow-wrap: anywhere;
   user-select: all;
 }
@@ -97,7 +96,6 @@
   content: counter(code, decimal-leading-zero);
   color: var(--faint);
   font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.06em;
 }
 .recovery-codes code {
   direction: ltr;
@@ -108,7 +106,6 @@
     Menlo,
     Consolas,
     monospace;
-  letter-spacing: 0.08em;
   text-transform: none;
   user-select: all;
 }
@@ -205,7 +202,6 @@
   }
   .recovery-codes code {
     font-size: 14px;
-    letter-spacing: 0.04em;
   }
   .field--code input {
     font-size: 26px;

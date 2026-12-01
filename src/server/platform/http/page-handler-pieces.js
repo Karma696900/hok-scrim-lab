@@ -15,7 +15,7 @@ const plain = text =>
 const DESCRIPTION_ROOM = 160;
 
 /** "+80 Physical Attack, +10% Cooldown Reduction": the numbers of a piece, in the order they were entered. */
-function statsLine(piece, catalog) {
+export function statsLine(piece, catalog) {
   const stats = new Map((catalog.stats ?? []).map(stat => [stat.id, stat]));
   return (piece.stats ?? [])
     .map(entry => ({ stat: stats.get(entry.statId), value: entry.value }))

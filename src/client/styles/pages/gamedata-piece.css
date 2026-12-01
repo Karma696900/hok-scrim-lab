@@ -8,7 +8,7 @@
 }
 /* the sheet is part of the page here: never fixed over it, never cut to the height of the screen */
 .gd-detail.gd-detail--page {
-  position: relative; /* not static: the corner brackets of the card are placed on it */
+  position: relative;
   inset: auto;
   z-index: auto;
   max-width: none;
@@ -25,9 +25,8 @@
 }
 .gd-more h2 {
   margin: 0;
-  font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 18px/1 var(--font-body);
+  text-transform: none;
 }
 .gd-all {
   justify-self: start;

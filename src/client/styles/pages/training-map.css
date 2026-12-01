@@ -111,7 +111,7 @@
   top: 100%;
   inset-inline-start: 50%;
   translate: -50% 4px;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 6px;
   background: rgba(8, 13, 23, 0.85);
   color: #fff;
@@ -169,9 +169,8 @@
 .mapwho h2 {
   margin-bottom: 8px;
   color: var(--muted);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
+  text-transform: none;
 }
 .legend-side.blue {
   --pc: var(--team-blue-text);

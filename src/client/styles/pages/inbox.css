@@ -42,10 +42,8 @@
   border-radius: var(--r-sm);
   background: none;
   color: var(--muted);
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.06em;
+  font: 600 15px/1 var(--font-body);
   text-align: start;
-  text-transform: uppercase;
   transition:
     border-color 160ms,
     background 160ms,
@@ -140,7 +138,7 @@
 }
 .th p,
 .ib-inv p {
-  margin-top: 3px;
+  margin-top: 4px;
   overflow: hidden;
   color: var(--muted);
   font-size: 13px;
@@ -153,7 +151,7 @@
   flex: none;
   border-radius: 50%;
   background: var(--brand);
-  box-shadow: 0 0 8px var(--brand);
+  box-shadow: none;
 }
 .notif .ico {
   display: grid;
@@ -205,7 +203,7 @@
 }
 .chat-head h2 {
   font: 700 24px/1 var(--font-display);
-  letter-spacing: 0.04em;
+
   text-transform: uppercase;
 }
 .chat-head small {
@@ -266,7 +264,6 @@
 .reqnote {
   margin-top: 4px;
   color: var(--muted);
-  font-style: italic;
 }
 .counter-fields {
   display: flex;
@@ -289,7 +286,7 @@
 .sysmsg {
   align-self: center;
   padding: 6px 14px;
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--tint-2);
   color: var(--muted);
   font-size: 12px;
@@ -459,7 +456,5 @@
 .threads .subheading {
   margin: 14px 4px 6px;
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }

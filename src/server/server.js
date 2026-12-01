@@ -16,6 +16,7 @@ import { createExportService } from "./features/export/export-service.js";
 import { createImageProxy } from "./features/media/image-proxy.js";
 import { FRAME_PATHS, ROOM_FRAME_PATH, TRAINING_PATHS } from "./platform/http/page-handler.js";
 import { createPrerenderer } from "./platform/http/prerender.js";
+import { createShareImages } from "./platform/share/share-image.js";
 import { createProvider } from "./features/translations/providers/translation-providers.js";
 import { createTranslationService } from "./features/translations/translation-service.js";
 import { createPdfExporter } from "./features/export/pdf-exporter.js";
@@ -80,6 +81,15 @@ const prerender = config.prerender
       registration: config.registrationEnabled
     })
   : null;
+// the picture a shared link shows, drawn by the same Chromium as the first screens (none without it: the site's own one)
+const shareImages = config.prerender
+  ? createShareImages({
+      launch: launchChromium,
+      store,
+      host: new URL(config.appOrigin || "https://hok-scrim-lab.com").host,
+      logger
+    })
+  : null;
 const translations = createTranslationService({
   store,
   provider: createProvider(config.translation),
@@ -96,6 +106,7 @@ const app = createApp({
   exportService,
   imageProxy,
   prerender,
+  shareImages,
   translations,
   logger
 });
@@ -189,6 +200,7 @@ const shutdown = createShutdown({
     await translations.stop();
     clearInterval(purgeTimer);
     await prerender?.close();
+    shareImages?.close();
     await store.closeDatabase();
   }
 });

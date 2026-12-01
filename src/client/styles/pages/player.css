@@ -11,15 +11,13 @@
   border-radius: 50%;
   box-shadow:
     0 0 0 4px var(--panel-soft),
-    0 0 0 6px var(--brand),
-    0 0 48px color-mix(in srgb, var(--brand) 45%, transparent);
+    0 0 0 6px var(--brand);
 }
 .pl-tag {
   display: inline-block;
   margin-inline-end: 14px;
   color: var(--brand-ink);
   font: 700 20px/1 var(--font-display);
-  letter-spacing: 0.1em;
 }
 .pl-chips {
   display: inline-flex;
@@ -70,7 +68,6 @@
 }
 .pl-hero:hover,
 .pl-hero:focus-visible {
-  transform: translateY(-3px);
   border-color: var(--brand);
 }
 /* the portrait of the card (and what stands in for it): not the lane logos, which are pictures too */
@@ -112,7 +109,6 @@
 .pl-hero__name b {
   overflow: hidden;
   font: 700 20px/1.05 var(--font-display);
-  letter-spacing: 0.04em;
   text-overflow: ellipsis;
   text-transform: uppercase;
   white-space: nowrap;
@@ -180,18 +176,15 @@
 .pl-team:hover,
 .pl-team:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-1px);
 }
 .pl-team .row__body b {
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .pl-team .row__body b small {
   margin-inline-start: 8px;
   color: var(--muted);
   font: 600 13px/1 var(--font-body);
-  letter-spacing: 0.08em;
 }
 .pl-team .row__body > small {
   white-space: normal;

@@ -58,6 +58,29 @@ export const CONTROLS = [
   }
 ];
 
+/** The clock of the drafts of a series (owner, 2026-11-30: "sans timer du tout", for every rule). */
+export const TIMERS = [
+  {
+    id: "timed",
+    title: () => t("30 seconds per action"),
+    text: () => t("Like in the game: on time-out a hero is picked for you and a ban is skipped.")
+  },
+  {
+    id: "untimed",
+    title: () => t("No timer"),
+    text: () => t("Take all the time you need: nothing is picked or skipped for you.")
+  }
+];
+
+/** The timer chosen last in this browser: the next series starts with it. */
+export function rememberedTimer() {
+  try {
+    return localStorage.getItem("hok.draftTimer") === "untimed" ? "untimed" : "timed";
+  } catch {
+    return "timed";
+  }
+}
+
 /**
  * The order of the steps of a rule, in runs of the same action: one small square per step, blue or red for
  * the side that plays it, a ban sign or a tick for what it does.
@@ -105,6 +128,9 @@ const ruleTile = mode =>
 const rulePanel = mode =>
   `<div class="sc-rule-panel" data-rule-panel="${mode.id}"${state.gameMode === mode.id ? "" : " hidden"}><p>${mode.text()}</p>${orderStrip(mode.steps)}</div>`;
 
+const timerRow = (timer, chosen) =>
+  `<button type="button" class="sc-control" data-action="set-draft-mode" data-timer="${timer.id}" aria-pressed="${chosen === timer.id}"><b>${timer.title()}</b><small>${timer.text()}</small></button>`;
+
 const controlRow = control =>
   `<button type="button" class="sc-control" data-action="set-draft-mode" data-mode="${control.id}" aria-pressed="${state.draftMode === control.id}"><b>${control.title()}</b><small>${control.text()}</small></button>`;
 
@@ -130,6 +156,9 @@ export function renderNewSeriesForm() {
       <fieldset class="sc-fieldset"><legend class="label">${t("Draft control")}</legend>
         <div class="sc-controls" role="group" aria-label="${t("Draft control")}">${CONTROLS.map(controlRow).join("")}</div>
         <p class="muted sc-note" data-draft-mode-note>${state.draftMode === "online" && !state.auth.user ? t("Google sign-in is required to create an online room.") : ""}</p>
+      </fieldset>
+      <fieldset class="sc-fieldset"><legend class="label">${t("Draft timer")}</legend>
+        <div class="sc-controls" role="group" aria-label="${t("Draft timer")}">${TIMERS.map(timer => timerRow(timer, rememberedTimer())).join("")}</div>
       </fieldset>
       <button class="btn btn--primary btn--lg btn--block" type="submit">${t("Create series")}${icon("arrow")}</button>
     </form>

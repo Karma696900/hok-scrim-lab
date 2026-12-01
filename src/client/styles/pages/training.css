@@ -42,7 +42,6 @@
 }
 .trn-tab:hover {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .trn-tab.on {
   border-color: var(--brand);
@@ -78,7 +77,6 @@
 }
 .trn-tab__name {
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .trn-tab__line {
@@ -124,9 +122,8 @@
 }
 .trn-sec h2 {
   color: var(--muted);
-  font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 18px/1 var(--font-body);
+  text-transform: none;
 }
 .trn-steps {
   margin: 0;
@@ -179,7 +176,6 @@
 }
 .trn-feature h2 {
   font: 700 44px/1 var(--font-display);
-  letter-spacing: 0.03em;
 }
 .trn-feature__roles {
   color: var(--muted);
@@ -226,6 +222,9 @@
 }
 .trn-mod .card__head h2 {
   font-size: 18px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .trn-mod > p.muted {
   margin-bottom: 10px;
@@ -318,8 +317,8 @@
 .trn-pick__head h2 {
   flex: 1;
   min-width: 0;
-  font: 700 18px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
+  font: 600 18px/1.1 var(--font-body);
+  text-transform: none;
 }
 .trn-pick__toggle {
   display: none;
@@ -348,9 +347,7 @@
   border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
   transition:
     border-color 160ms,
     background 160ms;

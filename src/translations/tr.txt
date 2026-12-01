@@ -2976,3 +2976,12 @@
 3140|Bu hesapta çok fazla deneme yapıldı. {date} itibarıyla tekrar deneyebilirsin.
 3142|Sayılar tahtaya dağılmış durumda. Nerede olduklarını hatırlamak için 5 saniyen var: sonra, ya da 1'e dokunduğun anda gizlenirler. 1'den başlayarak sırayla dokun. Üç hata oyunu bitirir.
 3143|Bazı toplar yanar, sonra hepsi aynı görünür ve hareket eder. Durduklarında yanmış olanlara dokun. Her seviye takip edilecek bir top ve sahaya daha fazla top ekler; üç can.
+3144|Süresiz
+3148|Eylem başına 30 saniye
+3149|Oyundaki gibi: süre dolunca senin yerine bir kahraman seçilir ve yasak atlanır.
+3150|İstediğin kadar düşün: senin yerine hiçbir şey seçilmez veya atlanmaz.
+3147|Draft süresi
+3145|Rolü ne olursa olsun her kahraman seçilebilir · süresiz: acele etme
+3146|Yasaklamak için bir kahraman seç · süresiz: acele etme
+3151|Bir draft süresi seç: eylem başına 30 saniye veya süresiz.
+3152|Ayrıntıları görmek için bir parça seçin

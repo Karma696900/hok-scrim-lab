@@ -167,7 +167,7 @@
 }
 .sim-target__name {
   overflow: hidden;
-  font: 700 12px/1.1 var(--font-body);
+  font: 600 12px/1.1 var(--font-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -234,7 +234,6 @@
   max-width: 54px;
   overflow: hidden;
   font: 600 12px/1 var(--font-body);
-  letter-spacing: -0.02em;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -245,7 +244,7 @@
 .sim-home.is-recalling::before {
   content: "";
   position: absolute;
-  inset: -5px;
+  inset: -4px;
   border-radius: 50%;
   background: conic-gradient(#f2c94c calc(var(--fill, 0) * 360deg), rgba(232, 238, 247, 0.16) 0);
   mask: radial-gradient(closest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
@@ -277,7 +276,7 @@
   display: grid;
   place-items: center;
   color: #fff;
-  font: 800 16px/1 var(--font-body);
+  font: 600 16px/1 var(--font-body);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
   pointer-events: none;
 }
@@ -323,7 +322,7 @@
   padding: 0;
   border: 2px solid #b9a8ff;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 40%, #8b6cff, #4b2fb8);
+  background: none;
   color: #fff;
   cursor: pointer;
 }
@@ -335,7 +334,6 @@
   max-width: 54px;
   overflow: hidden;
   font: 600 12px/1 var(--font-body);
-  letter-spacing: -0.02em;
   text-overflow: ellipsis;
   white-space: nowrap;
 }

@@ -16,7 +16,6 @@
   padding-inline: 24px;
   border-bottom: 1px solid var(--gild-line, var(--line-soft));
   background: var(--chrome);
-  backdrop-filter: blur(14px);
 }
 /* The sign-in pages and the welcome pages cover the whole screen: the bars under them cannot be seen, so the Tab key
    and the screen readers must not go there either. */
@@ -36,7 +35,6 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
 .logo b {
   display: block;
   font: 700 16px/1.05 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .topbar .field {
@@ -82,7 +80,7 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
   height: 46px;
   padding: 0 12px 0 6px;
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: none;
   text-align: start;
   transition-property: var(--fx);
@@ -135,7 +133,6 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
   background: none;
   color: var(--muted);
   font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   cursor: pointer;
@@ -344,7 +341,6 @@ main#view {
 }
 .page-head h1 {
   font: 700 44px/1 var(--font-display);
-  letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 /* the short gold rule under the title of every page */

@@ -19,9 +19,7 @@
   align-items: center;
   gap: 10px;
   min-width: 0;
-  font: 700 15px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 15px/1.1 var(--font-body);
 }
 .tier-move__face {
   flex: none;
@@ -45,11 +43,9 @@
   background: var(--tint-3);
   color: var(--ink);
   font: 700 17px/1 var(--font-display);
-  letter-spacing: 0.04em;
   transition: transform 160ms var(--ease);
 }
 .tier-move__to:hover {
-  transform: translateY(-2px);
 }
 .tier-move__to[data-tier] {
   border-color: transparent;
@@ -96,7 +92,6 @@
 }
 .tl-empty p b {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .tl-empty p span {

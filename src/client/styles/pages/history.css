@@ -21,6 +21,9 @@
 }
 .hi-module .card__head h2 {
   font-size: 18px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 
 /* the wins of each side: two big numbers around the ring of the share (the ring only when the sample allows it) */
@@ -40,9 +43,7 @@
   font-variant-numeric: tabular-nums;
 }
 .hi-wins__side span {
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .hi-wins__side.blue {
   color: var(--team-blue-text);
@@ -105,7 +106,7 @@
   position: absolute;
   inset-block-end: 0;
   inset-inline: 0;
-  padding: 18px 4px 5px;
+  padding: 18px 4px 4px;
   background: linear-gradient(
     0deg,
     color-mix(in srgb, var(--panel-soft) 92%, transparent),
@@ -119,7 +120,6 @@
 .hi-hero:hover .hi-hero__art,
 .hi-hero:focus-visible .hi-hero__art {
   box-shadow: 0 0 0 2px var(--brand);
-  transform: translateY(-2px);
 }
 .hi-hero b {
   max-width: 100%;
@@ -249,9 +249,9 @@
 }
 .hi-preset {
   height: 30px;
-  padding: 0 11px;
+  padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
   font: 600 12px/1 var(--font-body);
@@ -284,7 +284,7 @@
 }
 .hi-range__track i {
   position: absolute;
-  inset-block: -5px;
+  inset-block: -4px;
   inset-inline-start: calc(var(--p) * 1%);
   width: 4px;
   margin-inline-start: -2px;
@@ -345,9 +345,7 @@
 }
 .hero-stats-head {
   color: var(--faint);
-  font: 700 12px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 12px/1 var(--font-body);
 }
 .hero-stats-row {
   min-height: 60px;
@@ -370,10 +368,8 @@
   border: 0;
   background: none;
   color: var(--ink);
-  font: 700 17px/1.2 var(--font-display);
-  letter-spacing: 0.03em;
+  font: 600 17px/1.2 var(--font-body);
   text-align: start;
-  text-transform: uppercase;
 }
 .hero-cell .pt {
   box-shadow: 0 0 0 1px var(--gild-line);

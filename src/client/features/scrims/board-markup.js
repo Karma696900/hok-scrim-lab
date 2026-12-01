@@ -181,7 +181,8 @@ function lobbyHtml(series) {
         bestOf: series.bestOf
       })
     ],
-    ...(control ? [[t("Draft control"), control.title()]] : [])
+    ...(control ? [[t("Draft control"), control.title()]] : []),
+    [t("Draft timer"), series.timed === false ? t("No timer") : t("30 seconds per action")]
   ];
   return `<div class="sr-lobby"><section class="card sr-order rise"><div class="card__head"><h2>${t("Draft order")}</h2></div><ol>${steps}</ol></section><section class="card sr-rules rise"><div class="card__head"><h2>${t("Summary")}</h2></div><dl class="sr-facts">${facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl><p class="muted">${mode.text()}</p>${control ? `<p class="muted">${control.text()}</p>` : ""}</section>${rosterHtml()}</div>`;
 }

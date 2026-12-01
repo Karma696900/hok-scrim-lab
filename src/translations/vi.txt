@@ -2976,3 +2976,12 @@
 3140|Tài khoản này đã thử quá nhiều lần. Bạn có thể thử lại vào {date}.
 3142|Các con số nằm rải rác trên bảng. Bạn có 5 giây để nhớ vị trí của chúng: sau đó, hoặc ngay khi bạn chạm vào số 1, chúng sẽ bị che đi. Chạm theo thứ tự từ 1. Ba lần sai sẽ kết thúc lượt chơi.
 3143|Một số quả bóng sáng lên, sau đó tất cả trông giống nhau và di chuyển. Khi chúng dừng lại, hãy chạm vào những quả đã sáng. Mỗi cấp thêm một quả bóng cần theo dõi và thêm bóng trên sân; ba mạng.
+3144|Không giới hạn thời gian
+3148|30 giây mỗi lượt
+3149|Như trong game: hết giờ thì một tướng được chọn thay bạn và lượt cấm bị bỏ qua.
+3150|Cứ thong thả: không có gì được chọn hay bỏ qua thay bạn.
+3147|Thời gian cấm chọn
+3145|Có thể chọn bất kỳ tướng nào, dù vai trò gì · không giới hạn thời gian: cứ thong thả
+3146|Chọn một tướng để cấm · không giới hạn thời gian: cứ thong thả
+3151|Chọn thời gian cấm chọn: 30 giây mỗi lượt hoặc không giới hạn.
+3152|Chọn một mục để xem chi tiết

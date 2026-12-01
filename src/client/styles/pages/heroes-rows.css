@@ -70,7 +70,6 @@
 .hl-more h2 {
   margin-bottom: 16px;
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .hl-more ul {
@@ -113,15 +112,14 @@
 .hl-admin .btn {
   height: auto;
   min-height: 34px;
-  padding-block: 7px;
+  padding-block: 8px;
   line-height: 1.15;
   text-align: center;
   white-space: normal;
 }
 .hl-admin h2 {
-  font: 700 16px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 16px/1 var(--font-body);
+  text-transform: none;
 }
 
 /* ---------- narrow screens ---------- */

@@ -29,8 +29,6 @@
   padding: 10px 10px 6px;
   color: var(--faint);
   font: 600 12px/1 var(--font-body);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 .palette__item {
   display: flex;

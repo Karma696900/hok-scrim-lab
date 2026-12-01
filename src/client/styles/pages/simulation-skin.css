@@ -26,7 +26,7 @@
 }
 .sim-game--play .sim-aim--attack {
   border: 0;
-  background: radial-gradient(circle at 50% 28%, #4a3a26, #1c140c 66%);
+  background: none;
   color: #f6e6b8;
   box-shadow:
     0 0 0 3px var(--groove),
@@ -43,10 +43,10 @@
 .sim-game--play .sim-aim:active {
   scale: 1;
   translate: 0 2px;
-  background: radial-gradient(circle at 50% 40%, #22364a, #08121a 70%);
+  background: none;
 }
 .sim-game--play .sim-aim--attack:active {
-  background: radial-gradient(circle at 50% 40%, #3a2c1c, #140e08 70%);
+  background: none;
 }
 
 /* Recall, Recovery and the spell: each its colour */
@@ -61,16 +61,16 @@
     var(--lift);
 }
 .sim-game--play .sim-home--recall {
-  background: radial-gradient(circle at 50% 30%, #3f86d6, #10284a 70%);
+  background: none;
 }
 .sim-game--play .sim-home--recover {
-  background: radial-gradient(circle at 50% 30%, #3fae6a, #0e2c1c 70%);
+  background: none;
 }
 .sim-game--play .sim-spell {
   /* centred: the board's spell row packs its button's content at the start, which pushed the name ("Flash") past
      the round button's edge */
   justify-content: center;
-  background: radial-gradient(circle at 50% 30%, #c79a3c, #2e1f08 70%);
+  background: none;
 }
 .sim-game--play .sim-home svg,
 .sim-game--play .sim-spell svg {
@@ -87,7 +87,6 @@
   box-shadow:
     0 0 0 2px var(--groove),
     0 0 0 3px #34d399,
-    0 0 14px rgba(52, 211, 153, 0.6),
     var(--lift);
 }
 
@@ -96,7 +95,7 @@
 .sim-home__art,
 .sim-spell__art {
   position: absolute;
-  inset: 3px;
+  inset: 4px;
   width: calc(100% - 6px);
   height: calc(100% - 6px);
   border-radius: 50%;
@@ -125,11 +124,7 @@
 .sim-game--play .sim-call {
   --call: #8fc3ff;
   border: 0;
-  background: radial-gradient(
-    circle at 50% 30%,
-    color-mix(in srgb, var(--call) 34%, #16263a),
-    #08111c 72%
-  );
+  background: none;
   color: var(--call);
   box-shadow:
     0 0 0 2px var(--groove),
@@ -183,7 +178,6 @@
 .sim-game--play .sim-stick {
   border: 1px solid rgba(228, 207, 147, 0.3);
   background:
-    radial-gradient(circle, transparent 55%, rgba(228, 207, 147, 0.1) 56% 58%, transparent 59%),
     conic-gradient(
       from -4deg,
       rgba(228, 207, 147, 0.5) 0 8deg,
@@ -200,7 +194,7 @@
 }
 .sim-game--play .sim-stick__knob {
   border: 0;
-  background: radial-gradient(circle at 45% 35%, #3a5068, #142230 70%);
+  background: none;
   box-shadow:
     0 0 0 2px var(--groove),
     0 0 0 4px var(--brass),
@@ -209,11 +203,10 @@
 }
 .sim-game--play .sim-stick.is-held .sim-stick__knob {
   border: 0;
-  background: radial-gradient(circle at 45% 35%, #4a6684, #182a3c 70%);
+  background: none;
   box-shadow:
     0 0 0 2px var(--groove),
     0 0 0 4px var(--brass-light),
-    0 0 12px rgba(240, 214, 140, 0.4),
     var(--lift);
 }
 
@@ -231,7 +224,7 @@
 }
 .sim-game--play .sim-hud__button {
   border: 1px solid rgba(228, 207, 147, 0.3);
-  background: radial-gradient(circle at 50% 30%, #22384c, #0b1620 70%);
+  background: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -279,21 +272,15 @@
 }
 .sim-game--play .sim-minion[data-kind="vanguard"] .sim-minion__face {
   border-color: #b67df5;
-  box-shadow:
-    0 0 0 1px rgba(0, 0, 0, 0.7),
-    0 0 12px rgba(182, 125, 245, 0.75);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7);
 }
 .sim-game--play .sim-minion[data-kind="shadow-vanguard"] .sim-minion__face {
   border-color: #7d3fd0;
-  box-shadow:
-    0 0 0 1px rgba(0, 0, 0, 0.7),
-    0 0 16px rgba(110, 40, 200, 0.9);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7);
 }
 .sim-game--play .sim-minion[data-kind="tempest-vanguard"] .sim-minion__face {
   border-color: #f4d06b;
-  box-shadow:
-    0 0 0 1px rgba(0, 0, 0, 0.7),
-    0 0 14px rgba(244, 208, 107, 0.85);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.7);
 }
 
 /* the jungle's monsters stand in a ring of their camp's colour; the buffs, the Tyrant, the Overlord and the Tempest

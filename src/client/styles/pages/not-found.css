@@ -18,17 +18,11 @@
   padding: 40px 48px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      110% 120% at 88% 0%,
-      color-mix(in srgb, var(--brand) 26%, transparent),
-      transparent 62%
-    ),
-    linear-gradient(
-      135deg,
-      color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
-      var(--panel-soft)
-    );
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
+    var(--panel-soft)
+  );
   color: var(--ink);
   overflow: hidden;
 }
@@ -68,7 +62,6 @@
 .nf-code {
   align-self: center;
   font: 700 clamp(120px, 17vw, 240px) / 0.8 var(--font-display);
-  letter-spacing: 0.02em;
 }
 .nf-stage__main {
   display: grid;
@@ -100,7 +93,7 @@
 .nf-path code {
   direction: ltr;
   unicode-bidi: isolate;
-  padding: 3px 10px;
+  padding: 4px 10px;
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--panel-soft) 80%, transparent);

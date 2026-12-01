@@ -2976,3 +2976,12 @@
 3140|Terlalu banyak percobaan pada akun ini. Kamu bisa mencoba lagi pada {date}.
 3142|Angka-angka tersebar di papan. Kamu punya 5 detik untuk mengingat letaknya: setelah itu, atau begitu kamu menyentuh angka 1, angka-angka itu disembunyikan. Sentuh berurutan mulai dari 1. Tiga kesalahan mengakhiri permainan.
 3143|Beberapa bola menyala, lalu semuanya terlihat sama dan bergerak. Saat berhenti, sentuh bola yang tadi menyala. Setiap level menambah satu bola untuk diikuti dan lebih banyak bola di lapangan; tiga nyawa.
+3144|Tanpa timer
+3148|30 detik per aksi
+3149|Seperti di game: jika waktu habis, hero dipilihkan untukmu dan ban dilewati.
+3150|Pakai waktu sesukamu: tidak ada yang dipilih atau dilewati untukmu.
+3147|Timer draft
+3145|Hero apa pun bisa dipilih, apa pun perannya · tanpa timer: santai saja
+3146|Pilih hero untuk di-ban · tanpa timer: santai saja
+3151|Pilih timer draft: 30 detik per aksi atau tanpa timer.
+3152|Pilih satu bagian untuk melihat detailnya

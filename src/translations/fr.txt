@@ -2976,3 +2976,12 @@
 3140|Trop d'essais sur ce compte. Vous pourrez réessayer le {date}.
 3142|Des chiffres sont éparpillés sur le plateau. Tu as 5 secondes pour retenir où ils sont : ensuite, ou dès que tu touches le 1, ils sont cachés. Touche-les dans l'ordre à partir de 1. Trois erreurs mettent fin à la partie.
 3143|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touche celles qui étaient allumées. Chaque niveau ajoute une balle à suivre et plus de balles sur le terrain ; trois vies.
+3144|Sans timer
+3148|30 secondes par action
+3149|Comme en jeu : si le temps est écoulé, un héros est choisi pour toi et un ban est passé.
+3150|Prends tout ton temps : rien n'est choisi ni passé à ta place.
+3147|Timer de la draft
+3145|N'importe quel héros peut être choisi, quel que soit son rôle · sans timer : prends ton temps
+3146|Choisis un héros à bannir · sans timer : prends ton temps
+3151|Choisis un timer de draft : 30 secondes par action ou sans timer.
+3152|Choisissez une pièce pour voir ses détails

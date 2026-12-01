@@ -55,7 +55,7 @@
   align-items: center;
   gap: 10px;
   width: 100%;
-  padding: 5px 8px;
+  padding: 4px 8px;
   /* the list of the 119 heroes scrolls inside its box: the rows out of it are neither laid out nor painted */
   content-visibility: auto;
   contain-intrinsic-size: auto 46px;
@@ -190,7 +190,6 @@
 }
 .bed-variants button b {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .bed-variants button span {
@@ -337,7 +336,7 @@
   height: 44px;
   padding: 0 12px 0 4px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--ink);
   font: 600 13px/1 var(--font-body);
@@ -350,7 +349,6 @@
 }
 .bed-pal:hover:not(:disabled) {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .bed-pal:disabled {
   opacity: 0.45;

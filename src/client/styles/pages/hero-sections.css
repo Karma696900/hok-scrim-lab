@@ -16,7 +16,7 @@
   display: inline-flex;
   align-items: center;
   height: 26px;
-  padding: 0 11px;
+  padding: 0 12px;
   border: 1px solid color-mix(in srgb, var(--tc, var(--muted)) 60%, transparent);
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--tc, var(--muted)) 14%, transparent);
@@ -71,7 +71,6 @@
 .skill-tab small {
   color: var(--brand-ink);
   font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .skill-tab b {
@@ -79,7 +78,6 @@
   overflow: hidden;
   color: var(--ink);
   font: 700 17px/1.15 var(--font-display);
-  letter-spacing: 0.03em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
@@ -89,7 +87,6 @@
   border-color: var(--brand);
 }
 .skill-tab:hover .sk__frame {
-  transform: scale(1.05);
 }
 .skill-tab.on {
   border-color: var(--brand);
@@ -128,13 +125,12 @@
   width: 72px;
   height: 72px;
   flex: none;
-  border: 2px solid var(--brand);
+  border: 2px solid var(--line);
   border-radius: 16px;
   object-fit: cover;
 }
 .skdetail__head h3 {
   font: 700 36px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
   text-wrap: balance;
 }
@@ -160,9 +156,7 @@
 }
 .skmeta dt {
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 .skmeta dd {
   display: flex;
@@ -170,7 +164,6 @@
   gap: 8px;
   margin: 6px 0 0;
   font: 700 36px/1 var(--font-display);
-  letter-spacing: 0.02em;
 }
 .skmeta .i {
   width: 22px;
@@ -223,14 +216,12 @@
 .hs-bigskills__icon {
   width: 96px;
   height: 96px;
-  border: 2px solid var(--brand);
+  border: 2px solid var(--line);
   border-radius: 18px;
   object-fit: cover;
 }
 .hs-bigskills b {
-  font: 700 17px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font: 600 17px/1.1 var(--font-body);
 }
 .hs-bigskills small {
   color: var(--muted);
@@ -266,14 +257,13 @@
   place-items: center;
   width: 48px;
   height: 48px;
-  border: 1px solid var(--brand);
+  border: 1px solid var(--line);
   border-radius: 50%;
   color: var(--brand-ink);
   font: 700 24px/1 var(--font-display);
 }
 .combo-row h3 {
   font: 700 24px/1.15 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .combo-row__text p {
@@ -342,7 +332,6 @@
 }
 .patch-head strong {
   font: 700 28px/1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 .patch-summary {
   color: var(--ink);
@@ -366,9 +355,7 @@
   object-fit: cover;
 }
 .patch-change strong {
-  font: 700 17px/1.2 var(--font-display);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font: 600 17px/1.2 var(--font-body);
 }
 .patch-text {
   margin: 4px 0 0;
@@ -440,11 +427,11 @@
 .skill-tag {
   border: 1px solid var(--tone, var(--line));
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   --tone-light: color-mix(in srgb, var(--tone, #98a0ae) 55%, #ffffff);
   color: var(--tone-light);
   border-radius: var(--r-sm);
-  padding: 3px 9px;
+  padding: 4px 8px;
 }
 
 @media (max-width: 1000px) {

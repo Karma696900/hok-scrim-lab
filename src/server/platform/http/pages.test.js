@@ -155,6 +155,21 @@ const head = html => ({
 });
 
 describe("pages over HTTP", { skip }, () => {
+  test("a page that is there shares its own picture, in its language; a missing page shares the site's", async () => {
+    const shared = async path =>
+      (await (await fetch(`${app.baseUrl}${path}`)).text()).match(
+        /<meta property="og:image" content="([^"]*)"/
+      )?.[1];
+    assert.equal(await shared("/scrims"), `${app.baseUrl}/share-image/en/scrims.jpg`);
+    assert.equal(await shared("/fr/scrims"), `${app.baseUrl}/share-image/fr/scrims.jpg`);
+    assert.equal(await shared("/"), `${app.baseUrl}/share-image/en/index.jpg`);
+    assert.equal(await shared("/no-such-page"), `${app.baseUrl}/og-image.png`);
+    // the test server has no Chromium: the picture's address sends the site's own one
+    const picture = await fetch(`${app.baseUrl}/share-image/en/scrims.jpg`, { redirect: "manual" });
+    assert.equal(picture.status, 302);
+    assert.equal(picture.headers.get("location"), "/og-image.png");
+  });
+
   test("each public page has its own title, description and canonical URL, and is indexable", async () => {
     const seen = new Set();
     for (const path of ["/", "/heroes", "/tier-lists"]) {

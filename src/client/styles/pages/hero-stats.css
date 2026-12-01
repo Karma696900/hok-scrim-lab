@@ -9,9 +9,7 @@
 }
 .window-picker label {
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 .window-picker .field {
   min-width: 190px;
@@ -25,9 +23,8 @@
 .tournament-rule-card h3,
 .pair-column h3 {
   margin-bottom: 14px;
-  font: 700 18px/1.1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 18px/1.1 var(--font-body);
+  text-transform: none;
 }
 .tournament-rule-stats {
   display: flex;
@@ -55,6 +52,9 @@
 .tournament-rule-card.is-quiet h3 {
   margin: 0;
   font-size: 16px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .tournament-rule-card.is-quiet p {
   font-size: 14px;
@@ -97,13 +97,10 @@
 .figure__value {
   font: 700 48px/1 var(--font-display);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.01em;
 }
 .figure__label {
   color: var(--muted);
-  font: 700 13px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 13px/1.2 var(--font-body);
 }
 .figure .meter-track {
   margin-top: 6px;
@@ -166,7 +163,7 @@
   display: block;
   width: 100%;
   height: 8px;
-  margin-top: 5px;
+  margin-top: 4px;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -366,15 +363,13 @@ span.hero-avatar {
 .hs-stats th {
   padding: 0 12px 10px;
   color: var(--muted);
-  font: 700 13px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 13px/1.2 var(--font-body);
 }
 .hs-stats thead th:first-child {
   padding-inline-start: 0;
 }
 .hs-stats tbody th {
-  padding: 11px 12px 11px 0;
+  padding: 12px 12px 12px 0;
   border-top: 1px solid var(--line-soft);
   color: var(--ink);
   font: 600 15px/1.3 var(--font-body);
@@ -383,7 +378,7 @@ span.hero-avatar {
   text-transform: none;
 }
 .hs-stats td {
-  padding: 11px 12px;
+  padding: 12px 12px;
   border-top: 1px solid var(--line-soft);
   font-variant-numeric: tabular-nums;
 }
@@ -392,7 +387,6 @@ span.hero-avatar {
 }
 .hs-stats td b {
   font: 700 20px/1 var(--font-display);
-  letter-spacing: 0.02em;
 }
 .hs-stats th.level-now {
   color: var(--brand-ink);
@@ -407,9 +401,7 @@ span.hero-avatar {
 .lvl b {
   min-width: 78px;
   color: var(--ink);
-  font: 700 16px/1 var(--font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font: 600 16px/1 var(--font-body);
 }
 .hero-edit {
   margin-top: 16px;

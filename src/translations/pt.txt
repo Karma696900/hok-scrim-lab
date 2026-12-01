@@ -2976,3 +2976,12 @@
 3140|Tentativas demais nesta conta. Você poderá tentar novamente em {date}.
 3142|Há números espalhados pelo tabuleiro. Você tem 5 segundos para lembrar onde estão: depois disso, ou assim que tocar no 1, eles ficam ocultos. Toque neles em ordem a partir do 1. Três erros encerram a partida.
 3143|Algumas bolas acendem, depois todas ficam iguais e se movem. Quando pararem, toque nas que estavam acesas. Cada nível adiciona uma bola para seguir e mais bolas no campo; três vidas.
+3144|Sem cronômetro
+3148|30 segundos por ação
+3149|Como no jogo: se o tempo acabar, um herói é escolhido por você e o banimento é pulado.
+3150|Leve o tempo que precisar: nada é escolhido nem pulado por você.
+3147|Cronômetro do draft
+3145|Qualquer herói pode ser escolhido, seja qual for a função · sem cronômetro: leve o seu tempo
+3146|Escolha um herói para banir · sem cronômetro: leve o seu tempo
+3151|Escolha um cronômetro de draft: 30 segundos por ação ou sem cronômetro.
+3152|Escolha uma peça para ver os detalhes

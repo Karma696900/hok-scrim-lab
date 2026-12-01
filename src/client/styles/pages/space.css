@@ -43,9 +43,7 @@
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--panel-soft) 74%, transparent);
   color: var(--ink);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 
 /* ---------- the share band ---------- */
@@ -146,13 +144,11 @@
   padding: 10px 0;
   border-bottom: 2px solid var(--gild-line);
   background: color-mix(in srgb, var(--canvas) 90%, transparent);
-  backdrop-filter: blur(8px);
 }
 .sp-part__head h2 {
   flex: 1 1 120px;
   min-width: 0;
   font: 700 26px/1 var(--font-display);
-  letter-spacing: 0.05em;
 }
 .sp-part__icon {
   display: grid;
@@ -208,7 +204,6 @@
 .sp-explain b {
   align-self: end;
   font: 700 21px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .sp-explain li > span:last-child {
@@ -276,7 +271,6 @@
 .sp-list__head b {
   flex: 1 1 100%;
   font: 700 21px/1.15 var(--font-display);
-  letter-spacing: 0.03em;
   overflow-wrap: anywhere;
 }
 .sp-list__head .pill .lane {
@@ -356,7 +350,6 @@
 }
 .sp-build__head b {
   font: 700 21px/1.15 var(--font-display);
-  letter-spacing: 0.03em;
   overflow-wrap: anywhere;
 }
 .sp-build__head small {
@@ -420,7 +413,6 @@
 }
 .sp-day__body b {
   font: 700 28px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -439,8 +431,8 @@
 }
 .sp-block__head h3 {
   color: var(--muted);
-  font: 700 16px/1 var(--font-display);
-  letter-spacing: 0.1em;
+  font: 600 16px/1 var(--font-body);
+  text-transform: none;
 }
 .sp-notes {
   display: grid;

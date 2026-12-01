@@ -16,13 +16,7 @@
   padding: 28px 32px 26px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      120% 90% at 85% 0%,
-      color-mix(in srgb, var(--brand) 22%, transparent),
-      transparent 60%
-    ),
-    linear-gradient(135deg, #14233f 0%, #0a111a 100%);
+  background: linear-gradient(135deg, #14233f 0%, #0a111a 100%);
   color: #fff;
 }
 .ws-stage__art {
@@ -126,7 +120,6 @@ button.ws-figure {
 }
 button.ws-figure:hover {
   border-color: #9cc2ff;
-  transform: translateY(-2px);
 }
 .ws-figure.is-todo b {
   color: var(--warn);
@@ -163,10 +156,8 @@ button.ws-figure:hover {
   border-radius: var(--r-sm);
   background: none;
   color: var(--muted);
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.05em;
+  font: 600 15px/1 var(--font-body);
   text-align: start;
-  text-transform: uppercase;
   transition:
     background 160ms,
     border-color 160ms,
@@ -200,7 +191,7 @@ button.ws-figure:hover {
 }
 .ws-count {
   min-width: 26px;
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: 999px;
   background: var(--tint-2);
   color: var(--muted);
@@ -277,9 +268,9 @@ button.ws-figure:hover {
   align-items: center;
   gap: 8px;
   height: 32px;
-  padding: 0 13px;
+  padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: transparent;
   color: var(--muted);
   font: 600 13px/1 var(--font-body);

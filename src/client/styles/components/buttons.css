@@ -12,7 +12,6 @@
   background: var(--panel-raised);
   color: var(--ink);
   font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   transition:
@@ -23,7 +22,6 @@
 }
 .btn:hover {
   border-color: var(--brand);
-  transform: translateY(-1px);
 }
 .btn:active {
   transform: translateY(0);
@@ -32,11 +30,11 @@
   background: var(--gild);
   border-color: var(--brand);
   color: var(--on-brand);
-  box-shadow: var(--glow);
+  box-shadow: none;
 }
 .btn--primary:hover {
   filter: brightness(1.08);
-  box-shadow: 0 10px 32px rgba(91, 155, 255, 0.4);
+  box-shadow: none;
 }
 .btn--ghost {
   background: transparent;

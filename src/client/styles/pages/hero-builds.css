@@ -14,7 +14,6 @@
 }
 .hb__head h3 {
   font: 700 36px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .hb__note {
@@ -62,9 +61,7 @@
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .hb-label em {
   margin-inline-start: auto;
@@ -144,7 +141,7 @@
   border-color: var(--brand);
 }
 .hb .build-slot.active {
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 30%, transparent);
+  box-shadow: 0 0 0 2px var(--brand);
 }
 .hb .piece-image {
   border-radius: 11px;
@@ -189,7 +186,6 @@
   align-items: center;
   gap: 8px 12px;
   font: 700 24px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .hs-pieces {
@@ -212,7 +208,6 @@
 .hs-piece:hover,
 .hs-piece:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .hs-piece--small {
   width: 54px;
@@ -246,9 +241,7 @@
 }
 .hs-arc b {
   color: var(--ac);
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 15px/1 var(--font-body);
 }
 .hs-arc em {
   color: var(--muted);
@@ -281,7 +274,6 @@
 .hb-shelf__piece:hover,
 .hb-shelf__piece:focus-visible {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .hb-shelf .piece-image {
   border-radius: 10px;

@@ -70,7 +70,6 @@
 }
 .hl-scene h2 {
   font: 700 64px/0.95 var(--font-display);
-  letter-spacing: 0.02em;
   text-transform: uppercase;
   text-wrap: balance;
   overflow-wrap: anywhere;
@@ -91,7 +90,7 @@
 .hl-scene__skills img {
   width: 56px;
   height: 56px;
-  border: 2px solid var(--brand);
+  border: 2px solid var(--line);
   border-radius: 50%;
   background: var(--panel);
   object-fit: cover;
@@ -159,7 +158,7 @@
   height: 34px;
   padding: 0 14px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--ink);
   font: 600 13px/1 var(--font-body);
@@ -172,7 +171,7 @@
   padding-inline-start: 8px;
 }
 .hl-chip--brand {
-  border-color: var(--brand);
+  border-color: var(--line);
   background: color-mix(in srgb, var(--brand) 18%, transparent);
   color: var(--brand-ink);
 }
@@ -240,9 +239,8 @@ button.hl-chip:hover {
 }
 .hl-group h2 {
   color: var(--muted);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
+  text-transform: none;
 }
 .hl-group--row {
   grid-template-columns: auto minmax(0, 1fr);
@@ -310,7 +308,7 @@ button.hl-chip:hover {
   height: 34px;
   padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
   font: 600 13px/1 var(--font-body);
@@ -336,7 +334,7 @@ button.hl-chip:hover {
 }
 .hl-bar > .note {
   margin-inline-start: auto;
-  padding: 7px 12px;
+  padding: 8px 12px;
   font-size: 13px;
 }
 .hl-bar {
@@ -439,7 +437,7 @@ button.hl-chip:hover {
 }
 .hl-card__lanes .lane {
   --ls: 22px;
-  padding: 3px;
+  padding: 4px;
   background: color-mix(in srgb, var(--shade) 78%, transparent);
   box-shadow: none;
 }
@@ -450,15 +448,13 @@ button.hl-chip:hover {
   z-index: 2;
   display: grid;
   gap: 2px;
-  padding: 10px 10px 11px;
+  padding: 10px 10px 12px;
   color: #fff;
 }
 .hl-card__name b {
   display: -webkit-box;
   overflow: hidden;
-  font: 700 17px/1.05 var(--font-display);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  font: 600 17px/1.05 var(--font-body);
   overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;

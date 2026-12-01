@@ -5,7 +5,7 @@ import { SITE_NAME } from "../../../shared/routes.js";
 import { tr } from "../server-i18n.js";
 import { heroPath } from "../../../shared/hero-slug.js";
 
-const LANE_NAMES = {
+export const LANE_NAMES = {
   clash: "Clash Lane",
   jungle: "Jungle",
   mid: "Mid Lane",

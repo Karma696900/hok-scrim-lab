@@ -60,7 +60,7 @@
 }
 .saved-items {
   display: flex;
-  gap: 3px;
+  gap: 4px;
   margin-top: 2px;
 }
 .saved-items .piece-image {
@@ -122,7 +122,6 @@
   background: var(--panel-soft);
   color: var(--muted);
   font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
   transition:
     border-color 160ms,
@@ -130,7 +129,7 @@
     color 160ms;
 }
 .lb-tabs__main button em {
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: 999px;
   background: var(--tint-2);
   font: 600 12px/1 var(--font-body);
@@ -167,7 +166,7 @@
   height: 32px;
   padding: 0 14px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: transparent;
   color: var(--muted);
   font: 600 13px/1 var(--font-body);
@@ -249,7 +248,6 @@
 }
 .lb-catalog .it em {
   font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 /* a piece that is in the build: its frame is lit and a mark sits on its corner */
 .lb-catalog .it.chosen {
@@ -270,7 +268,7 @@
   content: "";
   position: absolute;
   inset-block-start: 12px;
-  inset-inline-end: 15px;
+  inset-inline-end: 16px;
   width: 5px;
   height: 9px;
   border: solid #fff;
@@ -310,7 +308,7 @@
   z-index: 90;
   width: min(380px, calc(100vw - 16px));
   padding: 14px;
-  border: 1px solid var(--brand);
+  border: 1px solid var(--line);
   border-radius: var(--r-md);
   background: var(--panel);
   box-shadow: var(--shadow-pop);
@@ -330,6 +328,9 @@
 }
 .lb-tip__body h3 {
   font-size: 18px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .lb-tip__body p {
   margin-top: 4px;
@@ -362,7 +363,7 @@
 }
 .tip-effect b {
   color: var(--brand-ink);
-  font: 700 13px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
 }
 /* what does not apply to the hero of the build, or cannot be checked: written, but quiet */
 .tip-stat.is-off,

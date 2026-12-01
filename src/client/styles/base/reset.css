@@ -32,7 +32,6 @@ h3,
 h4 {
   font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 button,
@@ -97,8 +96,6 @@ table {
 .eyebrow {
   margin: 0 0 8px;
   font: 600 12px/1 var(--font-body);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--brand-ink);
 }
 .link {
@@ -116,4 +113,9 @@ table {
 }
 .down {
   color: var(--danger);
+}
+/* emphasis in the text face is its 600 weight, the one that is downloaded: never a faked bold (unslop) */
+b,
+strong {
+  font-weight: 600;
 }

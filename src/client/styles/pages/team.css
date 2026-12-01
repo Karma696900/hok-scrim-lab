@@ -29,7 +29,6 @@
   margin-inline-start: 10px;
   color: var(--brand-ink);
   font: 600 18px/1 var(--font-body);
-  letter-spacing: 0.1em;
   text-shadow: none;
 }
 .tp-tabs {
@@ -45,7 +44,6 @@
 }
 .tp-h {
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
@@ -73,9 +71,7 @@
   border-style: dashed;
 }
 .tp-lineup__list b {
-  font: 700 15px/1 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 15px/1 var(--font-body);
 }
 .tp-lineup__who {
   display: grid;
@@ -173,13 +169,7 @@ a.tp-lineup__who:hover span {
   padding: 22px 12px 16px;
   border: 1px solid var(--line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      100% 70% at 50% 0%,
-      color-mix(in srgb, var(--brand) 14%, transparent),
-      transparent 70%
-    ),
-    var(--card-bg);
+  background: var(--card-bg);
   box-shadow: var(--edge);
   text-align: center;
 }
@@ -244,7 +234,7 @@ a.tp-lineup__who:hover span {
 .role-pill {
   display: inline-block;
   padding: 4px 12px;
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--tint-2);
   font: 600 12px/1.3 var(--font-body);
 }
@@ -281,7 +271,6 @@ a.tp-lineup__who:hover span {
   filter: grayscale(1);
 }
 .lane-edit .lane:hover {
-  transform: translateY(-2px);
   background: color-mix(in srgb, var(--brand) 40%, transparent);
 }
 [data-theme="light"] .lane-edit .lane:hover {
@@ -350,9 +339,7 @@ a.tp-lineup__who:hover span {
 }
 .tp-record span {
   color: var(--brand-ink);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 .tp-shared {
   display: grid;

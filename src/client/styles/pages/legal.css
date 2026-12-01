@@ -48,7 +48,6 @@
 .legal-doc h2 {
   margin: 30px 0 10px;
   font: 700 20px/1.2 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .legal-doc > :first-child,
@@ -106,8 +105,7 @@
   border-radius: var(--r-sm);
   background: transparent;
   color: var(--warn);
-  font: 700 12px/1.4 var(--font-body);
-  letter-spacing: 0.06em;
+  font: 600 12px/1.4 var(--font-body);
 }
 /* the contact form */
 .legal-form {
@@ -130,7 +128,7 @@
 /* the trap for programs that fill every field: out of sight, out of the Tab order, and out of the way of a screen reader */
 .legal-trap {
   position: absolute;
-  inset-inline-start: -9999px;
+  inset-inline-start: -10000px;
   width: 1px;
   height: 1px;
   overflow: hidden;
@@ -140,7 +138,7 @@
   align-items: center;
   gap: 12px;
   padding: 16px 18px;
-  border: 1px solid var(--brand);
+  border: 1px solid var(--line);
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--brand) 12%, transparent);
   color: var(--ink);

@@ -16,17 +16,11 @@
   padding: 34px 40px 30px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      110% 120% at 88% 0%,
-      color-mix(in srgb, var(--brand) 26%, transparent),
-      transparent 62%
-    ),
-    linear-gradient(
-      135deg,
-      color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
-      var(--panel-soft)
-    );
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--brand-strong) 24%, var(--panel-soft)),
+    var(--panel-soft)
+  );
   color: var(--ink);
   overflow: hidden;
 }
@@ -89,7 +83,6 @@
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--panel-soft) 82%, transparent);
-  backdrop-filter: blur(6px);
 }
 .st-figures li {
   display: grid;
@@ -112,9 +105,7 @@
 }
 .st-figures span {
   color: var(--brand-ink);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
 }
 
 /* ---------- the layout: the rail, the cards ---------- */
@@ -180,9 +171,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font: 700 17px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 17px/1.1 var(--font-body);
 }
 .st-rail__me small {
   color: var(--muted);
@@ -228,7 +217,6 @@
 .st-card__head h2 {
   overflow-wrap: anywhere;
   font: 700 28px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .st-card__head p {
@@ -274,7 +262,6 @@
 }
 .mod:hover {
   border-color: var(--brand);
-  transform: translateY(-1px);
 }
 .mod.on {
   border-color: var(--brand);
@@ -320,7 +307,6 @@
 .mod b {
   overflow-wrap: anywhere;
   font: 700 21px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .mod small {
@@ -335,9 +321,9 @@
   margin-top: 4px;
 }
 .mod__menu span {
-  padding: 3px 10px;
+  padding: 4px 10px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   color: var(--muted);
   font: 600 12px/1.4 var(--font-body);
 }
@@ -363,9 +349,7 @@
   padding: 0;
   margin-bottom: 12px;
   color: var(--muted);
-  font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 14px/1 var(--font-body);
 }
 .st-choices {
   display: grid;
@@ -414,7 +398,6 @@
 }
 .st-choice b {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .st-choice small {
@@ -442,7 +425,7 @@
 }
 .st-choice input:checked + .st-choice__box .st-choice__dot {
   border-color: var(--brand);
-  background: radial-gradient(circle, var(--brand-strong) 0 4px, transparent 5px);
+  background: none;
 }
 .st-choices--4 .st-choice__box {
   justify-items: center;

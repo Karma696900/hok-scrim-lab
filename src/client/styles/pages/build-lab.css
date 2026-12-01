@@ -44,13 +44,7 @@
   padding: 28px 30px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      120% 90% at 85% 0%,
-      color-mix(in srgb, var(--brand) 22%, transparent),
-      transparent 60%
-    ),
-    linear-gradient(135deg, #14233f 0%, #0a111a 100%);
+  background: linear-gradient(135deg, #14233f 0%, #0a111a 100%);
   color: #fff;
   overflow: hidden;
 }
@@ -135,8 +129,7 @@
 .lb-hero .pt {
   box-shadow:
     0 0 0 3px var(--panel),
-    0 0 0 5px var(--brand),
-    var(--glow);
+    0 0 0 5px var(--brand);
 }
 .lb-hero__empty {
   display: grid;
@@ -178,7 +171,6 @@
 .lvl-line b {
   min-width: 76px;
   font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.03em;
 }
 
 /* the pieces: framed tiles, six items in three columns with the two spells beside them */
@@ -258,6 +250,9 @@
 }
 .lb-details__head h3 {
   font-size: 18px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .lb-details .piece-details {
   margin: 0;

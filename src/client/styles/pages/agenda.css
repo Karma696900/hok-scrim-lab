@@ -23,7 +23,6 @@
 .agenda-title {
   min-width: 170px;
   font: 700 24px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-align: center;
   text-transform: uppercase;
 }
@@ -77,9 +76,7 @@
   border: 0;
   background: none;
   color: var(--muted);
-  font: 700 12px/1 var(--font-body);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 12px/1 var(--font-body);
   transition: color 160ms;
 }
 .ag-dayhead:hover {
@@ -104,7 +101,7 @@
 .ag-week__body {
   display: grid;
   grid-template-columns: 52px minmax(0, 1fr);
-  padding-top: 9px;
+  padding-top: 8px;
 }
 .ag-week__body {
   flex: 1;
@@ -154,7 +151,7 @@
   content: "";
   position: absolute;
   inset-block-start: -4px;
-  inset-inline-start: -5px;
+  inset-inline-start: -4px;
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -170,7 +167,7 @@
   display: grid;
   align-content: start;
   gap: 2px;
-  padding: 5px 7px;
+  padding: 4px 8px;
   border: 1px solid color-mix(in srgb, var(--ec) 62%, transparent);
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--ec) 26%, var(--panel));
@@ -190,7 +187,6 @@
 }
 .wev b {
   font: 700 13px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 .wev span {
   overflow: hidden;
@@ -218,16 +214,14 @@
   padding: 10px 8px;
   background: var(--tint-1);
   color: var(--muted);
-  font: 700 12px/1 var(--font-body);
-  letter-spacing: 0.08em;
+  font: 600 12px/1 var(--font-body);
   text-align: center;
-  text-transform: uppercase;
 }
 .cell {
   position: relative;
   display: grid;
   align-content: start;
-  gap: 3px;
+  gap: 4px;
   min-width: 0;
   min-height: 108px;
   padding: 6px;
@@ -258,7 +252,7 @@
   min-width: 28px;
   height: 28px;
   border-radius: 50%;
-  font: 700 14px/1 var(--font-body);
+  font: 600 14px/1 var(--font-body);
 }
 .cell.today .dnum {
   background: var(--brand-strong);
@@ -267,7 +261,7 @@
 .ev {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   padding: 2px 6px;
   border: 1px solid color-mix(in srgb, var(--ec) 45%, transparent);
   border-radius: var(--r-sm);
@@ -293,9 +287,8 @@
 .lgroup h4 {
   margin-bottom: 8px;
   color: var(--brand-ink);
-  font: 700 13px/1 var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--font-body);
+  text-transform: none;
 }
 .levent {
   display: flex;
@@ -323,10 +316,8 @@
 }
 .levent:hover {
   border-color: var(--ec);
-  transform: translateX(3px);
 }
 [dir="rtl"] .levent:hover {
-  transform: translateX(-3px);
 }
 .levent .tm {
   min-width: 54px;
@@ -490,9 +481,7 @@
   .ag-coldate {
     display: block;
     color: var(--muted);
-    font: 700 13px/1 var(--font-display);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font: 600 13px/1 var(--font-body);
   }
   .wcol.today .ag-coldate {
     color: var(--brand-ink);
@@ -544,7 +533,6 @@
 }
 .ag-add > summary h2 {
   font: 700 20px/1.1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .ag-add__plus {

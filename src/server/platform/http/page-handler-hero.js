@@ -7,7 +7,7 @@ import { currentTierList, heroTiers } from "../../features/tier-lists/public-tie
 import { tr } from "../server-i18n.js";
 
 /** Picks and wins of a hero in every tournament game that was entered. */
-function tournamentRecord(games, heroId) {
+export function tournamentRecord(games, heroId) {
   let picks = 0;
   let wins = 0;
   for (const game of games) {

@@ -250,3 +250,12 @@ describe("hero availability", () => {
     assert.deepEqual(usedHeroes(played, "B"), ["2", "3"]);
   });
 });
+
+describe("untimed drafts", () => {
+  test("the clock of an untimed draft says so instead of counting", () => {
+    const untimed = { started: true, phase: "draft", deadline: null, timed: false };
+    assert.equal(timerState(untimed, 70_000).name, "untimed");
+    assert.equal(timerState({ ...untimed, phase: "waiting" }, 70_000).name, "untimed");
+    assert.equal(timerState({ ...untimed, phase: "complete" }, 70_000).name, "done");
+  });
+});

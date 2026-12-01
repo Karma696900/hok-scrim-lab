@@ -20,7 +20,6 @@
   box-shadow: none;
   color: #fff;
   font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .rt-stage .lane-tab img {
@@ -79,7 +78,6 @@
 }
 .rt-info__head h2 {
   font: 700 26px/1 var(--font-display);
-  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 .rt-version {
@@ -168,7 +166,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 0;
+  padding: 8px 0;
   border-top: 1px solid var(--line-soft);
   font-size: 14px;
 }
@@ -184,11 +182,10 @@
   color: var(--faint);
 }
 .rt-log__to {
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: var(--r-sm);
   background: var(--tint-2);
   font: 700 14px/1 var(--font-display);
-  letter-spacing: 0.04em;
 }
 
 /* where to send the hero that was picked */
@@ -208,9 +205,7 @@
 }
 .rt-move b {
   flex: 1 1 100%;
-  font: 700 16px/1.2 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 16px/1.2 var(--font-body);
 }
 
 /* the heroes that wait: a box to find one, and a place with its own scroll */
@@ -227,9 +222,7 @@
   padding: 10px 12px;
 }
 .rt-side .tier-label > span:first-child {
-  font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font: 600 18px/1 var(--font-body);
 }
 .rt-search {
   flex: 1 1 150px;
@@ -293,7 +286,7 @@
     height: 20px;
   }
   .rt-stage .lane-tab small {
-    padding: 1px 5px;
+    padding: 1px 4px;
     font-size: 12px;
   }
 }

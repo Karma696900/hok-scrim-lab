@@ -34,7 +34,8 @@
 .sim-setup h2,
 .sim-history h2 {
   margin: 0;
-  font: 700 18px/1.2 var(--font-display);
+  font: 600 18px/1.2 var(--font-body);
+  text-transform: none;
 }
 .sim-field {
   display: grid;
@@ -64,7 +65,8 @@
 }
 .sim-team h3 {
   margin: 0 0 2px;
-  font: 700 13px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
+  text-transform: none;
 }
 .sim-team--blue h3 {
   color: var(--team-blue-text);

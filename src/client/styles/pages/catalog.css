@@ -83,7 +83,7 @@
 }
 .ct-tags .tag-chip {
   height: 24px;
-  padding: 0 9px;
+  padding: 0 8px;
 }
 .ct-more {
   color: var(--muted);
@@ -191,7 +191,6 @@
 }
 .ct-preview__main strong {
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
   overflow-wrap: anywhere;
   text-transform: uppercase;
 }
@@ -431,6 +430,9 @@
 .tr-languages h3 {
   margin: 0 0 4px;
   font-size: 15px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .tr-languages p {
   margin: 0;
@@ -448,9 +450,9 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 11px;
+  padding: 6px 12px;
   border: 1px solid var(--line-soft);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--tint-1);
   color: var(--muted);
   font: 600 12px/1 var(--font-body);

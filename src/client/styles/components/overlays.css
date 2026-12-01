@@ -74,7 +74,6 @@
   place-items: center;
   padding: 24px;
   background: var(--scrim);
-  backdrop-filter: blur(6px);
   animation: fade 200ms ease both;
 }
 .dialog {
@@ -148,7 +147,7 @@
   border: 1px solid rgba(91, 155, 255, 0.5);
   border-radius: 12px;
   background: var(--panel-raised);
-  box-shadow: var(--glow);
+  box-shadow: none;
   font-size: 13px;
   animation: toastIn 320ms var(--ease) both;
 }
@@ -167,7 +166,6 @@
   z-index: 60;
   bottom: calc(100% + 8px);
   left: 50%;
-  transform: translateX(-50%);
   padding: 6px 10px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -184,7 +182,7 @@
   align-items: flex-start;
   gap: 12px;
   padding: 12px 14px;
-  border: 1px solid rgba(91, 155, 255, 0.35);
+  border: 1px solid var(--line);
   border-radius: 10px;
   background: rgba(47, 111, 232, 0.12);
   color: var(--ink);
@@ -201,7 +199,7 @@
   color: var(--brand-ink);
 }
 .note--warn {
-  border-color: rgba(245, 184, 61, 0.4);
+  border-color: var(--line);
   background: rgba(245, 184, 61, 0.1);
 }
 .note--warn b,
@@ -209,7 +207,7 @@
   color: var(--warn);
 }
 .note--danger {
-  border-color: rgba(255, 138, 149, 0.4);
+  border-color: var(--line);
   background: rgba(207, 51, 64, 0.12);
 }
 .note--danger b,
@@ -221,13 +219,11 @@
   align-items: center;
   gap: 6px;
   height: 22px;
-  padding: 0 9px;
+  padding: 0 8px;
   border: 1px dashed rgba(245, 184, 61, 0.55);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   color: var(--warn);
   font: 600 12px/1 var(--font-body);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 .host > .note {
   margin-bottom: 16px;
@@ -236,7 +232,6 @@
 /* The native <dialog>s of the application (profile, export, editors) wear the same panel as the others. */
 dialog::backdrop {
   background: var(--scrim);
-  backdrop-filter: blur(6px);
   animation: fade 200ms ease both;
 }
 dialog.dialog {
@@ -300,7 +295,7 @@ dialog.dialog[open] {
 .choice-tile input:checked + span {
   border-color: var(--brand);
   background: rgba(47, 111, 232, 0.16);
-  box-shadow: 0 0 0 3px rgba(91, 155, 255, 0.12);
+  box-shadow: 0 0 0 2px rgb(91, 155, 255);
 }
 .choice-tile input:focus-visible + span {
   outline: 2px solid var(--brand);
@@ -337,6 +332,9 @@ dialog.dialog[open] {
 }
 .pdlg__section h3 {
   font-size: 14px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .pdlg__section p {
   font-size: 12px;

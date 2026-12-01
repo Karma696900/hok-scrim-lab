@@ -26,7 +26,6 @@
 .data-tile__head b {
   color: var(--ink);
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .data-tile__count {
@@ -91,9 +90,7 @@
 }
 .start__steps b {
   display: block;
-  font: 700 19px/1.1 var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font: 600 19px/1.1 var(--font-body);
 }
 .start__steps small {
   display: block;
@@ -200,7 +197,7 @@
     font-size: 12px;
   }
   .dots {
-    inset-inline: auto 15px;
+    inset-inline: auto 16px;
     bottom: 22px;
   }
   .dots button.on::before {

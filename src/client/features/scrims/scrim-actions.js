@@ -85,9 +85,14 @@ function installScrimsForms() {
   onAction("set-game-mode", button => showMode(button.dataset.mode));
 
   onAction("set-draft-mode", button => {
+    // the timer row of the form shares this action: its buttons carry data-timer instead of data-mode
+    if (button.dataset.timer) {
+      chooseTimer(button);
+      return;
+    }
     state.draftMode = button.dataset.mode;
     document
-      .querySelectorAll("[data-action='set-draft-mode']")
+      .querySelectorAll("[data-action='set-draft-mode']:not([data-timer])")
       .forEach(item => item.setAttribute("aria-pressed", String(item === button)));
     const note = document.querySelector("[data-draft-mode-note]");
     if (note) {
@@ -248,7 +253,9 @@ function installScrimsKeys() {
           teamA: form.get("teamA"),
           teamB: form.get("teamB"),
           bestOf,
-          gameMode: state.gameMode || "global-ban-pick"
+          gameMode: state.gameMode || "global-ban-pick",
+          timed:
+            document.querySelector("[data-timer][aria-pressed='true']")?.dataset.timer !== "untimed"
         };
         const series =
           state.draftMode === "online"
@@ -291,4 +298,16 @@ function installScrimsKeys() {
       }
     }
   );
+}
+
+/** No timer or 30 seconds per action: remembered in this browser for the next series. */
+function chooseTimer(button) {
+  try {
+    localStorage.setItem("hok.draftTimer", button.dataset.timer);
+  } catch {
+    /* private mode: the choice lasts for this form */
+  }
+  document
+    .querySelectorAll("[data-timer]")
+    .forEach(item => item.setAttribute("aria-pressed", String(item === button)));
 }

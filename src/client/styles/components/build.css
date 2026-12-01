@@ -14,9 +14,9 @@
   display: inline-flex;
   align-items: center;
   height: 26px;
-  padding: 0 11px;
+  padding: 0 12px;
   border: 1px solid color-mix(in srgb, var(--tag) 55%, transparent);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--tag) 14%, transparent);
   color: var(--tag);
   font: 600 12px/1 var(--font-body);
@@ -120,8 +120,6 @@
 .build-group-label {
   color: var(--muted);
   font: 600 12px/1 var(--font-body);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 .build-slots {
   display: flex;
@@ -146,7 +144,6 @@
   border-color: var(--brand);
 }
 .build-slot:hover {
-  transform: translateY(-2px);
 }
 .slot-free {
   display: grid;
@@ -188,23 +185,23 @@
   inset-block-end: -4px;
   inset-inline-end: -4px;
   min-width: 20px;
-  padding: 2px 5px;
+  padding: 2px 4px;
   border-radius: 10px;
   background: var(--brand-strong);
   color: #fff;
-  font: 700 12px/1.2 var(--font-body);
+  font: 600 12px/1.2 var(--font-body);
   text-align: center;
 }
 .core-mark {
   position: absolute;
-  inset-block-start: -7px;
-  inset-inline-end: -7px;
+  inset-block-start: -8px;
+  inset-inline-end: -8px;
   width: 18px;
   height: 18px;
   border-radius: 50%;
   background: var(--warn);
   color: #3a2a00;
-  font: 700 12px/18px var(--font-body);
+  font: 600 12px/18px var(--font-body);
   text-align: center;
 }
 .core-mark-inline {
@@ -263,6 +260,9 @@
 }
 .piece-details h3 {
   font-size: 17px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .piece-details p {
   margin-top: 4px;
@@ -307,7 +307,7 @@
   font-weight: 600;
 }
 .line-state {
-  font-style: italic;
+  color: var(--muted);
 }
 /* what does not apply to the hero, or cannot be checked: the numbers stay readable, struck through */
 .piece-stat.is-off > span,

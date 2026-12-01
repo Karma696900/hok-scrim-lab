@@ -25,7 +25,7 @@
   margin-inline-start: -2.5px;
   border-radius: 3px;
   background: #ffd166;
-  box-shadow: 0 0 12px rgba(255, 209, 102, 0.8);
+  box-shadow: none;
 }
 .rx-notch::before {
   content: "";
@@ -44,7 +44,6 @@
   min-height: 38px;
   color: var(--muted);
   font: 700 clamp(22px, 4vw, 32px) / 1.2 var(--font-display);
-  letter-spacing: 0.04em;
   text-align: center;
   text-transform: uppercase;
 }
@@ -63,7 +62,6 @@
   box-shadow: 0 8px 0 #1c4aa8;
   color: #fff;
   font: 700 30px/1 var(--font-display);
-  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .rx-strike:focus-visible {
@@ -99,9 +97,7 @@
   border-color: #d6e6ff;
   background: #2f6fe8;
   color: #fff;
-  box-shadow:
-    0 0 0 4px rgba(91, 155, 255, 0.3),
-    0 0 30px rgba(91, 155, 255, 0.6);
+  box-shadow: 0 0 0 2px rgb(91, 155, 255);
 }
 .rx-prompt li[data-state="done"] {
   border-color: #34d399;

@@ -16,13 +16,7 @@
   padding: 30px 34px 26px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
-  background:
-    radial-gradient(
-      120% 90% at 85% 0%,
-      color-mix(in srgb, var(--brand) 22%, transparent),
-      transparent 60%
-    ),
-    linear-gradient(135deg, #14233f 0%, #0a111a 100%);
+  background: linear-gradient(135deg, #14233f 0%, #0a111a 100%);
   color: #fff;
   overflow: hidden;
 }
@@ -102,7 +96,6 @@
   background: rgba(8, 14, 23, 0.7);
   color: #fff;
   font: 700 28px/1 var(--font-display);
-  letter-spacing: 0.05em;
   text-transform: uppercase;
   transition:
     border-color 160ms,
@@ -111,7 +104,6 @@
 }
 .gd-tab:hover {
   border-color: var(--brand);
-  transform: translateY(-2px);
 }
 .gd-tab .i {
   flex: none;
@@ -173,8 +165,8 @@
 .gd-group h2 {
   margin-bottom: 6px;
   color: var(--muted);
-  font: 700 15px/1.2 var(--font-display);
-  letter-spacing: 0.08em;
+  font: 600 15px/1.2 var(--font-body);
+  text-transform: none;
 }
 .gd-chips {
   display: grid;
@@ -261,9 +253,7 @@
   margin-bottom: 12px;
 }
 .gd-count {
-  font: 700 18px/1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: 600 18px/1 var(--font-body);
 }
 .gd-grid {
   display: grid;
@@ -290,7 +280,6 @@
 .gd-tile:focus-visible {
   border-color: var(--brand);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
-  transform: translateY(-3px);
 }
 .gd-tile.is-open {
   border-color: var(--brand);
@@ -303,7 +292,7 @@
   width: 88px;
   height: 88px;
   margin-bottom: 4px;
-  padding: 3px;
+  padding: 4px;
   border: 2px solid color-mix(in srgb, var(--brand) 55%, var(--line));
   border-radius: 16px;
   background: var(--panel-soft);
@@ -350,7 +339,6 @@
   color: var(--dot, var(--brand-ink));
   font: 700 15px/1 var(--font-display);
   font-style: normal;
-  letter-spacing: 0.04em;
 }
 .gd-tile small {
   color: var(--muted);
@@ -437,7 +425,9 @@
   margin-bottom: 8px;
   color: var(--muted);
   font-size: 15px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .gd-related div {
   display: flex;
@@ -478,7 +468,9 @@
   margin: 20px 0 10px;
   color: var(--muted);
   font-size: 15px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: none;
 }
 .gd-overview ul {
   display: grid;
@@ -492,7 +484,6 @@
 }
 .gd-overview li b {
   font: 700 16px/1 var(--font-display);
-  letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;
 }
 .gd-overview li .bar {

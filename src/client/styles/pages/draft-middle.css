@@ -36,7 +36,6 @@
 .phase-label {
   color: var(--ink);
   font: 700 clamp(20px, 2vw, 28px) / 1.05 var(--font-display);
-  letter-spacing: 0.05em;
   overflow-wrap: anywhere;
   text-transform: uppercase;
 }
@@ -66,7 +65,6 @@
 .timer {
   color: var(--brand-ink);
   font: 700 clamp(64px, 6.6vw, 96px) / 0.9 var(--font-display);
-  letter-spacing: 0.03em;
   font-variant-numeric: tabular-nums;
   text-align: center;
 }
@@ -81,10 +79,8 @@
   max-width: 60vw;
   margin-top: 4px;
   color: var(--muted);
-  font: 700 12px/1.1 var(--font-display);
-  letter-spacing: 0.16em;
+  font: 600 12px/1.1 var(--font-body);
   text-align: center;
-  text-transform: uppercase;
   transform: translateX(-50%);
 }
 .timer:not([data-note])::after,
@@ -93,6 +89,11 @@
 }
 .timer--idle {
   color: var(--faint);
+}
+/* a draft without timer: the words take the place of the digits, at a size that fits the dial */
+.timer--untimed {
+  color: var(--muted);
+  font-size: clamp(32px, 3.4vw, 48px);
 }
 .timer--warning,
 .timer--expired {
@@ -152,7 +153,7 @@
   height: 28px;
   padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--r-sm);
   background: var(--panel-soft);
   font: 600 12px/1 var(--font-body);
 }
@@ -246,7 +247,6 @@
 .dr-pool .hero-card:hover:not(:disabled),
 .dr-pool .hero-card:focus-visible {
   z-index: 2;
-  transform: translateY(-2px);
   border-color: var(--brand-ink);
   box-shadow: 0 0 0 1px var(--brand-ink);
 }
@@ -276,7 +276,7 @@
 }
 .dr-pool .hero-card-meta {
   position: absolute;
-  inset-inline-start: 3px;
+  inset-inline-start: 4px;
   top: 3px;
 }
 .dr-pool .hero-card-meta > span:last-child {
@@ -437,7 +437,6 @@
   max-width: 100%;
   overflow: hidden;
   font: 700 22px/1.1 var(--font-display);
-  letter-spacing: 0.03em;
   text-overflow: ellipsis;
   text-transform: uppercase;
   white-space: nowrap;
@@ -462,7 +461,6 @@
 }
 .game-result .field input {
   font: 700 22px/1 var(--font-display);
-  letter-spacing: 0.06em;
 }
 .game-result .field {
   height: 48px;
