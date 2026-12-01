@@ -6,6 +6,7 @@ import { pieceUrls } from "./page-handler-pieces.js";
 import { alternates } from "../../../shared/locale-path.js";
 import { heroPath } from "../../../shared/hero-slug.js";
 import { sitemapDates } from "./sitemap-dates.js";
+import { imageTags, sitemapImages } from "./sitemap-images.js";
 import { currentTierList } from "../../features/tier-lists/public-tier-list-service.js";
 
 /**
@@ -49,6 +50,10 @@ export function structuredData({ matched, info, base, language }) {
       url: `${base}/heroes/${matched.heroId}`,
       inLanguage: language,
       ...(info.image ? { primaryImageOfPage: info.image } : {}),
+      // the other names the staff entered: a search for one of them finds the page
+      ...(info.aliases?.length
+        ? { about: { "@type": "Thing", name: info.heroName, alternateName: info.aliases } }
+        : {}),
       isPartOf: { "@type": "WebSite", name: SITE_NAME, url: `${base}/` },
       breadcrumb: {
         "@type": "BreadcrumbList",
@@ -188,7 +193,7 @@ export function createSeoHandlers({ store, config }) {
             `- [Build lab](${base}/build-lab): try a build, items and arcana with the computed stats`,
             `- [Items](${base}/items), [Arcana](${base}/arcana), [Spells](${base}/spells): the game data, one page per piece (${base}/items/<id>)`,
             `- [Popular drafts](${base}/popular) and [popular heroes](${base}/popular/heroes): what wins most in tournaments`,
-            `- [Scrims](${base}/scrims): a free draft simulator with the competitive ban and pick, for scrim series`,
+            `- [HOK draft simulator and scrims](${base}/scrims): a free Honor of Kings draft simulator (Global Ban & Pick, Classic, Free For All), with or without a timer, no account, for scrim series`,
             `- [Training](${base}/training): combos, [reflex drills](${base}/training/reflex) and [map situations](${base}/training/scenarios)`,
             `- [Game Simulation](${base}/simulation): play a whole match as one hero and take its macro decisions, graded at the end`,
             `- [Teams](${base}/teams) and [find a scrim](${base}/find): team rosters and scrim announcements`,
@@ -244,10 +249,12 @@ export function createSeoHandlers({ store, config }) {
           ...(await pieceUrls(store))
         ];
         // a date the sitemap cannot read is left out, the list of pages is still sent
-        const [tierList, changes] = await Promise.all([
+        const [tierList, changes, covers] = await Promise.all([
           currentTierList(store).catch(() => null),
-          store.heroChangeDays?.().catch(() => ({})) ?? {}
+          store.heroChangeDays?.().catch(() => ({})) ?? {},
+          store.heroCovers?.().catch(() => ({})) ?? {}
         ]);
+        const images = sitemapImages({ heroes: roster, covers, base });
         const dates = sitemapDates({
           tierListDay: tierList?.updatedAt ?? null,
           changes,
@@ -259,7 +266,7 @@ export function createSeoHandlers({ store, config }) {
           .type("application/xml")
           .set("Cache-Control", "public, max-age=3600")
           .send(
-            `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(url => `  <url><loc>${escapeHtml(base + url)}</loc>${lastmod(url)}${alternateLinks(base, url, "xhtml:link")}</url>`).join("\n")}\n</urlset>\n`
+            `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map(url => `  <url><loc>${escapeHtml(base + url)}</loc>${lastmod(url)}${alternateLinks(base, url, "xhtml:link")}${imageTags(images.get(url))}</url>`).join("\n")}\n</urlset>\n`
           );
       } catch (error) {
         next(error);

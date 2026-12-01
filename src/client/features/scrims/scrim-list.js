@@ -1,3 +1,4 @@
+import { draftRulesHtml } from "./draft-rules.js";
 import { icon } from "../../../shared/icons.js";
 import { dataNotice, escapeHtml } from "../../lib/dom.js";
 import { t, number } from "../../app/browser-i18n.js";
@@ -51,7 +52,10 @@ export function quickStartHtml() {
 function howItWorksHtml() {
   const steps = [
     [t("Set up"), t("Choose the hero rule, the format and the two teams.")],
-    [t("Draft"), t("Ban and pick on a 30-second clock, alone, on one device or online.")],
+    [
+      t("Draft"),
+      t("Ban and pick on a 30-second clock or with no timer, alone, on one device or online.")
+    ],
     [t("Review"), t("Record the result, then export or share the series.")]
   ];
   return `<section class="card sc-how rise d-3" aria-labelledby="how-title"><div class="card__head"><h2 id="how-title">${t("How a series runs")}</h2></div><ol>${steps
@@ -98,7 +102,7 @@ export function scrimsPage() {
     ["done", t("Finished"), total - live]
   ];
   const scene = sceneHtml({
-    title: t("HOK scrims and draft simulator"),
+    title: t("HOK draft simulator and scrims"),
     text: t("Prepare a series, draft live and keep the history of every game."),
     figures: [
       [number(live), t("In progress")],
@@ -121,6 +125,7 @@ export function scrimsPage() {
             ""
           )}</div><label class="field field--search">${icon("search", "i--sm")}<input id="scrim-search" type="search" placeholder="${t("Team, mode…")}" aria-label="${t("Team, mode…")}" value="${escapeHtml(state.scrimQuery)}" autocomplete="off"></label></div><div class="list sc-list" id="scrim-list" role="tabpanel">${rowsOf(state.scrimTab, state.scrimQuery)}</div></section>
         ${total ? "" : howItWorksHtml()}
+        ${draftRulesHtml()}
         <div class="sc-notice">${dataNotice()}</div>
       </div>
       ${renderNewSeriesForm()}

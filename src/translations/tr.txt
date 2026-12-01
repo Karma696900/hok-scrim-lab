@@ -2985,3 +2985,22 @@
 3146|Yasaklamak için bir kahraman seç · süresiz: acele etme
 3151|Bir draft süresi seç: eylem başına 30 saniye veya süresiz.
 3152|Ayrıntıları görmek için bir parça seçin
+3168|HOK draft simülatörü — ücretsiz Honor of Kings ban ve pick, scrim | {site}
+3169|Ücretsiz Honor of Kings draft simülatörü: Global Ban & Pick, Klasik ve Free For All, süreli ya da süresiz, hesap gerekmez. Scrim düzenleyin, her maçı saklayın.
+3167|HOK draft simülatörü ve scrimler
+3166|30 saniyelik süreyle ya da süresiz ban ve pick yapın: tek başınıza, tek cihazda ya da çevrimiçi.
+3153|Global Ban & Pick draft sırası
+3154|Aşağıda gösterilen sırayla on ban ve on pick. Bir seri boyunca bir takım, önceki bir maçta oynadığı kahramanı tekrar seçemez.
+3155|On pick, ban yok, şu sırayla: {order}. Bir kahraman bir maçta yalnızca bir kez, iki taraftan biri tarafından alınabilir.
+3156|Aynı sıra, ban yok; ama bir kahraman yalnızca kendi tarafını kapatır: iki takım da aynı kahramanları oynayabilir. Çevrimiçi oyunda her taraf sona kadar yalnızca kendi pick'lerini görür.
+3157|HOK draft simülatörü ücretsiz mi?
+3158|Evet. Tüm kurallar, tüm formatlar ve maç geçmişiniz ücretsizdir.
+3159|Hesap gerekiyor mu?
+3160|Hayır. Bir hızlı başlangıca basın, draft odası açılır; serileriniz bu tarayıcıda kalır.
+3161|Rekabetçi sırayı izliyor mu?
+3162|Evet. Global Ban & Pick, yukarıda gösterilen rekabetçi sırayla on ban ve on pick yapar; her takımın kahramanları seri boyunca tükenir.
+3163|İki takım çevrimiçi draft yapabilir mi?
+3164|Evet. Odanın bağlantısını paylaşın: her kaptan kendi cihazından ban ve pick yapar, 30 saniyelik süreyle ya da süresiz.
+3165|HOK draftı nasıl işler
+3170|{name}, Honor of Kings kahramanı
+3171|Diğer adları: {names}

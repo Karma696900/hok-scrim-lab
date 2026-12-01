@@ -90,7 +90,7 @@ export function sceneMarkup({ hero, sheet, details, ctx, isAdmin, roster, canTra
   const world = details?.world ?? {};
   const cover = details?.art?.cover;
   const art = cover
-    ? `<img class="hs-scene__art" ${wide(cover, [640, 960, 1280, 1920], "100vw")} alt="" fetchpriority="high" decoding="async">`
+    ? `<img class="hs-scene__art" ${wide(cover, [640, 960, 1280, 1920], "100vw")} alt="${escapeHtml(t("{name}, Honor of Kings hero", { name }))}" fetchpriority="high" decoding="async">`
     : hero.image
       ? `<img class="hs-scene__art hs-scene__art--wash" ${responsive(hero.image, 96)} alt="" decoding="async">`
       : "";
@@ -112,6 +112,10 @@ export function sceneMarkup({ hero, sheet, details, ctx, isAdmin, roster, canTra
   const official = hero.isFlowborn
     ? `<p class="hs-scene__official">${t("{name} · official Camp name", { name: escapeHtml(hero.name) })}</p>`
     : "";
+  // the other names the staff entered (owner, 2026-12-01): players search the hero by them too
+  const aliases = hero.aliases?.length
+    ? `<p class="hs-scene__official">${t("Also known as: {names}", { names: escapeHtml(hero.aliases.join(", ")) })}</p>`
+    : "";
   return `<article class="hs-scene keep-dark card--feature hero-sheet-head fbanner" id="hero-top">
     <div class="hs-scene__bg" aria-hidden="true">${art}</div>
     <div class="hs-scene__top">
@@ -122,6 +126,7 @@ export function sceneMarkup({ hero, sheet, details, ctx, isAdmin, roster, canTra
       <h1>${escapeHtml(name)}</h1>
       ${world.identity ? `<p class="hs-scene__title">${escapeHtml(world.identity)}</p>` : ""}
       ${official}
+      ${aliases}
       ${chips ? `<ul class="hs-chips">${chips}</ul>` : ""}
       ${lanesBlock(hero, isAdmin, sheet?.ratings ?? {}, sheet?.ratingSources ?? {})}
       ${isAdmin ? `<div class="hs-aliases" id="hero-aliases" data-hero-id="${escapeHtml(hero.id)}"></div>` : ""}

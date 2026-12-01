@@ -54,4 +54,19 @@ describe('the address of a hero carries its name (players search "agudo build")'
     assert.equal(heroIdOf(HEROES, "533"), "533");
     assert.equal(heroIdOf(HEROES, "nobody"), null);
   });
+
+  // owner, 2026-12-01 (SEO step 4): an address typed another way leads to the hero, whose page sends it on (301)
+  test("a name written another way, or one letter off, finds the one hero it can mean", () => {
+    assert.equal(heroIdOf(HEROES, "baiqi"), "170");
+    assert.equal(heroIdOf(HEROES, "luban7"), "112");
+    assert.equal(heroIdOf(HEROES, "luban-7"), "112");
+    assert.equal(heroIdOf(HEROES, "agudu"), "533");
+    assert.equal(heroIdOf(HEROES, "flowborn"), null, "two heroes are named so: none is chosen");
+    assert.equal(heroIdOf(HEROES, "agu"), null);
+  });
+
+  test("another name the staff entered finds the hero too", () => {
+    const heroes = [{ id: "105", name: "Lian Po", aliases: ["Lianpo the Rock"] }];
+    assert.equal(heroIdOf(heroes, "lianpo-the-rock"), "105");
+  });
 });

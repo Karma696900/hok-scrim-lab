@@ -22,6 +22,10 @@ export async function readHeroes(ctx) {
     "SELECT hero_id, lane FROM hero_lane_additions ORDER BY created_at, lane"
   );
   const [removals] = await ctx.pool.query("SELECT hero_id, lane FROM hero_lane_removals");
+  // the other names the staff entered: shown on the hero's page, found by the search and by the address
+  const [aliasRows] = await ctx.pool.query(
+    "SELECT hero_id, alias FROM hero_aliases ORDER BY created_at, alias_key"
+  );
   const parse = value => (typeof value === "string" ? JSON.parse(value) : value);
   const heroes = rows.map(hero => {
     const listed = parse(hero.lanes_json);
@@ -46,6 +50,7 @@ export async function readHeroes(ctx) {
         ...manualLanes.map(lane => [lane, "manual"])
       ]),
       sourceIds: parse(hero.source_ids_json),
+      aliases: aliasRows.filter(item => item.hero_id === hero.id).map(item => item.alias),
       availableGlobal: Boolean(hero.available_global),
       sourceUpdated: hero.source_updated
     };

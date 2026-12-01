@@ -62,6 +62,8 @@ export async function describeHero(ctx, hero, language, say) {
       site: SITE_NAME
     }),
     description: sentences.join(" ").slice(0, 300),
-    image: hero.image
+    image: hero.image,
+    heroName: hero.name,
+    aliases: hero.aliases ?? []
   };
 }

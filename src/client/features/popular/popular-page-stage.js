@@ -70,7 +70,7 @@ export function aside(view) {
       .slice(0, 16)
       .map(
         hero =>
-          `<a class="pt s-48" href="${heroHref(hero.id)}" title="${view.esc(hero.displayName || hero.name)}">${slotImage(hero)}</a>`
+          `<a class="pt s-48" href="${heroHref(hero.id)}" title="${view.esc(hero.displayName || hero.name)}">${slotImage(hero, hero.displayName || hero.name)}</a>`
       )
       .join("")}</span></li>`;
   }).join("");

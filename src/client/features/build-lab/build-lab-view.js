@@ -51,10 +51,13 @@ export const spellFacts = spell =>
 export const tagChip = (tag, escapeHtml) =>
   `<span class="tag-chip tag-${escapeHtml(tag.color)}" title="${escapeHtml(tx(tag.description ?? ""))}">${escapeHtml(tx(tag.name))}</span>`;
 
-/** The picture of an item or arcana (a placeholder when it has none). */
-export const pieceImage = (piece, size, escapeHtml, className = "") =>
+/**
+ * The picture of an item or arcana (a placeholder when it has none). `named`: its name goes in the alt, for a picture
+ * whose name is not written beside it (Google Images reads the alt).
+ */
+export const pieceImage = (piece, size, escapeHtml, className = "", named = false) =>
   piece.imageId
-    ? `<img class="piece-image ${className}" ${catalogImageAttrs(piece.imageId, size)} alt="" width="${size}" height="${size}" loading="lazy" decoding="async">`
+    ? `<img class="piece-image ${className}" ${catalogImageAttrs(piece.imageId, size)} alt="${named ? escapeHtml(tx(piece.name)) : ""}" width="${size}" height="${size}" loading="lazy" decoding="async">`
     : `<span class="piece-image image-fallback ${className}"></span>`;
 
 /**
@@ -68,7 +71,7 @@ export function slotButton(
 ) {
   const name = escapeHtml(tx(piece.name));
   const label = core ? `${name} ${t("(core item)")}` : name;
-  return `<button type="button" class="build-slot slot-${kind} slot-size-${size}${active ? " active" : ""}${core ? " is-core" : ""}" data-piece="${kind}:${piece.id}" aria-label="${label}" title="${label}">${pieceImage(piece, size, escapeHtml)}${count ? `<span class="avatar-count">×${number(count)}</span>` : ""}${core ? `<span class="core-mark" aria-hidden="true">★</span>` : ""}</button>`;
+  return `<button type="button" class="build-slot slot-${kind} slot-size-${size}${active ? " active" : ""}${core ? " is-core" : ""}" data-piece="${kind}:${piece.id}" aria-label="${label}" title="${label}">${pieceImage(piece, size, escapeHtml, "", true)}${count ? `<span class="avatar-count">×${number(count)}</span>` : ""}${core ? `<span class="core-mark" aria-hidden="true">★</span>` : ""}</button>`;
 }
 
 const heroNameOf = id => {

@@ -31,6 +31,7 @@ export function createHeroStore({ pool, inTransaction }) {
     getHeroDetails: ctx.getHeroDetails,
     heroDetailsStatus: ctx.heroDetailsStatus,
     listBackgroundVideos: ctx.listBackgroundVideos,
+    heroCovers: ctx.heroCovers,
     heroDetailsLanguages: ctx.heroDetailsLanguages,
     heroNameLanguages: ctx.heroNameLanguages,
     readHeroNames: ctx.readHeroNames,

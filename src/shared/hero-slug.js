@@ -1,6 +1,7 @@
 // The address of a hero carries its name: /heroes/agudo, not /heroes/533 (owner, 2026-11-16: players search
 // "agudo build", and the words of the address count). The old addresses with the number still open the hero: the
 // server sends them on to the new one for good (301), so that what search engines learnt follows.
+import { closestName, nameKeys } from "./name-match.js";
 
 /** "Luban No.7" -> "luban-no-7": lowercase words joined by dashes, no accent, no sign. */
 export function slugOfName(name) {
@@ -48,9 +49,29 @@ export function heroPath(heroes, id) {
   return `/heroes/${slug ?? encodeURIComponent(id)}`;
 }
 
-/** The id of the hero an address names, by its name or by its old number; null when none. */
+/** The names of each hero of a roster (English, shown, and the others the staff entered), computed once per list. */
+const namesOfRoster = new WeakMap();
+function rosterNames(heroes) {
+  if (!namesOfRoster.has(heroes)) {
+    namesOfRoster.set(
+      heroes,
+      new Map(
+        heroes.map(hero => [
+          String(hero.id),
+          nameKeys([hero.englishName, hero.name, ...(hero.aliases ?? [])])
+        ])
+      )
+    );
+  }
+  return namesOfRoster.get(heroes);
+}
+
+/**
+ * The id of the hero an address names: by its name, by its old number, or by its name written another way ("lubu",
+ * "luban7", one letter off: the page then sends it on to its own address); null when none, or more than one.
+ */
 export function heroIdOf(heroes, segment) {
   const { byId, bySlug } = addresses(heroes ?? []);
   const text = String(segment ?? "");
-  return bySlug.get(text) ?? (byId.has(text) ? text : null);
+  return bySlug.get(text) ?? (byId.has(text) ? text : closestName(rosterNames(heroes ?? []), text));
 }

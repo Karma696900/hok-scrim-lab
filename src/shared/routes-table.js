@@ -50,9 +50,9 @@ export const ROUTES = [
     pattern: /^\/scrims$/,
     view: "scrims",
     index: true,
-    title: message("HOK scrims — Honor of Kings draft simulator with ban and pick | {site}"),
+    title: message("HOK Draft Simulator — free Honor of Kings ban and pick, scrims | {site}"),
     description: message(
-      "Run Honor of Kings Global scrim series with the competitive ban and pick order: a free draft simulator for teams, with a live draft room and the history of every game."
+      "Free Honor of Kings draft simulator: Global Ban & Pick, Classic and Free For All, with or without a timer, no account. Run scrims and keep every game."
     )
   },
   {

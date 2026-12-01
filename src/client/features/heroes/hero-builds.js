@@ -135,7 +135,7 @@ function catalogShelves(catalog) {
       ? `<section class="hs-mod hs-mod--shelf"><header class="hs-mod__head"><h2>${title}</h2><a class="link" href="${href}">${t("See all")}</a></header><ul class="hb-shelf">${withPicture
           .map(
             piece =>
-              `<li><a class="hb-shelf__piece" href="${href}" title="${nameOf(piece)}" aria-label="${nameOf(piece)}">${pieceImage(piece, size, escapeHtml)}</a></li>`
+              `<li><a class="hb-shelf__piece" href="${href}" title="${nameOf(piece)}" aria-label="${nameOf(piece)}">${pieceImage(piece, size, escapeHtml, "", true)}</a></li>`
           )
           .join("")}</ul></section>`
       : "";
@@ -179,7 +179,7 @@ function buildDigest(set, ctx, { isEditor, hidden = false }) {
   const { build, items, spells, arcana } = resolve(set, ctx.catalog);
   const core = new Set(build.core ?? []);
   const tile = (kind, piece, extra = "") =>
-    `<li><button type="button" class="hs-piece${extra}" data-action="hero-piece" data-piece="${kind}:${piece.id}" aria-label="${nameOf(piece)}" title="${nameOf(piece)}">${pieceImage(piece, kind === "item" ? 72 : 56, escapeHtml)}${core.has(piece.id) && kind === "item" ? `<span class="core-mark" aria-hidden="true">★</span>` : ""}</button></li>`;
+    `<li><button type="button" class="hs-piece${extra}" data-action="hero-piece" data-piece="${kind}:${piece.id}" aria-label="${nameOf(piece)}" title="${nameOf(piece)}">${pieceImage(piece, kind === "item" ? 72 : 56, escapeHtml, "", true)}${core.has(piece.id) && kind === "item" ? `<span class="core-mark" aria-hidden="true">★</span>` : ""}</button></li>`;
   const more = [...build.utility, ...build.late]
     .map(id => ({ id, piece: indexCatalog(ctx.catalog).items.get(id) }))
     .filter(entry => entry.piece);
@@ -190,7 +190,7 @@ function buildDigest(set, ctx, { isEditor, hidden = false }) {
         .slice(0, 5)
         .map(
           entry =>
-            `<li><button type="button" class="hs-piece hs-piece--small" data-action="hero-piece" data-piece="arcana:${entry.piece.id}" aria-label="${nameOf(entry.piece)}" title="${nameOf(entry.piece)}">${pieceImage(entry.piece, 40, escapeHtml)}<span class="avatar-count">×${number(entry.count)}</span></button></li>`
+            `<li><button type="button" class="hs-piece hs-piece--small" data-action="hero-piece" data-piece="arcana:${entry.piece.id}" aria-label="${nameOf(entry.piece)}" title="${nameOf(entry.piece)}">${pieceImage(entry.piece, 40, escapeHtml, "", true)}<span class="avatar-count">×${number(entry.count)}</span></button></li>`
         )
         .join("")}</ul></li>`;
     })

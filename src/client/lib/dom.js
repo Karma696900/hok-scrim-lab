@@ -31,9 +31,10 @@ new MutationObserver(records => {
 
 const toasts = document.querySelector("#toasts");
 
-export const slotImage = hero =>
+/** A hero's picture; `name` goes in the alt when the name is not written beside the picture (Google Images reads it). */
+export const slotImage = (hero, name = "") =>
   hero.image
-    ? `<img ${responsive(hero.image, 128, "120px")} alt="" loading="lazy" decoding="async">`
+    ? `<img ${responsive(hero.image, 128, "120px")} alt="${escapeHtml(name)}" loading="lazy" decoding="async">`
     : `<span class="image-fallback"></span>`;
 
 export { escapeHtml };

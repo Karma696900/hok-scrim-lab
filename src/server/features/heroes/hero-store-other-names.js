@@ -28,6 +28,7 @@ export async function addHeroAlias(ctx, heroId, alias, key, adminId) {
     "INSERT INTO hero_aliases (hero_id, alias, alias_key, created_by, created_at) VALUES (?, ?, ?, ?, ?)",
     [heroId, alias, key, adminId, Date.now()]
   );
+  ctx.heroCache = null; // the list of heroes carries the other names: read again at once
   return { outcome: "added" };
 }
 
@@ -36,6 +37,7 @@ export async function removeHeroAlias(ctx, heroId, key) {
     "DELETE FROM hero_aliases WHERE hero_id = ? AND alias_key = ?",
     [heroId, key]
   );
+  ctx.heroCache = null;
   return result.affectedRows > 0;
 }
 

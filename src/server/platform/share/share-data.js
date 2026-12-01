@@ -182,7 +182,7 @@ async function seriesCard(store, matched, language, deps) {
   };
 }
 
-/** "HOK scrims" from "HOK scrims — Honor of Kings draft simulator with ban and pick | HOK Global Scrim Lab". */
+/** "HOK Draft Simulator" from "HOK Draft Simulator — free Honor of Kings ban and pick, scrims | HOK Global Scrim Lab". */
 function shortTitle(title) {
   const parts = title
     .split(" | ")[0]

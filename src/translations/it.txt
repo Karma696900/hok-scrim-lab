@@ -2985,3 +2985,22 @@
 3146|Scegli un eroe da bannare · senza timer: prenditi il tuo tempo
 3151|Scegli un timer del draft: 30 secondi per azione o senza timer.
 3152|Scegli un pezzo per vederne i dettagli
+3168|Simulatore di draft HOK — ban e pick di Honor of Kings gratis, scrim | {site}
+3169|Simulatore di draft di Honor of Kings gratis: Global Ban & Pick, Classico e Free For All, con o senza timer, senza account. Organizza scrim e conserva ogni partita.
+3167|Simulatore di draft HOK e scrim
+3166|Banna e scegli con un timer di 30 secondi o senza timer, da solo, su un dispositivo o online.
+3153|Ordine del draft Global Ban & Pick
+3154|Dieci ban e dieci pick, nell'ordine disegnato qui sotto. In una serie, una squadra non può riprendere un eroe che ha già giocato in una partita precedente.
+3155|Dieci pick e nessun ban, in quest'ordine: {order}. Un eroe può essere preso una sola volta per partita, da uno dei due lati.
+3156|Lo stesso ordine senza ban, ma un eroe blocca solo il proprio lato: entrambe le squadre possono giocare gli stessi eroi. Online, ogni lato vede solo i propri pick fino alla fine.
+3157|Il simulatore di draft HOK è gratuito?
+3158|Sì. Tutte le regole, tutti i formati e lo storico delle tue partite sono gratuiti.
+3159|Serve un account?
+3160|No. Premi un avvio rapido e si apre la stanza del draft; le tue serie restano in questo browser.
+3161|Segue l'ordine competitivo?
+3162|Sì. Global Ban & Pick fa dieci ban e dieci pick nell'ordine competitivo mostrato sopra, e gli eroi di ogni squadra si esauriscono nel corso della serie.
+3163|Due squadre possono fare il draft online?
+3164|Sì. Condividi il link della stanza: ogni capitano banna e sceglie dal proprio dispositivo, con un timer di 30 secondi o senza timer.
+3165|Come funziona il draft di HOK
+3170|{name}, eroe di Honor of Kings
+3171|Noto anche come: {names}

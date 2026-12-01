@@ -2985,3 +2985,22 @@
 3146|Pilih hero untuk di-ban · tanpa timer: santai saja
 3151|Pilih timer draft: 30 detik per aksi atau tanpa timer.
 3152|Pilih satu bagian untuk melihat detailnya
+3168|Simulator draft HOK — ban dan pick Honor of Kings gratis, scrim | {site}
+3169|Simulator draft Honor of Kings gratis: Global Ban & Pick, Klasik, dan Free For All, dengan atau tanpa timer, tanpa akun. Jalankan scrim dan simpan setiap game.
+3167|Simulator draft HOK dan scrim
+3166|Ban dan pick dengan waktu 30 detik atau tanpa timer, sendiri, di satu perangkat, atau online.
+3153|Urutan draft Global Ban & Pick
+3154|Sepuluh ban dan sepuluh pick, dengan urutan seperti di bawah. Dalam satu seri, tim tidak bisa memilih lagi hero yang sudah dimainkannya di game sebelumnya.
+3155|Sepuluh pick tanpa ban, dengan urutan: {order}. Satu hero hanya bisa diambil sekali dalam satu game, oleh sisi mana pun.
+3156|Urutan yang sama tanpa ban, tetapi hero hanya terkunci untuk sisinya sendiri: kedua tim boleh memainkan hero yang sama. Saat online, setiap sisi hanya melihat pick-nya sendiri sampai akhir.
+3157|Apakah simulator draft HOK gratis?
+3158|Ya. Semua aturan, semua format, dan riwayat game Anda gratis.
+3159|Apakah saya perlu akun?
+3160|Tidak. Tekan mulai cepat dan ruang draft terbuka; seri Anda tetap tersimpan di browser ini.
+3161|Apakah mengikuti urutan kompetitif?
+3162|Ya. Global Ban & Pick menjalankan sepuluh ban dan sepuluh pick dalam urutan kompetitif di atas, dan hero tiap tim terpakai sepanjang seri.
+3163|Bisakah dua tim melakukan draft secara online?
+3164|Ya. Bagikan tautan ruangannya: setiap kapten melakukan ban dan pick dari perangkatnya sendiri, dengan waktu 30 detik atau tanpa timer.
+3165|Cara kerja draft HOK
+3170|{name}, hero Honor of Kings
+3171|Juga dikenal sebagai: {names}

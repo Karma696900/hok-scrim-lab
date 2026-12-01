@@ -17,7 +17,7 @@ export const face = (hero, size) =>
 
 export const portrait = (view, id, size) => {
   const hero = view.heroOf(id);
-  return `<span class="pt s-${size}" title="${view.esc(view.nameOf(id))}">${hero ? slotImage(hero) : `<span class="image-fallback"></span>`}</span>`;
+  return `<span class="pt s-${size}" title="${view.esc(view.nameOf(id))}">${hero ? slotImage(hero, view.nameOf(id)) : `<span class="image-fallback"></span>`}</span>`;
 };
 
 /** The opponents faced most often, with how many times each. */

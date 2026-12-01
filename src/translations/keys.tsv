@@ -2985,3 +2985,22 @@
 3150	Take all the time you need: nothing is picked or skipped for you.
 3151	Choose a draft timer: 30 seconds per action or no timer.
 3152	Choose a piece to see its details
+3153	Order of the Global Ban & Pick draft
+3154	Ten bans and ten picks, in the order drawn below. Across a series, a team cannot pick again a hero it already played in an earlier game.
+3155	Ten picks and no bans, in this order: {order}. A hero can be taken only once in a game, by either side.
+3156	The same order with no bans, but a hero only blocks its own side: both teams may play the same heroes. Online, each side sees only its own picks until the end.
+3157	Is the HOK draft simulator free?
+3158	Yes. Every rule, every format and the history of your games are free.
+3159	Do I need an account?
+3160	No. Press a quick start and the draft room opens; your series stay in this browser.
+3161	Does it follow the competitive order?
+3162	Yes. Global Ban & Pick drafts ten bans and ten picks in the competitive order shown above, and each team's heroes are used up across the series.
+3163	Can two teams draft online?
+3164	Yes. Share the room's link: each captain bans and picks from their own device, on a 30-second clock or with no timer.
+3165	How the HOK draft works
+3166	Ban and pick on a 30-second clock or with no timer, alone, on one device or online.
+3167	HOK draft simulator and scrims
+3168	HOK Draft Simulator — free Honor of Kings ban and pick, scrims | {site}
+3169	Free Honor of Kings draft simulator: Global Ban & Pick, Classic and Free For All, with or without a timer, no account. Run scrims and keep every game.
+3170	{name}, Honor of Kings hero
+3171	Also known as: {names}

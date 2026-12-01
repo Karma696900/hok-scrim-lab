@@ -102,4 +102,16 @@ describe("other names of a hero (admin only)", { skip }, () => {
     );
     await admin.browser.delete("/api/admin/heroes/h02/aliases/shared");
   });
+
+  // owner, 2026-12-01 (SEO step 4): the other names are shown on the hero's page and found by the search and the address
+  test("everybody reads the other names of a hero in the list of heroes, at once", async () => {
+    const admin = await app.signIn("AdminAlias3", { admin: true });
+    await admin.browser.post("/api/admin/heroes/h03/aliases", { alias: "The Third" });
+    const heroes = (await app.browser().get("/api/heroes")).body.heroes;
+    assert.deepEqual(heroes.find(hero => hero.id === "h03").aliases, ["The Third"]);
+    assert.deepEqual(heroes.find(hero => hero.id === "h04").aliases, []);
+    await admin.browser.delete("/api/admin/heroes/h03/aliases/thethird");
+    const after = (await app.browser().get("/api/heroes")).body.heroes;
+    assert.deepEqual(after.find(hero => hero.id === "h03").aliases, []);
+  });
 });

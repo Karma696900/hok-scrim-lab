@@ -78,6 +78,23 @@ export async function listBackgroundVideos(ctx, lang = "en") {
   return items;
 }
 
+/** heroId -> the https address of its cover art, from the stored Camp sheets (the sitemap names these pictures). */
+export async function heroCovers(ctx) {
+  const covers = {};
+  const [rows] = await ctx.pool.query("SELECT hero_id, data_json FROM hero_details");
+  for (const row of rows) {
+    try {
+      const cover = JSON.parse(row.data_json)?.art?.cover;
+      if (typeof cover === "string" && cover.startsWith("https://")) {
+        covers[row.hero_id] = cover;
+      }
+    } catch {
+      /* a damaged row is skipped */
+    }
+  }
+  return covers;
+}
+
 /**
  * Languages (other than English) that already have hero sheets: the background refresh keeps
  * those up to date.
@@ -137,6 +154,7 @@ export const onView = {
   getHeroDetails,
   heroDetailsStatus,
   listBackgroundVideos,
+  heroCovers,
   heroDetailsLanguages,
   heroNameLanguages,
   readHeroNames,

@@ -210,8 +210,8 @@ test("a series a visitor can see shows both teams and the score; one a visitor c
 
 test("any other page: the short form of its own title, its description, the art of the hero of the day", async () => {
   const card = await shareCard(fakeStore(), "/scrims", "en", { ...deps, day: 1 });
-  assert.equal(card.title, "HOK scrims");
-  assert.match(card.sub, /ban and pick/);
+  assert.equal(card.title, "HOK Draft Simulator");
+  assert.match(card.sub, /Global Ban & Pick/);
   assert.equal(
     card.art,
     "https://camp.example/devara-cover.jpg",

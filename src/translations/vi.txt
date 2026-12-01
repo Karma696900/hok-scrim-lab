@@ -2985,3 +2985,22 @@
 3146|Chọn một tướng để cấm · không giới hạn thời gian: cứ thong thả
 3151|Chọn thời gian cấm chọn: 30 giây mỗi lượt hoặc không giới hạn.
 3152|Chọn một mục để xem chi tiết
+3168|Mô phỏng draft HOK — ban và pick Honor of Kings miễn phí, scrim | {site}
+3169|Mô phỏng draft Honor of Kings miễn phí: Global Ban & Pick, Cổ điển và Free For All, có hoặc không giới hạn thời gian, không cần tài khoản. Tổ chức scrim và lưu mọi ván.
+3167|Mô phỏng draft HOK và scrim
+3166|Ban và pick với đồng hồ 30 giây hoặc không giới hạn thời gian, một mình, trên một thiết bị hoặc trực tuyến.
+3153|Thứ tự draft Global Ban & Pick
+3154|Mười lượt ban và mười lượt pick, theo thứ tự minh họa bên dưới. Trong một loạt đấu, một đội không thể chọn lại tướng đã dùng ở ván trước.
+3155|Mười lượt pick, không có ban, theo thứ tự: {order}. Mỗi tướng chỉ được chọn một lần trong một ván, bởi bất kỳ bên nào.
+3156|Cùng thứ tự, không có ban, nhưng mỗi tướng chỉ bị khóa với chính bên đã chọn: hai đội có thể dùng cùng tướng. Khi chơi trực tuyến, mỗi bên chỉ thấy lượt pick của mình đến cuối.
+3157|Mô phỏng draft HOK có miễn phí không?
+3158|Có. Mọi luật, mọi thể thức và lịch sử các ván đấu của bạn đều miễn phí.
+3159|Tôi có cần tài khoản không?
+3160|Không. Nhấn một mục bắt đầu nhanh là phòng draft mở ra; các loạt đấu của bạn được lưu trong trình duyệt này.
+3161|Có theo thứ tự thi đấu chuyên nghiệp không?
+3162|Có. Global Ban & Pick gồm mười lượt ban và mười lượt pick theo thứ tự thi đấu ở trên, và tướng của mỗi đội được dùng hết dần qua loạt đấu.
+3163|Hai đội có thể draft trực tuyến không?
+3164|Có. Chia sẻ liên kết phòng: mỗi đội trưởng ban và pick trên thiết bị của mình, với đồng hồ 30 giây hoặc không giới hạn thời gian.
+3165|Cách draft HOK hoạt động
+3170|{name}, tướng Honor of Kings
+3171|Còn được gọi là: {names}

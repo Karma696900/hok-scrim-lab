@@ -1,3 +1,4 @@
+import { searchEntries } from "../../shared/name-match.js";
 import { icon } from "../../shared/icons.js";
 import { api } from "../app/api-client.js";
 import { escapeHtml } from "../lib/dom.js";
@@ -73,13 +74,9 @@ export function openPalette() {
 
   const render = () => {
     const query = input.value.trim().toLowerCase();
-    // the pieces of the game only appear once something is typed
-    const matching = [...entries, ...(query ? gamePieces : []), ...teams].filter(
-      entry =>
-        !query ||
-        entry.label.toLowerCase().includes(query) ||
-        entry.alt?.toLowerCase().includes(query)
-    );
+    // the pieces of the game only appear once something is typed; a name typed without its spaces or with a typo is
+    // found too ("lubu", "agudu"), after what matches as typed
+    const matching = searchEntries([...entries, ...(query ? gamePieces : []), ...teams], query);
     // pages, heroes, items, arcana, spells, teams; the empty search shows a short start
     shown = query ? pick(matching, 14) : matching.slice(0, 9);
     at = Math.min(at, Math.max(0, shown.length - 1));

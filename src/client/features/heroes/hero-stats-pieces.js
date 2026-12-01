@@ -14,7 +14,7 @@ export const heroName = hero => hero.displayName || hero.name || "";
 export function avatar(hero, { escapeHtml, size = 48, count = null, action = true }) {
   const name = escapeHtml(heroName(hero));
   const picture = hero.image
-    ? `<img ${responsive(hero.image, size)} alt="" width="${size}" height="${size}" loading="lazy" decoding="async">`
+    ? `<img ${responsive(hero.image, size)} alt="${name}" width="${size}" height="${size}" loading="lazy" decoding="async">`
     : `<span class="image-fallback"></span>`;
   const badge = count === null ? "" : `<span class="avatar-count">${number(count)}</span>`;
   const body = `${picture}${badge}`;

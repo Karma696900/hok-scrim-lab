@@ -1,4 +1,5 @@
 // What the command palette can open: the pages of the menu, the heroes, the pieces of the game; and which of them to show.
+import { nameKeys } from "../../shared/name-match.js";
 import { api } from "../app/api-client.js";
 import { catalogImageAttrs } from "../domain/catalog-display.js";
 import { contentReady, tx } from "../domain/staff-content.js";
@@ -40,6 +41,8 @@ export const heroEntries = () =>
     .map(hero => ({
       group: "heroes",
       label: hero.displayName || hero.name,
+      // every name the hero goes by: the shown one, the Camp one, the English one, the others the staff entered
+      keys: nameKeys([hero.displayName, hero.name, hero.englishName, ...(hero.aliases ?? [])]),
       hint: (hero.lanes ?? []).join(" · "),
       href: `/heroes/${encodeURIComponent(hero.id)}`,
       lead: `<span class="pt" data-size="28">${slotImage(hero)}</span>`
