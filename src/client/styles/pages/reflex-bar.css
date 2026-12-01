@@ -355,11 +355,18 @@
   outline: 3px solid #fff;
   outline-offset: 3px;
 }
+/* the target is the exercise: a red and white bullseye, drawn by hard colour stops (never a plain background) */
 .rx-target {
   width: 56px;
   height: 56px;
   border: 0;
-  background: none;
+  background: radial-gradient(
+    circle,
+    #fff 0 12%,
+    var(--team-red) 12% 36%,
+    #fff 36% 58%,
+    var(--team-red) 58%
+  );
   box-shadow: 0 0 0 3px #060b13;
 }
 .rx-unit {
