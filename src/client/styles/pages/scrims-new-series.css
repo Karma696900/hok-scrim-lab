@@ -195,7 +195,7 @@
 }
 .sc-control[aria-pressed="true"]::before {
   border-color: var(--brand);
-  background: none;
+  background: radial-gradient(circle, var(--brand) 0 3px, transparent 4px);
 }
 .sc-note:empty {
   display: none;

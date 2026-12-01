@@ -425,7 +425,7 @@
 }
 .st-choice input:checked + .st-choice__box .st-choice__dot {
   border-color: var(--brand);
-  background: none;
+  background: radial-gradient(circle, var(--brand-strong) 0 4px, transparent 5px);
 }
 .st-choices--4 .st-choice__box {
   justify-items: center;

@@ -322,7 +322,7 @@
   padding: 0;
   border: 2px solid #b9a8ff;
   border-radius: 50%;
-  background: none;
+  background: radial-gradient(circle at 50% 40%, #8b6cff, #4b2fb8);
   color: #fff;
   cursor: pointer;
 }
