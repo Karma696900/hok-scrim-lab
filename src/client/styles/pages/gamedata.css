@@ -12,7 +12,7 @@
   align-items: center;
   gap: 24px 32px;
   min-height: 0;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
   padding: 30px 34px 26px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
@@ -342,7 +342,7 @@
 }
 .gd-tile small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.4;
 }
 .gd-error {
@@ -531,6 +531,12 @@
   }
   .gd-filters {
     position: static;
+  }
+  /* closed, it is a button and nothing else: no box around a box */
+  .gd-filters:not(.is-open) {
+    padding: 0;
+    border: 0;
+    background: none;
   }
   .gd-filters__toggle {
     display: inline-flex;

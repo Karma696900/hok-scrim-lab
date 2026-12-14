@@ -137,12 +137,12 @@
 }
 .matchups .vs i {
   color: var(--faint);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
 }
 .matchups .mu small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .matchups .pt.empty {
   display: grid;
@@ -150,7 +150,7 @@
   border: 1.5px dashed var(--line);
   background: none;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 @media (max-width: 1280px) {

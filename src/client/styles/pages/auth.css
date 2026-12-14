@@ -234,7 +234,7 @@
   height: 22px;
   border: 1px solid var(--line);
   border-radius: 50%;
-  font: 700 12px/1 var(--font-display);
+  font: 700 13px/1 var(--font-display);
 }
 .au-steps__n .i {
   width: 13px;

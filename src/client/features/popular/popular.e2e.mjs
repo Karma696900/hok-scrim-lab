@@ -276,6 +276,14 @@ check(
         document.querySelector(".pop-side--blue").getBoundingClientRect().bottom - 1
     ))
 );
+const firstDraft = page.locator(".pop-side--blue .pop-row").first();
+const details = firstDraft.locator(".pop-details");
+const closedAtFirst = !(await details.isVisible());
+await firstDraft.locator("[data-draft-more]").click();
+check(
+  "on a phone the opponents, the order and the variants of a draft are folded: its button opens them",
+  closedAtFirst && (await details.isVisible())
+);
 
 await browser.close();
 await app.close();

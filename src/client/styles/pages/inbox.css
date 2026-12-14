@@ -25,6 +25,7 @@
 .ib-rail {
   display: flex;
   flex-direction: column;
+  overflow-y: auto; /* the pane has a set height: somebody in many teams scrolls it */
   gap: 14px;
   padding: 14px;
 }
@@ -133,7 +134,7 @@
 }
 .th b small {
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 400;
 }
 .th p,
@@ -169,7 +170,7 @@
 }
 .notif small {
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
 }
 .notif.unread {
   background: color-mix(in srgb, var(--brand) 9%, transparent);
@@ -245,7 +246,7 @@
 .reqcard .rows small {
   display: block;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .reqcard .rows b {
   font: 600 14px/1.3 var(--font-body);
@@ -255,7 +256,7 @@
   align-items: center;
   gap: 6px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .reqcard > .hstack,
 .reqcard > .counter-fields {
@@ -289,7 +290,7 @@
   border-radius: var(--r-sm);
   background: var(--tint-2);
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   animation: rise 360ms var(--ease) both;
 }
 .composer {

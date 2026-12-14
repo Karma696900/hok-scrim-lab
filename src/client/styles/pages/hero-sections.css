@@ -426,7 +426,7 @@
 /* the coloured tag of a skill in the table of its numbers */
 .skill-tag {
   border: 1px solid var(--tone, var(--line));
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   --tone-light: color-mix(in srgb, var(--tone, #98a0ae) 55%, #ffffff);
   color: var(--tone-light);

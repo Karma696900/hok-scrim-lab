@@ -26,7 +26,7 @@ a.match:hover {
 }
 .match__date small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .match__team {
   display: flex;
@@ -42,7 +42,7 @@ a.match:hover {
 }
 .match__vs {
   color: var(--faint);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   text-align: center;
 }
 .match__score {
@@ -91,12 +91,12 @@ a.event:hover {
   display: block;
   margin-top: 4px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .event .pill {
   margin-top: 6px;
   height: 20px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .event > .i:last-child {
   margin-inline-start: auto;
@@ -130,7 +130,7 @@ a.teamrow:hover {
 }
 .teamrow small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .teamrow small em {
   color: var(--brand-ink);
@@ -186,7 +186,7 @@ a.teamrow:hover {
   display: block;
   margin-top: 2px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .quick > .i:last-child {
   margin-inline-start: auto;
@@ -220,14 +220,14 @@ a.teamrow:hover {
 .article p {
   margin-top: 4px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.4;
 }
 .article .meta {
   display: block;
   margin-top: 8px;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 /* ---------- a hero card (index, pickers) ---------- */
@@ -280,7 +280,7 @@ a.teamrow:hover {
   display: block;
   margin-top: 4px;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
 }
 .bubble--me small {
   text-align: end;
@@ -360,7 +360,7 @@ a.teamrow:hover {
   }
   .match__team span:last-child {
     white-space: normal;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.15;
   }
   .match__date {
@@ -388,7 +388,7 @@ a.teamrow:hover {
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  font: 700 12px/1 var(--font-display);
+  font: 700 13px/1 var(--font-display);
   font-style: normal;
 }
 

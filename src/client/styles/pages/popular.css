@@ -12,7 +12,7 @@
   align-items: center;
   gap: 24px 32px;
   min-height: 0;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   padding: 30px 34px 26px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
@@ -214,8 +214,17 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 14px 28px;
-  margin-bottom: 16px;
-  padding: 16px 20px;
+  margin-bottom: 20px;
+  padding: 18px 20px;
+}
+/* the labels on one line, the controls under them on another: every control is as tall as its neighbour */
+.pop-controls .label {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.pop-controls :is(.field, .seg) {
+  min-height: 44px;
 }
 .pop-controls__row,
 .pop-custom {
@@ -242,7 +251,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: 16px;
+  gap: 20px;
 }
 .pop-sides .pop-side {
   display: flex;
@@ -263,17 +272,16 @@
 }
 .pop-list {
   display: grid;
-  gap: 12px;
+  gap: 0;
 }
 .pop-row {
   display: grid;
   grid-template-columns: 40px minmax(0, 1fr) 170px;
   align-items: center;
   gap: 14px;
-  padding: 14px;
-  border: 1px solid var(--line-soft);
-  border-radius: var(--r-md);
-  background: var(--tint-1);
+  padding: 18px 0;
+  /* lines, not boxes: the list is already in a card */
+  border-top: 1px solid var(--line-soft);
 }
 .pop-rank {
   color: var(--brand-ink);
@@ -289,6 +297,9 @@
 /* a phone folds what explains a draft behind this button; a computer shows it */
 .pop-more {
   display: none;
+}
+.pop-list > .pop-row:first-child {
+  border-top: 0;
 }
 /* the five heroes of a draft are always one row: five equal columns, each portrait as wide as its column (up to 64 px) */
 .pop-heroes {
@@ -359,7 +370,7 @@
 }
 .pop-swap em {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   font-style: normal;
 }
 .pop-variant small {
@@ -390,7 +401,7 @@
 }
 .pop-met em {
   color: var(--muted);
-  font: 700 12px/1 var(--font-display);
+  font: 700 13px/1 var(--font-display);
   font-style: normal;
 }
 .pop-stats {
@@ -474,7 +485,7 @@
 }
 .pop-phase small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .pop-phase__vs {
   display: inline-flex;
@@ -483,7 +494,7 @@
 }
 .pop-phase__vs em {
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
 }
 /* the best duos of the period */

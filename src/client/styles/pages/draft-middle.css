@@ -79,7 +79,7 @@
   max-width: 60vw;
   margin-top: 4px;
   color: var(--muted);
-  font: 600 12px/1.1 var(--font-body);
+  font: 600 13px/1.1 var(--font-body);
   text-align: center;
   transform: translateX(-50%);
 }
@@ -155,7 +155,7 @@
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
   background: var(--panel-soft);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .ready-chip.blue.is-ready {
   border-color: var(--team-blue);
@@ -269,7 +269,7 @@
     transparent
   );
   color: var(--ink);
-  font: 600 12px/1.15 var(--font-body);
+  font: 600 13px/1.15 var(--font-body);
   text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -362,7 +362,7 @@
   gap: 6px;
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   white-space: nowrap;
 }
 

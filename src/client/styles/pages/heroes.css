@@ -11,7 +11,7 @@
   align-items: end;
   gap: 24px 40px;
   min-height: 0;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   padding: 36px 40px;
   border: 1px solid var(--gild-line);
   border-radius: var(--r-md);
@@ -137,7 +137,7 @@
 .hl-mini b {
   max-width: 100%;
   overflow: hidden;
-  font: 600 12px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
   text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -292,7 +292,7 @@ button.hl-chip:hover {
 .hl-count {
   margin-inline-start: auto;
   color: var(--faint);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
   font-variant-numeric: tabular-nums;
 }
@@ -461,7 +461,7 @@ button.hl-chip:hover {
 }
 .hl-card__name small {
   color: color-mix(in srgb, #fff 72%, transparent);
-  font: 500 12px/1.2 var(--font-body);
+  font: 500 13px/1.2 var(--font-body);
 }
 .hl-card__row-lanes {
   display: none;

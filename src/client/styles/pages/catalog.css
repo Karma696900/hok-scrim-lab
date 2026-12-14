@@ -87,7 +87,7 @@
 }
 .ct-more {
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .ct-colour {
   display: inline-flex;
@@ -246,7 +246,7 @@
 .effect-row legend {
   padding: 0 6px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .effect-head {
   display: flex;
@@ -416,7 +416,7 @@
 }
 .tr-counts span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .tr-counts .is-bad b {
   color: var(--warn);
@@ -455,7 +455,7 @@
   border-radius: var(--r-sm);
   background: var(--tint-1);
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .tr-lang--on {
   border-color: var(--gild-line);

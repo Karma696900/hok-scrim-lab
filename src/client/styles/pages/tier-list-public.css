@@ -14,7 +14,7 @@
 /* six tabs (every lane, then each lane): a grid that folds instead of one row that overflows */
 .tlp-tabs {
   grid-auto-flow: row;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
   gap: 8px;
 }
 .tlp-tabs .lane-tab {
@@ -68,7 +68,7 @@
 }
 .tlp-hero small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
 }
 .tlp-unranked {

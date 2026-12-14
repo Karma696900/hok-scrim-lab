@@ -112,7 +112,7 @@
 .sim-slot__lane {
   grid-area: lane;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .sim-slot__lane em {
   color: var(--gild);
@@ -179,7 +179,7 @@
 .sim-past time {
   grid-area: meta;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
 }
 .sim-past time {
   justify-self: end;

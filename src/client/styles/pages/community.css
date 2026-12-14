@@ -349,7 +349,7 @@
   border-radius: 50%;
   background: var(--brand-strong);
   color: #fff;
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
 }
 .cm-steps b {
@@ -366,6 +366,7 @@
 /* ---------- an empty list is one line with its action, never a block ---------- */
 .cm-line {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-items: initial;
   gap: 12px;
@@ -381,8 +382,9 @@
   height: 20px;
   color: var(--faint);
 }
+/* in a narrow column the button goes under the words, instead of leaving them one word a line */
 .cm-line > span {
-  flex: 1;
+  flex: 1 1 min(220px, 100% - 40px);
   min-width: 0;
   line-height: 1.45;
 }
@@ -432,7 +434,7 @@
 }
 span.cm-date small {
   color: color-mix(in srgb, var(--ec, var(--brand)) 35%, var(--ink));
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 
 @media (max-width: 1280px) {
@@ -463,7 +465,7 @@ span.cm-date small {
     font-size: 40px;
   }
   .cm-figures span {
-    font-size: 12px;
+    font-size: 13px;
     overflow-wrap: anywhere;
   }
   .cm-layout,
@@ -480,6 +482,12 @@ span.cm-date small {
     max-height: none;
     gap: 14px;
     padding: 12px;
+  }
+  /* closed, it is a button and nothing else: no box around a box */
+  .cm-filters:not(.is-open) {
+    padding: 0;
+    border: 0;
+    background: none;
   }
   .cm-filters__toggle {
     display: inline-flex;

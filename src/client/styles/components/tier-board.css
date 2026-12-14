@@ -203,7 +203,7 @@
   overflow: hidden;
   background: linear-gradient(0deg, rgba(5, 9, 16, 0.94) 35%, transparent);
   color: #fff;
-  font: 600 12px/1.1 var(--font-body);
+  font: 600 13px/1.1 var(--font-body);
   text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;

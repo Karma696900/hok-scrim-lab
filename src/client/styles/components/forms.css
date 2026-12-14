@@ -72,7 +72,7 @@
   border-radius: 7px;
   background: transparent;
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   transition-property: var(--fx);
   transition-duration: 160ms;
 }
@@ -88,7 +88,7 @@
   padding: 0 12px;
   border-radius: 7px;
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   text-decoration: none;
   transition-property: var(--fx);
   transition-duration: 160ms;
@@ -171,7 +171,7 @@ input[type="range"] {
   border: 1px solid var(--line);
   border-radius: 6px;
   color: var(--muted);
-  font: 500 12px/1 var(--font-body);
+  font: 500 13px/1 var(--font-body);
 }
 
 /* The message a form shows when the server refuses it (nothing while it is empty). */
@@ -208,7 +208,7 @@ input[type="range"] {
   border-radius: var(--r-sm);
   background: var(--panel-soft);
   color: var(--muted);
-  font: 500 12px/1 var(--font-body);
+  font: 500 13px/1 var(--font-body);
   transition-property: var(--fx);
   transition-duration: 160ms;
 }

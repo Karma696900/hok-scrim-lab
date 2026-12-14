@@ -195,7 +195,7 @@ button.ws-figure:hover {
   border-radius: 999px;
   background: var(--tint-2);
   color: var(--muted);
-  font: 600 12px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0;
   text-align: center;
@@ -320,7 +320,7 @@ button.ws-figure:hover {
   border-bottom: 1px solid var(--line);
   background: var(--panel-raised);
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   text-align: start;
   white-space: nowrap;
 }

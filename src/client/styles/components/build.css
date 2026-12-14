@@ -19,7 +19,7 @@
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--tag) 14%, transparent);
   color: var(--tag);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .tag-red {
   --tag: #ff8a95;
@@ -119,7 +119,7 @@
 }
 .build-group-label {
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .build-slots {
   display: flex;
@@ -189,7 +189,7 @@
   border-radius: 10px;
   background: var(--brand-strong);
   color: #fff;
-  font: 600 12px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
   text-align: center;
 }
 .core-mark {
@@ -201,7 +201,7 @@
   border-radius: 50%;
   background: var(--warn);
   color: #3a2a00;
-  font: 600 12px/18px var(--font-body);
+  font: 600 13px/18px var(--font-body);
   text-align: center;
 }
 .core-mark-inline {
@@ -211,7 +211,7 @@
 }
 .core-legend {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .build-info:empty {
   display: none;
@@ -299,7 +299,7 @@
 .line-state {
   flex-basis: 100%;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.4;
 }
 .line-tag {

@@ -236,7 +236,7 @@ a.tp-lineup__who:hover span {
   padding: 4px 12px;
   border-radius: var(--r-sm);
   background: var(--tint-2);
-  font: 600 12px/1.3 var(--font-body);
+  font: 600 13px/1.3 var(--font-body);
 }
 .role-pill.cap {
   background: color-mix(in srgb, var(--brand) 22%, transparent);
@@ -449,7 +449,7 @@ a.tp-lineup__who:hover span {
   font-size: 38px;
 }
 .tp-record--card span {
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .tp-capacity {

@@ -135,7 +135,7 @@
 .gp > span:last-child {
   max-width: 100%;
   overflow: hidden;
-  font: 600 12px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -145,11 +145,11 @@
   align-items: center;
   gap: 6px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .gbans > span:first-child {
   margin-inline-end: 4px;
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .sr-ban {
   position: relative;
@@ -216,7 +216,7 @@
 }
 .sr-ring figcaption span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .sr-legend {
   display: grid;
@@ -431,7 +431,7 @@
     font-size: 40px;
   }
   .vsscore small {
-    font-size: 12px;
+    font-size: 13px;
     white-space: normal;
   }
   .sr-band__bar {

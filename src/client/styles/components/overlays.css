@@ -33,7 +33,7 @@
 }
 .pop__head small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .pop__item {
   display: flex;
@@ -171,7 +171,7 @@
   border-radius: 8px;
   background: var(--panel-raised);
   box-shadow: var(--shadow-pop);
-  font: 500 12px/1.2 var(--font-body);
+  font: 500 13px/1.2 var(--font-body);
   white-space: nowrap;
   pointer-events: none;
 }
@@ -186,13 +186,13 @@
   border-radius: 10px;
   background: rgba(47, 111, 232, 0.12);
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.45;
 }
 .note b {
   display: block;
   color: var(--brand-ink);
-  font-size: 12px;
+  font-size: 13px;
 }
 .note .i {
   margin-top: 1px;
@@ -223,7 +223,7 @@
   border: 1px dashed rgba(245, 184, 61, 0.55);
   border-radius: var(--r-sm);
   color: var(--warn);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .host > .note {
   margin-bottom: 16px;
@@ -287,7 +287,7 @@ dialog.dialog[open] {
 }
 .choice-tile small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .choice-tile:hover span {
   border-color: var(--brand);
@@ -308,7 +308,7 @@ dialog.dialog[open] {
   margin-top: 6px;
 }
 .export-hint {
-  font-size: 12px;
+  font-size: 13px;
 }
 
 /* The profile dialog. */
@@ -337,5 +337,5 @@ dialog.dialog[open] {
   text-transform: none;
 }
 .pdlg__section p {
-  font-size: 12px;
+  font-size: 13px;
 }

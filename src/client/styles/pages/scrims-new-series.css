@@ -55,7 +55,7 @@
 .sc-rule small {
   align-self: end;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .sc-rule:hover {
   border-color: var(--brand);
@@ -119,7 +119,7 @@
   flex-wrap: wrap;
   gap: 6px 16px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .sc-legend > span {
   display: inline-flex;
@@ -183,7 +183,7 @@
 .sc-control small {
   grid-column: 2;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.4;
 }
 .sc-control:hover {
@@ -272,7 +272,7 @@
   }
   .sc-pick.s-32 {
     --s: 26px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .sc-foot {
     display: flex;

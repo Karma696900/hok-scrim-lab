@@ -28,7 +28,7 @@
 .palette__group {
   padding: 10px 10px 6px;
   color: var(--faint);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .palette__item {
   display: flex;

@@ -76,7 +76,7 @@
   border: 0;
   background: none;
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   transition: color 160ms;
 }
 .ag-dayhead:hover {
@@ -113,7 +113,7 @@
 .ag-hours span {
   padding-inline-end: 8px;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1;
   text-align: end;
   transform: translateY(-6px);
@@ -172,7 +172,7 @@
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--ec) 26%, var(--panel));
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.25;
   text-align: start;
   overflow: hidden;
@@ -214,7 +214,7 @@
   padding: 10px 8px;
   background: var(--tint-1);
   color: var(--muted);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   text-align: center;
 }
 .cell {
@@ -266,7 +266,7 @@
   border: 1px solid color-mix(in srgb, var(--ec) 45%, transparent);
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--ec) 20%, transparent);
-  font: 500 12px/1.4 var(--font-body);
+  font: 500 13px/1.4 var(--font-body);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -277,7 +277,7 @@
 }
 .more-ev {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 /* ---------- the list ---------- */

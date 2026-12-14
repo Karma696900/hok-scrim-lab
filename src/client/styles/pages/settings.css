@@ -325,7 +325,7 @@
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
   color: var(--muted);
-  font: 600 12px/1.4 var(--font-body);
+  font: 600 13px/1.4 var(--font-body);
 }
 .mod.on .mod__menu span {
   border-color: var(--gild-line);

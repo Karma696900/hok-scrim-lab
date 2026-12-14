@@ -174,10 +174,17 @@ describe("markup and assets", () => {
     assert.match(appJs, /video.preload = "metadata"/);
   });
 
-  test("no text is smaller than 12px (Lighthouse legibility, mobile readability)", () => {
-    const small = [...css.matchAll(/font(?:-size)?:\s*(?:[a-z0-9-]+\s+){0,3}(\d+(?:\.\d+)?)px/g)]
-      .filter(match => Number(match[1]) < 12)
-      .map(match => match[0]);
+  test("no text is smaller than 13px, except on the board of the simulation, drawn like the game (12px there)", () => {
+    const folder = path.join(WEB.client, "styles");
+    const small = filesUnder(folder, /\.css$/).flatMap(file => {
+      const least = path.basename(file).startsWith("simulation-") ? 12 : 13;
+      const sizes = readFileSync(file, "utf8").matchAll(
+        /font(?:-size)?:\s*(?:[a-z0-9-]+\s+){0,3}(\d+(?:\.\d+)?)px/g
+      );
+      return [...sizes]
+        .filter(match => Number(match[1]) < least)
+        .map(match => `${path.basename(file)}: ${match[0]}`);
+    });
     assert.deepEqual(small, []);
   });
 

@@ -188,7 +188,7 @@
   .pop-row {
     grid-template-columns: 32px minmax(0, 1fr);
     gap: 10px;
-    padding: 12px;
+    padding: 16px 0;
   }
   .pop-rank {
     font-size: 28px;
@@ -261,7 +261,10 @@
 @media (min-width: 1200px) {
   .pop-list:has(> .pop-row--hero) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px 16px;
+    gap: 0 40px;
+  }
+  .pop-list > .pop-row--hero:nth-child(2) {
+    border-top: 0;
   }
   .pop-row--hero {
     grid-template-columns: 34px minmax(230px, 1.3fr) minmax(120px, 0.8fr) auto;

@@ -45,7 +45,7 @@ button {
   cursor: pointer;
 }
 small {
-  font-size: 12px;
+  font-size: 13px;
 }
 a {
   color: inherit;
@@ -95,12 +95,12 @@ table {
 
 .eyebrow {
   margin: 0 0 8px;
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   color: var(--brand-ink);
 }
 .link {
   color: var(--brand-ink);
-  font: 500 12px/1.2 var(--font-body);
+  font: 500 13px/1.2 var(--font-body);
   background: none;
   border: 0;
   padding: 0;

@@ -358,7 +358,7 @@
 .stats-table td.r:not(:last-child) {
   order: 4;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
 }
 .stats-table td[data-label]::before {
@@ -381,11 +381,11 @@
   gap: 4px;
   margin-top: 2px;
   color: var(--warn);
-  font: 600 12px/1.2 var(--font-body);
+  font: 600 13px/1.2 var(--font-body);
 }
 .lab-note {
   margin-top: 8px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .stat-notes {
   display: grid;
@@ -411,6 +411,6 @@
 .stat-notes__list small {
   display: block;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.4;
 }

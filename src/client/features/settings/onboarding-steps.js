@@ -36,9 +36,7 @@ export function faces(ui) {
         .map(found => [found.id, found])
     ).values()
   ];
-  const count = ui.flow.state.heroes.filter(
-    item => item.availableGlobal !== false && !item.isFlowborn
-  ).length;
+  const count = ui.flow.state.heroes.filter(item => item.availableGlobal !== false).length;
   return count
     ? `<div class="ob-faces"><p><b>${count}</b><span>${t("Heroes")}</span></p><ul>${shown.map(found => `<li>${slotImage(found)}</li>`).join("")}</ul></div>`
     : "";

@@ -49,18 +49,27 @@ export function createStatsRouter({ store, config }) {
     "/overview",
     wrap(async request => {
       const id = viewerId(request);
-      const [totals, active, recent, tierLists, heroes, lastUpdated, sourceUpdated, catalog, played] =
-        await Promise.all([
-          store.countVisibleSeries(id),
-          store.listSeries(id, { limit: 5, offset: 0, filters: { status: "active" } }),
-          store.listSeries(id, { limit: 5, offset: 0, filters: {} }),
-          store.listTierLists(id, { limit: 1, offset: 0 }),
-          store.readHeroes(),
-          store.readMetadata("rosterUpdatedAt"),
-          store.readMetadata("rosterSourceUpdated"),
-          store.readCatalog(),
-          store.competitiveSummary()
-        ]);
+      const [
+        totals,
+        active,
+        recent,
+        tierLists,
+        heroes,
+        lastUpdated,
+        sourceUpdated,
+        catalog,
+        played
+      ] = await Promise.all([
+        store.countVisibleSeries(id),
+        store.listSeries(id, { limit: 5, offset: 0, filters: { status: "active" } }),
+        store.listSeries(id, { limit: 5, offset: 0, filters: {} }),
+        store.listTierLists(id, { limit: 1, offset: 0 }),
+        store.readHeroes(),
+        store.readMetadata("rosterUpdatedAt"),
+        store.readMetadata("rosterSourceUpdated"),
+        store.readCatalog(),
+        store.competitiveSummary()
+      ]);
       const present = ({ series, ctx }) => summarize(series, ctx);
       return {
         counts: {

@@ -10,7 +10,7 @@
   border-radius: var(--r-sm);
   background: rgba(52, 211, 153, 0.12);
   color: var(--success);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   letter-spacing: 0;
   text-transform: none;
   white-space: nowrap;
@@ -57,7 +57,7 @@
   border-radius: 999px;
   background: var(--brand-strong);
   color: #fff;
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .count--red {
   background: var(--team-red);
@@ -90,7 +90,7 @@
   height: 22px;
   padding: 0 10px;
   border-radius: var(--r-sm);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
 }
 .side-chip.blue {
   background: rgba(47, 111, 232, 0.24);
@@ -141,7 +141,7 @@ button.row:hover,
   display: block;
   margin-top: 2px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .row > .i:last-child {
   color: var(--faint);
@@ -176,7 +176,7 @@ button.row:hover,
   display: block;
   margin-top: 2px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 /* ---------- charts ---------- */
@@ -228,7 +228,7 @@ button.row:hover,
   padding: 0 12px 10px;
   text-align: start;
   color: var(--muted);
-  font: 500 12px/1.3 var(--font-body);
+  font: 500 13px/1.3 var(--font-body);
   white-space: nowrap;
 }
 .table th.r,

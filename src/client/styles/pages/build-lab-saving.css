@@ -54,7 +54,7 @@
 .saved-main small {
   overflow: hidden;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -132,7 +132,7 @@
   padding: 4px 8px;
   border-radius: 999px;
   background: var(--tint-2);
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-style: normal;
 }
 .lb-tabs__main button:hover {
@@ -356,7 +356,7 @@
 .tip-stat small {
   flex-basis: 100%;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .tip-effect {
   margin-top: 8px;

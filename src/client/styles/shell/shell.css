@@ -66,7 +66,7 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
   inset-inline-end: -4px;
   min-width: 17px;
   height: 17px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .account-control {
   display: flex;
@@ -106,7 +106,7 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
   text-overflow: ellipsis;
   white-space: nowrap;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .chip .pt {
   --s: 36px;
@@ -309,7 +309,7 @@ body:has(.authpage, .onboarding) :is(.topbar, .tabbar) {
 .sitefoot__note {
   max-width: 70ch;
   color: var(--faint);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
 }
 body:has(.authpage, .onboarding) .sitefoot {

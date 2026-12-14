@@ -90,7 +90,7 @@
 }
 .trn-card__name small {
   color: color-mix(in srgb, #fff 74%, transparent);
-  font: 500 12px/1.2 var(--font-body);
+  font: 500 13px/1.2 var(--font-body);
 }
 .trn-card__badges {
   position: absolute;
@@ -111,7 +111,7 @@
   border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--shade) 80%, transparent);
   color: #fff;
-  font: 600 12px/1 var(--font-body);
+  font: 600 13px/1 var(--font-body);
   font-variant-numeric: tabular-nums;
 }
 .trn-badge.is-done {
@@ -255,7 +255,7 @@
 }
 .skill-row__body small {
   color: var(--brand-ink);
-  font-size: 12px;
+  font-size: 13px;
 }
 .skill-row p {
   margin-top: 4px;
