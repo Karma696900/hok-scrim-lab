@@ -1,0 +1,19 @@
+/* A long list on a phone: its first lines, then a button that shows the rest (client/lib/fold.js). The lines are in the
+   page whatever the screen: only a narrow one hides them, and a computer never sees the button. */
+.fold-more {
+  display: none;
+}
+@media (max-width: 720px) {
+  .fold[data-fold="5"] > :nth-child(n + 6),
+  .fold[data-fold="8"] > :nth-child(n + 9),
+  .fold[data-fold="20"] > :nth-child(n + 21) {
+    display: none;
+  }
+  .fold + .fold-more {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 12px;
+  }
+}

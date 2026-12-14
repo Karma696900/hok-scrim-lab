@@ -22,6 +22,8 @@
 @import "./components/skeleton.css";
 @import "./components/shared.css";
 @import "./components/doors.css";
+@import "./components/fold.css";
+@import "./components/phone-stage.css";
 @import "./components/build.css";
 @import "./components/name-pick.css";
 @import "./components/workspace.css";

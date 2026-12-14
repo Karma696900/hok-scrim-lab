@@ -17,6 +17,9 @@ export async function onClick(view, event) {
       return;
     }
     await view.load();
+  } else if (target.matches("[data-draft-more]")) {
+    const open = target.getAttribute("aria-expanded") !== "true";
+    target.setAttribute("aria-expanded", String(open));
   } else if (target.matches("[data-apply]")) {
     await view.load();
   } else if (target.dataset.rank) {

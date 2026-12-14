@@ -193,13 +193,46 @@
   .pop-rank {
     font-size: 28px;
   }
+  /* the figures of a line on one row: the rate, its bar, the record */
   .pop-stats {
     grid-column: 1 / -1;
-    justify-items: stretch;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 12px;
     text-align: start;
   }
+  .pop-stats .pop-rate {
+    font-size: 32px;
+  }
+  .pop-stats .pop-plays {
+    display: none;
+  }
   .pop-stats .pill {
+    grid-column: 1 / -1;
     justify-self: start;
+  }
+  .pop-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    justify-self: start;
+    min-height: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--brand-ink);
+    font: 600 14px/1.3 var(--font-body);
+    text-align: start;
+  }
+  .pop-more .i {
+    flex: none;
+    transition: rotate 160ms;
+  }
+  .pop-more[aria-expanded="true"] .i {
+    rotate: 180deg;
+  }
+  .pop-more[aria-expanded="false"] + .pop-details {
+    display: none;
   }
   .pop-heroes {
     grid-template-columns: repeat(5, minmax(0, 52px));

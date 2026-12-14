@@ -16,6 +16,8 @@
     "components/motion.css",
     "components/skeleton.css",
     "components/shared.css",
+    "components/fold.css",
+    "components/phone-stage.css",
     "components/responsive.css",
     "shell/palette.css"
   ],

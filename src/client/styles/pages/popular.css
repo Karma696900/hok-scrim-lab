@@ -280,10 +280,15 @@
   font: 700 36px/1 var(--font-display);
   text-align: center;
 }
-.pop-main {
+.pop-main,
+.pop-details {
   display: grid;
   gap: 10px;
   min-width: 0;
+}
+/* a phone folds what explains a draft behind this button; a computer shows it */
+.pop-more {
+  display: none;
 }
 /* the five heroes of a draft are always one row: five equal columns, each portrait as wide as its column (up to 64 px) */
 .pop-heroes {

@@ -7,7 +7,7 @@ import { installFakeDom } from "../../testing/fake-dom.js";
 installFakeDom();
 const { state } = await import("../app/app-state.js");
 const { doorsHtml } = await import("./doors.js");
-const { drawGate } = await import("../app/status-pages.js");
+const { drawGate } = await import("../features/community/gate.js");
 const { setFigure } = await import("../features/community/stage.js");
 
 beforeEach(() => {

@@ -3010,3 +3010,5 @@
 3175|Cómo jugar cada héroe, escrito por jugadores: builds, combos y consejos.
 3176|El nivel de cada héroe en cada línea, según los editores.
 3177|Las partidas de torneo de las que salen las estadísticas del sitio.
+3179|Mostrar todo ({count})
+3178|Rivales, orden de elección y variantes

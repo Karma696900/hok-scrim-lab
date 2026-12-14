@@ -6,7 +6,7 @@
 // two panes: the series on the left (its fields, its buttons), the games on the right.
 import { pageRoot } from "../../app/view-wrapper.js";
 import { t } from "../../app/browser-i18n.js";
-import { drawGate } from "../../app/status-pages.js";
+import { drawGate } from "../community/gate.js";
 import { bindTo } from "../../../shared/bind-to.js";
 import { onView as tournamentParts } from "./tournament-parts.js";
 import { onView as tournamentGame } from "./tournament-game.js";

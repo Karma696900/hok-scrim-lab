@@ -5,7 +5,7 @@
 // A work screen: the lane tabs on a low stage, the six tiers on the left and, beside them, the state of the
 // lane (its version, how the heroes are spread, the buttons, what was moved) with the heroes that wait.
 import { t } from "../../app/browser-i18n.js";
-import { drawGate } from "../../app/status-pages.js";
+import { drawGate } from "../community/gate.js";
 import { escapeHtml } from "../../lib/escape.js";
 import { bindTo } from "../../../shared/bind-to.js";
 import { onView as ratingEditorParts } from "./rating-editor-parts.js";

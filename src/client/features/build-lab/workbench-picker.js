@@ -16,10 +16,14 @@ import {
 } from "../../domain/catalog-display.js";
 import { categoryLabel, colorLabel, groupLabel, pieceImage } from "./build-lab-view.js";
 import { escapeHtml } from "../../lib/escape.js";
+import { foldAttributes, foldButton } from "../../lib/fold.js";
 import { icon } from "../../../shared/icons.js";
 import { number, t } from "../../app/browser-i18n.js";
 import { state } from "../../app/app-state.js";
 import { tx } from "../../domain/staff-content.js";
+
+/** How many pieces a phone shows before the button (lib/fold.js). */
+const PHONE_PIECES = 20;
 
 export function pickerGrid(view) {
   const catalog = view.getCatalog();
@@ -75,7 +79,9 @@ export function pickerGrid(view) {
   if (!cells.length) {
     return `<div class="empty">${icon("search")}<b>${catalog.items.length || catalog.arcana.length || (catalog.spells ?? []).length ? t("No match.") : t("The catalog is empty for now.")}</b></div>`;
   }
-  return `<div class="catalog lab-grid">${cells
+  const key = `lab-${view.tab}`;
+  const fold = foldAttributes(key, PHONE_PIECES, view.folded ? cells.length : 0);
+  return `<div class="catalog lab-grid${fold.cls}"${fold.data}>${cells
     .map(({ kind, piece, disabled, count }) => {
       const detail =
         kind === "item"
@@ -89,7 +95,7 @@ export function pickerGrid(view) {
           : "";
       return `<button type="button" class="it${count ? " chosen" : ""}" data-add="${kind}:${piece.id}"${disabled ? " disabled" : ""} aria-label="${escapeHtml(tx(piece.name))}" title="${escapeHtml(tx(piece.name))}"><span class="orb">${pieceImage(piece, 64, escapeHtml)}${kind === "arcana" && count ? `<span class="avatar-count">×${count}</span>` : ""}</span><span><b>${escapeHtml(tx(piece.name))}</b><small>${view.statsLine(piece) || escapeHtml(detail)}</small>${price}</span></button>`;
     })
-    .join("")}</div>`;
+    .join("")}</div>${view.folded ? foldButton(key, PHONE_PIECES, cells.length) : ""}`;
 }
 
 /** The categories of the shop narrow the items down: drawn once an administrator has sorted some. */

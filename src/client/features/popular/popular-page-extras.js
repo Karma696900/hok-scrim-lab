@@ -1,6 +1,7 @@
 // popular page, what the shared score added: the pick, ban and presence rates of a hero, the phase each
 // hero of a draft is picked in (with the enemy it answers), and the best duos of the period.
 import { LANE_ICON_URLS, laneLabel } from "../../domain/lanes.js";
+import { foldAttributes, foldButton } from "../../lib/fold.js";
 import { percentage, t } from "../../app/browser-i18n.js";
 
 const PHASE_LABELS = {
@@ -49,6 +50,7 @@ export function duosCard(view) {
           `<img src="${LANE_ICON_URLS[lane]}" alt="" width="22" height="22">${view.esc(laneLabel(lane))}`
       )
       .join(" + ");
+  const fold = foldAttributes("duos", 5, entries.length);
   const row = (duo, index) => `<li class="pop-duo">
       <span class="pop-rank">${index + 1}</span>
       <div class="pop-duo__heroes">${duo.heroes.map(id => view.portrait(id, 48)).join("")}<span class="visually-hidden">${view.esc(duo.heroes.map(view.nameOf).join(", "))}</span></div>
@@ -60,7 +62,7 @@ export function duosCard(view) {
         <label class="label">${t("Lanes")}<span class="field"><select id="pop-duo-lanes"><option value="">${t("All lanes")}</option>${pairs.map(pair => `<option value="${view.esc(pair)}"${pair === chosen ? " selected" : ""}>${view.esc(pair.split("+").map(laneLabel).join(" + "))}</option>`).join("")}</select></span></label>
       </div>
       ${chosen ? `<p class="pop-duo__lanes">${pairLabel(chosen)}</p>` : ""}
-      ${entries.length ? `<ol class="pop-list pop-list--duos">${entries.map(row).join("")}</ol>` : `<p class="muted pop-none">${t("Nothing to rank in this period.")}</p>`}
+      ${entries.length ? `<ol class="pop-list pop-list--duos${fold.cls}"${fold.data}>${entries.map(row).join("")}</ol>${foldButton("duos", 5, entries.length)}` : `<p class="muted pop-none">${t("Nothing to rank in this period.")}</p>`}
     </section>`;
 }
 

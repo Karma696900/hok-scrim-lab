@@ -3010,3 +3010,5 @@
 3175|So spielt man jeden Helden, von Spielern geschrieben: Builds, Combos und Tipps.
 3176|Die Stufe jedes Helden in jeder Lane, aus Sicht der Redaktion.
 3177|Die Turnierspiele, aus denen die Statistiken der Seite entstehen.
+3179|Alle anzeigen ({count})
+3178|Gegner, Pick-Reihenfolge und Varianten

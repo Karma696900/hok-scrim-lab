@@ -167,7 +167,7 @@ export async function show(view) {
   paintStage(root, hero);
   const posts = view.api("/api/scrim-posts?pageSize=3").catch(() => ({ items: [], total: 0 }));
   posts.then(result => {
-    setFigure(root, "fig-posts", number(result.total));
+    setFigure(root, "fig-posts", number(result.total), { hideZero: true });
     const slot = root.querySelector("#team-posts");
     if (slot) {
       slot.innerHTML = postsBand(result.items);

@@ -23,6 +23,7 @@ import {
 import { fillSceneArt, sceneArtSlot, sceneHero } from "../../domain/scene-art.js";
 import { icon } from "../../../shared/icons.js";
 import { number, t } from "../../app/browser-i18n.js";
+import { foldAttributes, foldButton } from "../../lib/fold.js";
 import { skeleton } from "../../lib/skeleton.js";
 import { tx } from "../../domain/staff-content.js";
 import { SECTIONS } from "./gamedata-page-shared.js";
@@ -128,11 +129,15 @@ export const filters = view => {
 export const resultHead = (view, pieces) =>
   `<span class="gd-count">${t("{count, plural, one {# result} other {# results}}", { count: pieces.length })}</span>${view.filtered() ? `<button type="button" class="btn btn--ghost btn--sm" data-clear>${icon("x", "i--sm")}${t("Clear filters")}</button>` : ""}`;
 
+/** How many pieces a phone shows before the button (lib/fold.js). */
+const PHONE_PIECES = 20;
+
 export const grid = (view, pieces) => {
   if (!pieces.length) {
     return `<p class="gd-none">${icon("search", "i--sm")}<span>${view.all().length ? t("No match.") : t("The catalog is empty for now.")}</span></p>`;
   }
-  return pieces.map(view.tile).join("");
+  const fold = foldAttributes(`pieces-${view.section}`, PHONE_PIECES, pieces.length);
+  return `<div class="gd-grid${fold.cls}"${fold.data}>${pieces.map(view.tile).join("")}</div>${foldButton(`pieces-${view.section}`, PHONE_PIECES, pieces.length)}`;
 };
 
 /** What the sheet shows while no piece is open: how the pieces of the section are shared out. */
@@ -299,7 +304,7 @@ export function paint(view) {
       : view.catalog && view.pieceMode && view.openPiece()
         ? view.piecePage(view.openPiece())
         : view.catalog
-          ? `<div class="gd-body"><aside class="gd-filters rise d-1${view.filtersOpen ? " is-open" : ""}" id="gd-filters"><button type="button" class="btn gd-filters__toggle" data-gd-filters aria-expanded="${view.filtersOpen}">${icon("sliders", "i--sm")}${t("Filters")}</button>${view.filters()}</aside><section class="gd-main rise d-1"><div class="gd-resulthead" id="gd-resulthead">${view.resultHead(pieces)}</div><div class="gd-grid" id="gd-grid">${view.grid(pieces)}</div></section><aside class="gd-detail card card--feature${view.picked === null ? " is-idle" : " is-open"}" id="gd-detail" aria-live="polite">${view.detail()}</aside></div>`
+          ? `<div class="gd-body"><aside class="gd-filters rise d-1${view.filtersOpen ? " is-open" : ""}" id="gd-filters"><button type="button" class="btn gd-filters__toggle" data-gd-filters aria-expanded="${view.filtersOpen}">${icon("sliders", "i--sm")}${t("Filters")}</button>${view.filters()}</aside><section class="gd-main rise d-1"><div class="gd-resulthead" id="gd-resulthead">${view.resultHead(pieces)}</div><div id="gd-grid">${view.grid(pieces)}</div></section><aside class="gd-detail card card--feature${view.picked === null ? " is-idle" : " is-open"}" id="gd-detail" aria-live="polite">${view.detail()}</aside></div>`
           : `<div class="gd-body">${skeleton("grid", 8)}</div>`
   }`;
   fillSceneArt(view.root.querySelector(".gd-stage__art"), view.stageHero());

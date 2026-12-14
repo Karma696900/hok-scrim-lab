@@ -3010,3 +3010,5 @@
 3175|Cách chơi từng tướng, do người chơi viết: lối lên đồ, combo và mẹo.
 3176|Hạng của từng tướng ở mỗi đường, theo đánh giá của ban biên tập.
 3177|Các ván đấu giải là nguồn số liệu thống kê của trang.
+3179|Hiện tất cả ({count})
+3178|Đối thủ, thứ tự chọn và biến thể

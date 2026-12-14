@@ -6,7 +6,7 @@
 // applies when it is saved), its combos (combos.js) and an overview of the texts written for it.
 import { pageRoot } from "../../app/view-wrapper.js";
 import { t } from "../../app/browser-i18n.js";
-import { drawGate } from "../../app/status-pages.js";
+import { drawGate } from "../community/gate.js";
 import { decodeBuild } from "../../../shared/build-model.js";
 import { createWorkbench } from "../build-lab/workbench.js";
 import { createComboEditor } from "./combos.js";

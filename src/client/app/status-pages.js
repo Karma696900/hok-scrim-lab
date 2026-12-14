@@ -3,24 +3,6 @@ import { t } from "./browser-i18n.js";
 import { openPalette } from "../shell/open-palette.js";
 import { escapeHtml } from "../lib/dom.js";
 import { fillSceneArt, sceneArtSlot, sceneHero } from "../domain/scene-art.js";
-import { doorsHtml, paintDoors } from "../domain/doors.js";
-import { canRegister } from "./app-state.js";
-
-/**
- * Draws into `app` the page of a place the person cannot use: the stage with its title and what the place is (`text`),
- * why it is closed and, for someone who is not signed in, the way in; then the doors to what is open to everybody
- * (`doors`: names of client/domain/doors.js). A bare title and a line left the whole page empty.
- */
-export function drawGate(app, { title, text, message, signedIn, next, doors, offset = 0 }) {
-  const way = signedIn
-    ? ""
-    : `<div class="hstack wrap"><a class="btn btn--primary" href="/login?next=${encodeURIComponent(next)}">${t("Sign in")}</a>${canRegister() ? `<a class="btn btn--ghost" href="/register">${t("Create account")}</a>` : ""}</div>`;
-  const hero = sceneHero(offset);
-  app.innerHTML = `<div class="gate-page"><header class="page-head cm-stage keep-dark card--feature rise">${sceneArtSlot("cm-stage__art", hero)}<div class="cm-stage__veil" aria-hidden="true"></div><div class="cm-stage__who"><div class="cm-stage__main"><h1>${title}</h1><p>${text}</p></div></div></header>
-    <section class="card gate">${icon("lock", "i--lg")}<div><b>${message}</b>${way}</div></section>${doorsHtml(doors, offset)}</div>`;
-  fillSceneArt(app.querySelector(".cm-stage__art"), hero);
-  paintDoors(app, offset);
-}
 
 // The page of an address that does not exist: a stage with the cover of a hero, the address that was asked
 // for, a search that opens the palette and the ways back (the overview, the previous page, the heroes). The menu is not

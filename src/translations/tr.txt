@@ -3010,3 +3010,5 @@
 3175|Her kahraman nasıl oynanır, oyuncuların kaleminden: buildler, kombolar ve ipuçları.
 3176|Editörlere göre her kahramanın her koridordaki seviyesi.
 3177|Sitedeki istatistiklerin kaynağı olan turnuva maçları.
+3179|Tümünü göster ({count})
+3178|Rakipler, seçim sırası ve varyantlar

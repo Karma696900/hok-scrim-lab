@@ -1,0 +1,198 @@
+/* On a phone the picture of a stage is ABOVE the words, never under them: the art is a block at the top of the stage, the
+   title, the text and the buttons are read on the flat surface under it (2026-12-14: titles ran over the faces). One
+   file for every stage of the site; the selectors weigh more than those of the page sheets, which come after. */
+@media (max-width: 720px) {
+  body .page-head:has(> [class*="-stage__art"]) {
+    --art-height: 190px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: calc(var(--art-height) + 4px) 18px 20px;
+    background: var(--panel);
+  }
+  body .page-head > [class*="-stage__art"] {
+    inset: 0 0 auto;
+    height: var(--art-height);
+  }
+  body .page-head > [class*="-stage__art"] img {
+    object-position: 50% 16%;
+  }
+  /* the foot of the picture melts into the surface, there is no veil over the face any more */
+  body .page-head > [class*="-stage__veil"],
+  body .page-head:has(> [class*="-stage__art"])::after {
+    inset: 0 0 auto;
+    height: calc(var(--art-height) + 1px);
+    background: linear-gradient(0deg, var(--panel), transparent 46%);
+    transform: none;
+  }
+  /* the buttons of a stage are as wide as the stage */
+  body [class*="-stage__actions"],
+  body .sc-scene .sc-scene__actions,
+  body .hello__body > .hstack.wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    width: 100%;
+  }
+  body [class*="-stage__actions"] .btn,
+  body .sc-scene .sc-scene__actions .btn,
+  body .hello__body .btn {
+    width: 100%;
+    height: 48px;
+    justify-content: center;
+  }
+
+  /* the hero of the day, above the list of the heroes */
+  body .hl-scene {
+    --art-height: 230px;
+    padding: calc(var(--art-height) + 4px) 18px 20px;
+    background: var(--panel);
+  }
+  body .hl-scene .hl-scene__art {
+    inset: 0 0 auto;
+    height: var(--art-height);
+  }
+  body .hl-scene .hl-scene__cover {
+    object-position: 50% 14%;
+  }
+  body .hl-scene .hl-scene__art::after {
+    background: linear-gradient(0deg, var(--panel), transparent 46%);
+  }
+  body .hl-scene .hl-scene__body,
+  body .hl-scene .hl-scene__actions,
+  body .hl-scene .hl-scene__actions .btn {
+    width: 100%;
+  }
+  body .hl-scene .hl-scene__actions .btn {
+    height: 48px;
+    justify-content: center;
+  }
+
+  /* the two covers of Scrims and History, cut by the diagonal */
+  body .sc-scene {
+    --art-height: 190px;
+    background: var(--panel);
+  }
+  body .sc-scene .sc-scene__art,
+  body .sc-scene .sc-scene__cut,
+  body .sc-scene .sc-scene__veil {
+    inset: 0 0 auto;
+    height: var(--art-height);
+  }
+  body .sc-scene .sc-scene__veil {
+    height: calc(var(--art-height) + 1px);
+    background: linear-gradient(0deg, var(--panel), transparent 46%);
+    z-index: 0;
+  }
+  body .sc-scene .sc-scene__body {
+    position: relative;
+    z-index: 1;
+    padding: calc(var(--art-height) + 4px) 18px 20px;
+  }
+
+  /* the banner of the overview */
+  body .hello {
+    background: var(--panel);
+  }
+  body .hello .hello__art {
+    inset: 0 0 auto;
+    height: 240px;
+  }
+  body .hello .hello__art img {
+    object-position: 50% 12%;
+  }
+  body .hello .hello__art::after {
+    inset: auto 0 -1px;
+    height: 110px;
+    background: linear-gradient(0deg, var(--panel), transparent);
+    transform: none;
+  }
+  body .hello .hello__slide {
+    align-items: start;
+    padding: 232px 18px 52px;
+  }
+  body .hello .hello__title.display {
+    font-size: 38px;
+  }
+  body .hello .display-sub {
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.3;
+  }
+  body .hello .hello__credit {
+    inset: 12px auto auto;
+    inset-inline-start: 12px;
+    padding: 8px 12px;
+    background: var(--panel);
+  }
+  body .hello .hello__credit img {
+    display: none;
+  }
+  body .hello .dots {
+    inset-inline: 0;
+    justify-content: center;
+  }
+
+  /* the sheet of a hero */
+  body .hs-scene {
+    background: var(--panel);
+  }
+  body .hs-scene .hs-scene__art {
+    height: 330px;
+    object-position: 50% 12%;
+  }
+  body .hs-scene .hs-scene__bg::after {
+    inset: 190px 0 auto;
+    height: 141px;
+    background: linear-gradient(0deg, var(--panel), transparent);
+  }
+  body .hs-scene .hs-scene__top {
+    gap: 8px;
+    padding: 10px;
+  }
+  body .hs-scene .hs-scene__top .crumb,
+  body .hs-scene .hs-scene__top .btn {
+    border-radius: var(--r-sm);
+    background: var(--panel);
+  }
+  body .hs-scene .hs-scene__top .crumb {
+    align-items: center;
+    min-height: 40px;
+    padding: 0 12px;
+  }
+  body .hs-scene .hs-scene__top .crumb .link {
+    min-height: 0;
+  }
+  body .hs-scene .hs-scene__main {
+    padding-top: 216px;
+  }
+
+  /* an empty list, a line to sign in: the words take the whole width, the button is under them */
+  body .cm-line,
+  body .empty-line,
+  body .empty-row,
+  body .sc-empty {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 8px 12px;
+    padding: 16px;
+  }
+  body .cm-line .btn .i {
+    width: 18px;
+    height: 18px;
+  }
+  body .cm-line > span > b,
+  body .sc-empty > span > b {
+    display: block;
+    margin-bottom: 2px;
+  }
+  body .cm-line > :is(.btn, .hstack),
+  body .empty-line > .btn,
+  body .empty-row > .btn,
+  body .sc-empty > .btn {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 46px;
+    margin: 6px 0 0;
+    justify-content: center;
+  }
+}

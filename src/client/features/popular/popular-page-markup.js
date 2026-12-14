@@ -2,9 +2,11 @@
 import { LANE_ICON_URLS, laneLabel } from "../../domain/lanes.js";
 import { percentage, t } from "../../app/browser-i18n.js";
 import { responsive } from "../../../shared/media.js";
+import { icon } from "../../../shared/icons.js";
 import { slotImage } from "../../lib/dom.js";
 import { day, ruleLabel } from "./popular-page-parts.js";
 import { rates } from "./popular-page-extras.js";
+import { foldAttributes, foldButton } from "../../lib/fold.js";
 import { heroHref } from "../../domain/hero-links.js";
 
 // ---- markup -----------------------------------------------------------------------------------
@@ -73,9 +75,8 @@ export const draftRow = (view, most) => (entry, index) => `<li class="pop-row">
       <span class="pop-rank">${index + 1}</span>
       <div class="pop-main">
         <div class="pop-heroes">${entry.heroes.map(id => view.portrait(id, 64)).join("")}<span class="visually-hidden">${view.esc(entry.heroes.map(view.nameOf).join(", "))}</span></div>
-        ${view.versus(entry)}
-        ${view.phases(entry)}
-        ${view.variantsList(entry)}
+        <button type="button" class="pop-more" data-draft-more aria-expanded="false">${icon("chevron", "i--sm")}${t("Opponents, pick order and variants")}</button>
+        <div class="pop-details">${view.versus(entry)}${view.phases(entry)}${view.variantsList(entry)}</div>
       </div>
       ${stats(entry, most)}
     </li>`;
@@ -92,10 +93,12 @@ export const heroRow = (view, most) => (entry, index) => {
     </li>`;
 };
 
-export const list = (view, entries, row, ordered) => {
+/** `first`: how many lines a phone shows before the button (lib/fold.js); `key` names the list. */
+export const list = (view, entries, row, ordered, { key, first }) => {
+  const fold = foldAttributes(key, first, entries.length);
   const most = Math.max(1, ...entries.map(entry => entry.games));
   return entries.length
-    ? `<ol class="pop-list${ordered}">${entries.map(row(most)).join("")}</ol>`
+    ? `<ol class="pop-list${ordered}${fold.cls}"${fold.data}>${entries.map(row(most)).join("")}</ol>${foldButton(key, first, entries.length)}`
     : `<p class="muted pop-none">${view.data.minGames > 1 ? t("No line reaches {count} games in this period: lower the minimum.", { count: view.data.minGames }) : t("Nothing to rank in this period.")}</p>`;
 };
 
@@ -105,7 +108,7 @@ export const sideCard = (
   table
 ) => `<section class="card rise pop-side pop-side--${side}">
       <div class="card__head"><h2>${side === "blue" ? t("Blue side") : t("Red side")}</h2><span class="pill pill--grey">${t("{count, plural, one {# draft} other {# drafts}}", { count: table.different })}</span></div>
-      ${view.list(view.rank === "rate" ? table.byWinRate : table.byPlays, view.draftRow, "")}
+      ${view.list(view.rank === "rate" ? table.byWinRate : table.byPlays, view.draftRow, "", { key: `drafts-${side}`, first: 5 })}
     </section>`;
 
 export function draftsBody(view) {
@@ -133,7 +136,7 @@ export function heroesBody(view) {
   return `${tabs}
       <section class="card rise pop-side">
         <div class="card__head"><h2>${view.esc(laneLabel(view.lane))}</h2><div class="seg" role="group" aria-label="${t("Side")}">${sides.map(([value, label]) => `<button type="button" class="${view.scope === value ? "on" : ""}" data-scope="${value}" aria-pressed="${view.scope === value}">${label}</button>`).join("")}</div></div>
-        ${view.list(view.rank === "rate" ? table.byWinRate : view.rank === "presence" ? table.byPresence : table.byPlays, view.heroRow, " pop-list--heroes")}
+        ${view.list(view.rank === "rate" ? table.byWinRate : view.rank === "presence" ? table.byPresence : table.byPlays, view.heroRow, " pop-list--heroes", { key: `heroes-${view.lane}`, first: 8 })}
         ${view.data.unplaced ? `<p class="muted pop-note">${t("Picks without a lane entered are left out: {count}.", { count: view.data.unplaced })}</p>` : ""}
       </section>`;
 }

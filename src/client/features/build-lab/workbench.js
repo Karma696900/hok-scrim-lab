@@ -19,8 +19,9 @@ import { onView as workbenchActions } from "./workbench-actions.js";
  * @param getFacts the hero of the build and its level (see heroFacts), or null: with it the details of
  *   a piece say what applies to this hero
  */
-export function createWorkbench({ getCatalog, getFacts = () => null }) {
-  const view = { getCatalog, getFacts };
+/** `folded`: a phone shows the first pieces, then a button (the lab; in the guides editor the list scrolls in its box). */
+export function createWorkbench({ getCatalog, getFacts = () => null, folded = false }) {
+  const view = { getCatalog, getFacts, folded };
   bindTo(view, workbenchBuild, workbenchPicker, workbenchCards, workbenchActions);
   view.build = emptyBuild();
   view.tab = "items";

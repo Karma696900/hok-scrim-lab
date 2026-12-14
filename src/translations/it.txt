@@ -3010,3 +3010,5 @@
 3175|Come giocare ogni eroe, scritto dai giocatori: build, combo e consigli.
 3176|Il livello di ogni eroe in ogni corsia, secondo i redattori.
 3177|Le partite di torneo da cui nascono le statistiche del sito.
+3179|Mostra tutto ({count})
+3178|Avversari, ordine dei pick e varianti

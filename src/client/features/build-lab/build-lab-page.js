@@ -42,6 +42,7 @@ export function createBuildLab({ api, tell, state, hydration }) {
   view.workbench = createWorkbench({
     getCatalog: () => view.catalog,
     escapeHtml,
+    folded: true,
     // what depends on the hero is checked against the hero of the lab, at the level of the slider
     getFacts: () => heroFacts(view.hero(), view.sheet?.profile ?? null, view.level)
   });

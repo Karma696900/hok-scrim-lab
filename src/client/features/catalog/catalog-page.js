@@ -7,7 +7,7 @@
 // can depend on conditions about the hero, and so can each of its passives and actives.
 import { escapeHtml as esc } from "../../lib/escape.js";
 import { t } from "../../app/browser-i18n.js";
-import { drawGate } from "../../app/status-pages.js";
+import { drawGate } from "../community/gate.js";
 import { createCatalogDrafts } from "./catalog-drafts.js";
 import { createConditionsEditor } from "./conditions-editor.js";
 import { createTranslationsPanel } from "./translations.js";
@@ -24,6 +24,20 @@ import { onView as catalogTagGroups } from "./catalog-tag-groups.js";
 import { emptyDrafts } from "./catalog-empty-drafts.js";
 import { heroName } from "./catalog-parts.js";
 import { onSearchFocusIn, onSearchFocusOut, onSearchPointer } from "./catalog-search.js";
+
+/** What somebody who is not an administrator sees. */
+const drawCatalogGate = (app, user) =>
+  drawGate(app, {
+    title: t("Catalog"),
+    text: t("The stats, tags, items and arcana of the game."),
+    message: user
+      ? t("This page is for administrators.")
+      : t("Sign in with an administrator account to enter the catalog."),
+    signedIn: Boolean(user),
+    next: location.pathname,
+    doors: ["items", "arcana", "spells"],
+    offset: 25
+  });
 
 export function createCatalogPage({ api, tell }) {
   const view = { api, tell };
@@ -91,17 +105,7 @@ export function createCatalogPage({ api, tell }) {
   return {
     async show(app, state) {
       if (!state.auth.user?.isAdmin) {
-        drawGate(app, {
-          title: t("Catalog"),
-          message: state.auth.user
-            ? t("This page is for administrators.")
-            : t("Sign in with an administrator account to enter the catalog."),
-          signedIn: Boolean(state.auth.user),
-          next: location.pathname,
-          text: t("The stats, tags, items and arcana of the game."),
-          doors: ["items", "arcana", "spells"],
-          offset: 25
-        });
+        drawCatalogGate(app, state.auth.user);
         return;
       }
       view.heroes = state.heroes
