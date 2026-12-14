@@ -6,6 +6,8 @@ Ce dossier est une page (ou un groupe de pages) du site, côté navigateur. Le f
 
 | Fichier | Rôle |
 |---|---|
+| `counters-page.js` | The counters of a hero (/heroes/<name>/counters): who beats it, whom it beats, its best partners. |
+| `guide-pages.js` | Loads the two pages that answer a search (counters, patch notes) in one piece. |
 | `hero-actions-list.js` | The list of heroes: the filters, the view, back to the top. |
 | `hero-actions-roster.js` | Keeping the roster up to date and editing a hero (administrators). |
 | `hero-actions-shared.js` | Constantes et petites fonctions que plusieurs fichiers du dossier utilisent. |
@@ -30,6 +32,7 @@ Ce dossier est une page (ou un groupe de pages) du site, côté navigateur. Le f
 | `hero-stats-pieces.js` | The small pieces the statistics are drawn with: avatars, rings, bars, figures. |
 | `hero-stats-window.js` | The window of time the statistics are about, and how it is kept. |
 | `hero-stats.js` | The statistics blocks of a hero sheet: avatars instead of names, big figures, rings and small bars instead of tables. |
+| `patch-notes-page.js` | The patch notes (/patch-notes, /patch-notes/s15): every change of a season, by day. |
 
 ## Tests
 

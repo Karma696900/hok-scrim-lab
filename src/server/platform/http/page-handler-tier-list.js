@@ -4,6 +4,8 @@ import { currentTierList } from "../../features/tier-lists/public-tier-list-serv
 import { SITE_NAME } from "../../../shared/routes.js";
 import { tr } from "../server-i18n.js";
 import { heroPath } from "../../../shared/hero-slug.js";
+import { tierListTitleKey, tierListWhen } from "../../../shared/tier-list-title.js";
+import { wholeSentences } from "./page-description.js";
 
 export const LANE_NAMES = {
   clash: "Clash Lane",
@@ -33,30 +35,18 @@ const names = (language, list) =>
  */
 function describeBest(language, say, lane, month, best, season) {
   const heroes = names(language, best);
-  if (season) {
-    return lane
-      ? tr(
-          language,
-          "Honor of Kings {lane} tier list for {season} ({month}): {heroes} on top. Every {lane} hero from SS to D, ranked by the tournament games of the last three months.",
-          { lane: say(language, lane), season, month, heroes }
-        )
-      : tr(
-          language,
-          "Honor of Kings tier list for {season} ({month}): {heroes} on top. Every hero of every lane from SS to D, ranked by the tournament games of the last three months.",
-          { season, month, heroes }
-        );
-  }
-  return lane
-    ? tr(
-        language,
-        "Honor of Kings {lane} tier list for {month}: {heroes} on top. Every {lane} hero from SS to D, ranked by the tournament games of the last three months.",
-        { lane: say(language, lane), month, heroes }
-      )
-    : tr(
-        language,
-        "Honor of Kings tier list for {month}: {heroes} on top. Every hero of every lane from SS to D, ranked by the tournament games of the last three months.",
-        { month, heroes }
-      );
+  const when = season ? `${season} (${month})` : month;
+  const first = lane
+    ? tr(language, "Honor of Kings {lane} tier list, {when}: {heroes} on top.", {
+        lane: say(language, lane),
+        when,
+        heroes
+      })
+    : tr(language, "Honor of Kings tier list, {when}: {heroes} on top.", { when, heroes });
+  return wholeSentences([
+    first,
+    tr(language, "Every hero from SS to D, ranked by tournament games.")
+  ]);
 }
 
 /** The title, the description and the heroes of /tier-list or /tier-list/{lane}. */
@@ -87,56 +77,16 @@ export async function describeTierList(ctx, matched, language, say, localized) {
   } catch {
     // the page still answers; the structured data waits for the next visit
   }
-  // tr, not say: the key tool reads the key of a tr() call (scripts/i18n/keys.mjs). The season first: players
-  // search "tier list season 15" (owner, 2026-11-16)
-  const seasonTitle = season
-    ? lane
-      ? tr(
-          language,
-          "HOK {lane} Tier List {season} ({month}) — best Honor of Kings {lane} heroes | {site}",
-          {
-            site: SITE_NAME,
-            lane: say(language, lane),
-            season,
-            month
-          }
-        )
-      : tr(
-          language,
-          "HOK Tier List {season} ({month}) — best Honor of Kings heroes for every lane | {site}",
-          {
-            site: SITE_NAME,
-            season,
-            month
-          }
-        )
-    : null;
-  const title =
-    seasonTitle ??
-    (lane
-      ? tr(
-          language,
-          "HOK {lane} Tier List ({month}) — best Honor of Kings {lane} heroes | {site}",
-          {
-            site: SITE_NAME,
-            lane: say(language, lane),
-            month
-          }
-        )
-      : tr(
-          language,
-          "HOK Tier List ({month}) — best Honor of Kings heroes for every lane | {site}",
-          {
-            site: SITE_NAME,
-            month
-          }
-        ));
   const best = items.slice(0, BEST).map(hero => hero.name);
   return {
     status: 200,
     ...localized(language, matched.route),
     index: true,
-    title,
+    title: tr(language, tierListTitleKey(lane), {
+      lane: lane ? say(language, lane) : "",
+      when: tierListWhen({ lane, season, language }),
+      site: SITE_NAME
+    }),
     ...(best.length ? { description: describeBest(language, say, lane, month, best, season) } : {}),
     tierList: { path: `/tier-list${lane ? `/${slug}` : ""}`, items, updatedAt }
   };

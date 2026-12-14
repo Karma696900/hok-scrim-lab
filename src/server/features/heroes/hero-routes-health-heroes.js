@@ -7,6 +7,7 @@ import { revalidate } from "../../platform/http/cache-control.js";
 import { summariseCompetitive } from "../tournaments/competitive-import.js";
 import { wrap } from "../../platform/http/async.js";
 import { heroIdOf } from "../../../shared/hero-slug.js";
+import { heroesWithCounters } from "../tournaments/matchups.js";
 
 export function registerHealthHeroesRoutes(ctx) {
   // Liveness: the process answers. Readiness (below) also needs MySQL.
@@ -124,13 +125,14 @@ export function registerHeroSheetRoutes(ctx) {
       }
       const names = await ctx.store.readHeroNames(lang);
       const since = parseSince(request.query.since);
-      const [games, builds, summary, profile, tierList, combos] = await Promise.all([
+      const [games, builds, summary, profile, tierList, combos, withCounters] = await Promise.all([
         ctx.store.competitiveGames(since),
         ctx.store.listBuildSets(hero.id),
         ctx.store.competitiveSummary(),
         ctx.store.getHeroProfile(hero.id),
         currentTierList(ctx.store),
-        ctx.store.listCombos(hero.id)
+        ctx.store.listCombos(hero.id),
+        heroesWithCounters(ctx.store, heroes)
       ]);
       const rules = ["classic", "free-for-all", "global-ban-pick"];
       const tournament = {
@@ -157,6 +159,8 @@ export function registerHeroSheetRoutes(ctx) {
         ratingSources: tiers.sources,
         // the combos the editors wrote for the hero, in their order (steps are skills of `details`)
         combos,
+        // whether the hero was played enough to have its page of counters (/heroes/arli/counters)
+        counters: withCounters.includes(hero.id),
         details: stored?.details ?? null,
         detailsFetchedAt: stored?.fetchedAt ?? null,
         detailsLanguage,

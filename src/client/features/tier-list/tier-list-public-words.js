@@ -26,7 +26,7 @@ export function laneSummary(view, lane) {
   const record =
     first.source === "tournaments" && first.games
       ? ` ${t(
-          "{hero} has won {rate} of {count, plural, one {# tournament game} other {# tournament games}} in the last three months.",
+          "{hero} has won {rate} of {count, plural, one {# tournament game} other {# tournament games}}.",
           {
             hero: view.nameOf(first.heroId),
             rate: percentage(first.winRate ?? 0, 0),
@@ -53,21 +53,18 @@ export function questions(view) {
           })
         ),
         view.esc(
-          t(
-            "In this order: {heroes}. The list comes from the tournament games of the last three months.",
-            {
-              heroes: list(
-                ranked(own)
-                  .slice(0, 3)
-                  .map(hero => view.nameOf(hero.heroId))
-              )
-            }
-          )
+          t("In this order: {heroes}. The list comes from tournament games.", {
+            heroes: list(
+              ranked(own)
+                .slice(0, 3)
+                .map(hero => view.nameOf(hero.heroId))
+            )
+          })
         )
       )
     : question(
         view.esc(t("What is the best hero in Honor of Kings right now?")),
-        `${view.esc(t("The best hero of each lane, from the tournament games of the last three months:"))} ${lanes
+        `${view.esc(t("The best hero of each lane, from tournament games:"))} ${lanes
           .filter(lane => ranked(lane).length)
           .map(lane => `${view.esc(laneName(lane.lane))}: ${nameOf(ranked(lane)[0])}`)
           .join(" · ")}.`

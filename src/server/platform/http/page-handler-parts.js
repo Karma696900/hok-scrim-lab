@@ -7,6 +7,7 @@ import { tr } from "../server-i18n.js";
 import { wide } from "../../../shared/media.js";
 import { describeTierList } from "./page-handler-tier-list.js";
 import { describeHero } from "./page-handler-hero.js";
+import { describeCounters, describePatchNotes } from "./page-handler-guides.js";
 import { PIECE_VIEWS, describePiece } from "./page-handler-pieces.js";
 import { fitTitle } from "../../../shared/page-title.js";
 import { heroIdOf, heroPath } from "../../../shared/hero-slug.js";
@@ -68,6 +69,12 @@ async function describePage(ctx, request, language) {
   }
   if (matched.view === "tier-list") {
     return describeTierList(ctx, matched, language, say, localized);
+  }
+  if (matched.view === "patch-notes") {
+    return (await describePatchNotes(ctx, matched, language, localized)) ?? missing(language);
+  }
+  if (matched.view === "counters") {
+    return (await describeCounters(ctx, matched, language)) ?? missing(language);
   }
   if (matched.view !== "hero") {
     // a section of a page (/popular/heroes, /training/reflex) has its own title

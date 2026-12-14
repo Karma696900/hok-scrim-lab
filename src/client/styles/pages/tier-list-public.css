@@ -11,6 +11,9 @@
   color: var(--muted);
   font-size: 14px;
 }
+.tlp-stage .tlp-stale {
+  margin: 4px 0 8px;
+}
 /* six tabs (every lane, then each lane): a grid that folds instead of one row that overflows */
 .tlp-tabs {
   grid-auto-flow: row;

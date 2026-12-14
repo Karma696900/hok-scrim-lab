@@ -1,6 +1,7 @@
 // catalog routes, catalog: registerCatalogRoutes.
 import { revalidate } from "../../platform/http/cache-control.js";
 import { wrap } from "../../platform/http/async.js";
+import { pieceUses } from "./piece-uses.js";
 
 export function registerCatalogRoutes(ctx) {
   // The same for everybody, and not language dependent: a CDN may keep it, provided it asks again each
@@ -14,6 +15,15 @@ export function registerCatalogRoutes(ctx) {
       ]);
       revalidate(response, { shared: true });
       return { ...catalog, heroTags: Object.fromEntries(heroTags) };
+    })
+  );
+
+  // the heroes whose recommended builds hold each piece: the page of an item says who it is for
+  ctx.router.get(
+    "/catalog/uses",
+    wrap(async (request, response) => {
+      revalidate(response, { shared: true });
+      return pieceUses(await ctx.store.listBuilds());
     })
   );
 }

@@ -2,9 +2,12 @@
 // in a sentence, and the questions players type ("best hero honor of kings", "best jungle hero").
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
-import { onView as markup } from "./tier-list-public-markup.js";
-import { bindTo } from "../../../shared/bind-to.js";
-import { escapeHtml } from "../../lib/escape.js";
+import { installFakeDom } from "../../../testing/fake-dom.js";
+
+installFakeDom({ pathname: "/tier-list" });
+const { onView: markup } = await import("./tier-list-public-markup.js");
+const { bindTo } = await import("../../../shared/bind-to.js");
+const { escapeHtml } = await import("../../lib/escape.js");
 
 const NAMES = { 1: "Dharma", 2: "Devara", 3: "Fuzi", 4: "Lam", 5: "Agudo" };
 const lane = (name, slug, heroes) => ({
@@ -56,10 +59,32 @@ describe("the public tier list says in words what it shows", () => {
     assert.match(jungle.root.innerHTML, /<h1>Honor of Kings Jungle tier list — Season 15<\/h1>/);
   });
 
+  test("the tab keeps the title of the server: the season, and each lane its own", () => {
+    for (const [slug, title] of [
+      ["", /^HOK Tier List Season 15 \(\w+ \d{4}\) — Honor of Kings$/],
+      ["jungle", /^HOK Jungle Tier List Season 15 — Honor of Kings/]
+    ]) {
+      const page = view(slug);
+      page.root = { innerHTML: "" };
+      page.paint();
+      assert.match(document.title, title);
+    }
+  });
+
+  test("a list whose last game is old says so plainly, a fresh one does not", () => {
+    const page = view();
+    page.root = { innerHTML: "" };
+    page.paint();
+    assert.doesNotMatch(page.root.innerHTML, /tlp-stale/);
+    page.data = { ...DATA, stale: true, lastGame: "2026-10-15" };
+    page.paint();
+    assert.match(text(page.root.innerHTML), /was played on October 15, 2026/);
+  });
+
   test("each lane names its best heroes in order, and the record of the first", () => {
     const words = text(view().laneSummary(DATA.lanes[0]));
     assert.match(words, /Best Clash Lane heroes right now: Dharma, Devara(,)? and Fuzi\./);
-    assert.match(words, /Dharma has won 62\s?% of 29 tournament games in the last three months\./);
+    assert.match(words, /Dharma has won 62\s?% of 29 tournament games\./);
   });
 
   test("a lane ranked by the editors alone says no tournament record", () => {

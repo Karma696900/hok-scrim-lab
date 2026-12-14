@@ -289,6 +289,10 @@ export function heading(view) {
   return piece ? nameOf(piece) : (LIST_HEADING[view.section]?.() ?? sectionLabel(view.section));
 }
 
+/** Under the heading: what the open piece is (gamedata-piece-page.js), or what the list holds. */
+export const lead = view =>
+  (view.pieceMode && view.openPiece() && view.about(view.openPiece())) || sectionLead(view.section);
+
 // The sheet of the open piece is `position: fixed` on a small screen, so it must not live inside an element that is
 // animated: a finished entrance animation keeps an identity transform, an element with a transform holds its fixed
 // descendants, and the sheet would be placed at the bottom of the page, out of sight. The entrance animation is
@@ -298,7 +302,7 @@ export function paint(view) {
     return;
   }
   const pieces = view.catalog && !view.problem ? view.list() : [];
-  view.root.innerHTML = `<header class="page-head gd-stage keep-dark rise">${sceneArtSlot("gd-stage__art", view.stageHero())}<div class="gd-stage__title"><h1>${view.esc(view.heading())}</h1><p>${view.esc(sectionLead(view.section))}</p></div>${view.catalog ? view.stageIcons() : ""}<nav class="gd-tabs" aria-label="${view.esc(t("Game data"))}">${view.tabs()}</nav></header>${
+  view.root.innerHTML = `<header class="page-head gd-stage keep-dark rise">${sceneArtSlot("gd-stage__art", view.stageHero())}<div class="gd-stage__title"><h1>${view.esc(view.heading())}</h1><p>${view.esc(view.lead())}</p></div>${view.catalog ? view.stageIcons() : ""}<nav class="gd-tabs" aria-label="${view.esc(t("Game data"))}">${view.tabs()}</nav></header>${
     view.problem
       ? `<div class="gd-error" role="alert">${icon("warn", "i--sm")}<span>${view.esc(view.problem)}</span><button type="button" class="btn btn--sm" data-retry>${icon("refresh", "i--sm")}${t("Try again")}</button></div>`
       : view.catalog && view.pieceMode && view.openPiece()
@@ -368,6 +372,7 @@ export const onView = {
   stageIcons,
   stageHero,
   heading,
+  lead,
   paint,
   repaintResults,
   repaintDetail,

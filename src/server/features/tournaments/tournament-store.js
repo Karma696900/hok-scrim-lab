@@ -37,6 +37,7 @@ export function createCompetitiveStore({ pool, inTransaction }) {
 
     rememberCompetitive: ctx.rememberCompetitive,
     heroChangeDays: ctx.heroChangeDays,
+    heroAdjustments: ctx.heroAdjustments,
     currentSeason: ctx.currentSeason,
 
     createCompetitiveImport: ctx.createCompetitiveImport,

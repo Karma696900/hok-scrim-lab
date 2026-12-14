@@ -33,6 +33,8 @@
       "pages/hero-sheet-small-screens.css",
       "pages/hero-builds.css"
     ],
+    "counters": ["pages/counters.css"],
+    "patch-notes": ["pages/hero-sections.css", "pages/counters.css"],
     "tier-list": ["components/tier-board.css", "pages/tier-list-public.css"],
     "tier-lists": [
       "components/doors.css",
@@ -105,9 +107,14 @@
       "pages/build-lab-small-screens.css",
       "pages/guides.css"
     ],
-    "items": ["pages/gamedata.css", "pages/gamedata-recipe.css", "pages/gamedata-piece.css"],
-    "arcana": ["pages/gamedata.css", "pages/gamedata-piece.css"],
-    "spells": ["pages/gamedata.css", "pages/gamedata-piece.css"],
+    "items": [
+      "components/build.css",
+      "pages/gamedata.css",
+      "pages/gamedata-recipe.css",
+      "pages/gamedata-piece.css"
+    ],
+    "arcana": ["components/build.css", "pages/gamedata.css", "pages/gamedata-piece.css"],
+    "spells": ["components/build.css", "pages/gamedata.css", "pages/gamedata-piece.css"],
     "simulation": [
       "components/doors.css",
       "pages/community.css",

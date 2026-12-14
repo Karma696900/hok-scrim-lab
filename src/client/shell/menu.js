@@ -5,6 +5,8 @@
 /** The entry of the menu that a page belongs to (a hero sheet is under Heroes, and so on). */
 const MENU_ENTRY = {
   hero: "heroes",
+  counters: "heroes",
+  "patch-notes": "heroes",
   team: "teams",
   account: "settings",
   profile: "settings",

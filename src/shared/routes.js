@@ -78,6 +78,8 @@ const WITH_VALUE = {
 const WITH_SECTION = {
   training: "/training",
   popular: "/popular",
+  counters: "/heroes",
+  "patch-notes": "/patch-notes",
   "tier-list": "/tier-list",
   items: "/items",
   arcana: "/arcana",

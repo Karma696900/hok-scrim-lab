@@ -71,7 +71,11 @@ export function mainStats(view, piece) {
 export async function load(view) {
   view.problem = "";
   try {
-    view.catalog = await view.api("/api/catalog");
+    // the page of one piece also says which heroes use it; without that answer the page only says less
+    [view.catalog, view.uses] = await Promise.all([
+      view.api("/api/catalog"),
+      view.pieceMode ? view.api("/api/catalog/uses").catch(() => null) : view.uses
+    ]);
   } catch (error) {
     view.problem = error.message;
   }
@@ -100,7 +104,7 @@ export function showTitle(view) {
   // t with a literal key each time (the key tool reads them)
   document.title = fitTitle(
     view.section === "items"
-      ? t("HOK {name} — Honor of Kings item: stats, price and passive | {site}", values)
+      ? t("HOK {name} — Honor of Kings item stats | {site}", values)
       : view.section === "arcana"
         ? t("HOK {name} — Honor of Kings arcana: stats and color | {site}", values)
         : t("HOK {name} — Honor of Kings spell: effect and cooldown | {site}", values)

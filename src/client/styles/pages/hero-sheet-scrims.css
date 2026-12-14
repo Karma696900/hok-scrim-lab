@@ -4,6 +4,13 @@
 }
 
 /* what is missing: ONE line each, with the action that would fill it */
+/* the pages to read on, under the overview */
+.hs-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
 .hs-gaps {
   display: grid;
   border: 1px solid var(--line-soft);

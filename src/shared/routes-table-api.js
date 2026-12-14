@@ -8,9 +8,9 @@ export const API_ROUTES = [
     pattern: /^\/developers$/,
     view: "developers",
     index: true,
-    title: message("HOK API — Honor of Kings data for developers and AI assistants | {site}"),
+    title: message("HOK API — Honor of Kings data for developers | {site}"),
     description: message(
-      "Read Honor of Kings Global heroes, items, arcana, spells, the tier list and tournament drafts from your programs, or connect Claude, ChatGPT or Cursor through MCP. Every address, its parameters and an example answer."
+      "Honor of Kings Global heroes, items, arcana, tier list and tournament drafts in your programs, or in Claude, ChatGPT and Cursor through MCP."
     )
   },
   {

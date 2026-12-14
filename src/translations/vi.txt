@@ -3012,3 +3012,70 @@
 3177|Các ván đấu giải là nguồn số liệu thống kê của trang.
 3179|Hiện tất cả ({count})
 3178|Đối thủ, thứ tự chọn và biến thể
+3180|Ai khắc chế {name} trong Honor of Kings?
+3181|{enemy} thắng {rate} số trận giải đấu gặp {name}.
+3182|{name} mạnh trước ai?
+3183|Ai chơi hợp với {name}?
+3184|Khắc chế các tướng khác
+3185|Khắc chế {name}
+3186|{counters} thắng {name} nhiều nhất. {name} mạnh trước {beats}.
+3188|{name}: kỹ năng và build
+3189|{name} được chơi quá ít ở giải đấu để biết ai khắc chế.
+3190|Ai thắng {name}
+3191|Các tướng nên chọn để đấu {name}: mỗi tướng thắng bao nhiêu phần trăm.
+3192|số trận thắng
+3193|{name} thắng ai
+3194|Các tướng nên dùng {name} để đấu: {name} thắng bao nhiêu phần trăm.
+3195|Đồng đội tốt nhất của {name}
+3196|Cùng phe với {name}: họ cùng thắng bao nhiêu phần trăm.
+3197|Mọi trận giải đấu được nhập trên trang từ {from} đến {to}. Tướng gặp ít hơn {count} lần không được tính, tỉ lệ chắc chắn nhất xếp trước.
+3198|Khắc chế {name} — kèo đấu HOK Honor of Kings | {site}
+3199|Đọc tiếp
+3200|Thử build cho {name}
+3201|Ghi chú bản vá của mùa
+3202|Các mùa
+3203|Ghi chú bản vá HOK {season}
+3204|Ghi chú bản vá HOK
+3205|Các thay đổi cân bằng của Honor of Kings Global theo từng tướng: tăng hay giảm sức mạnh gì, kèm số liệu trước và sau.
+3207|Khắc chế HOK — ai thắng từng tướng Honor of Kings | {site}
+3208|Ghi chú bản vá HOK — buff và nerf Honor of Kings | {site}
+3209|Mùa phải là một số.
+3210|Chưa có thay đổi cân bằng nào được biết cho mùa này.
+3212|Các thay đổi cân bằng của mọi mùa Honor of Kings Global theo từng tướng: buff, nerf và làm lại, kèm số liệu trước và sau.
+3214|HOK {name} — trang bị Honor of Kings | {site}
+3215|{name} có giá {price} vàng trong Honor of Kings.
+3216|Cho {stats}.
+3217|Dùng để ghép {items}.
+3250|Có trong build đề xuất của {heroes}.
+3249|Có trong build đề xuất của {count} tướng, như {heroes}.
+3219|Các tướng dùng {name}
+3220|Ghi chú bản vá HOK {season} — Honor of Kings | {site}
+3221|Trận giải đấu trước tiên: ở mỗi đường, các tướng được chơi ít nhất {count} lần trong ba tháng giải đấu được xếp theo điểm (tỉ lệ thắng kéo về 50 %, trận gần đây nặng hơn). Tốt nhất là SS, kém nhất là D, các tier ở giữa chia đều khoảng cách.
+3222|Trận giải đấu gần nhất trên trang diễn ra ngày {date}. Danh sách gồm ba tháng trước đó.
+3223|Những tướng Honor of Kings Global mạnh nhất ở mỗi đường, từ SS đến D: theo các trận giải đấu, và theo ban biên tập cho các tướng được chơi quá ít.
+3224|{hero} đã thắng {rate} trong {count, plural, other {# trận đấu giải}}.
+3225|Theo thứ tự: {heroes}. Danh sách dựa trên các trận giải đấu.
+3226|Tướng mạnh nhất mỗi đường, theo các trận giải đấu:
+3227|API HOK — dữ liệu Honor of Kings cho lập trình viên | {site}
+3228|Tướng, trang bị, arcana, tier list và draft giải đấu Honor of Kings Global trong chương trình của bạn, hoặc trong Claude, ChatGPT và Cursor qua MCP.
+3229|{site} — draft và tier list Honor of Kings
+3230|Tướng HOK — build, kỹ năng và đường Honor of Kings | {site}
+3231|Tier list HOK — tướng Honor of Kings mạnh nhất mỗi đường | {site}
+3232|Tier list Honor of Kings Global của mọi đường, từ SS đến D: theo các trận giải đấu, và theo ban biên tập cho các tướng được chơi quá ít.
+3233|Mô phỏng draft HOK — ban và pick Honor of Kings miễn phí | {site}
+3234|Luyện tập HOK — phản xạ, combo và macro Honor of Kings | {site}
+3235|Luyện phản xạ HOK — bài tập phản ứng Honor of Kings | {site}
+3236|Arcana HOK — đỏ, xanh dương, xanh lá Honor of Kings | {site}
+3237|Meta HOK — draft giải đấu Honor of Kings hay nhất | {site}
+3238|Tướng meta HOK — tỉ lệ pick, ban, thắng Honor of Kings | {site}
+3239|Tier list HOK {lane} {when} — Honor of Kings | {site}
+3240|Tier list HOK {when} — Honor of Kings | {site}
+3241|Khắc chế {name} trong Honor of Kings: {counters}.
+3242|{name} mạnh trước {beats}.
+3243|Từ {count} trận giải đấu.
+3244|Ghi chú bản vá Honor of Kings {season}: {count, plural, other {# thay đổi tướng}}, buff và nerf kèm số liệu trước và sau. Gần nhất: {date}.
+3245|Kỹ năng, video và lịch sử bản vá.
+3246|Tier list Honor of Kings {lane}, {when}: {heroes} dẫn đầu.
+3247|Tier list Honor of Kings, {when}: {heroes} dẫn đầu.
+3248|Mọi tướng từ SS đến D, theo các trận giải đấu.
+3187|Ai khắc chế {name}, đối thủ dễ thắng và đồng đội tốt nhất, theo các trận giải đấu.

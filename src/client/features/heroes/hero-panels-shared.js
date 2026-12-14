@@ -20,10 +20,19 @@ export const skillPicture = (skill, size, className = "skill-icon") =>
 
 // ---- the patch history --------------------------------------------------------------------------
 
+/** What a change did to each skill: its picture, its name, the numbers before and after. */
+export const patchChanges = entry =>
+  entry.changes
+    .map(
+      change =>
+        `<div class="patch-change">${change.skill?.icon ? `<img class="patch-icon" ${responsive(change.skill.icon, 40)} alt="" loading="lazy" decoding="async">` : `<span class="patch-icon image-fallback"></span>`}<div><strong>${escapeHtml(change.title || change.skill?.name || t("General"))}</strong>${change.skill?.label ? ` <span class="muted">· ${escapeHtml(change.skill.label)}</span>` : ""}<p class="patch-text">${escapeHtml(change.text)}</p></div></div>`
+    )
+    .join("");
+
 export function patchEntry(entry) {
   return `<li class="patch-entry"><div class="patch-head"><strong>${escapeHtml(entry.seasonName)}</strong><span class="muted">${escapeHtml(formatDate(entry.publishedAt) || entry.version)}</span>${entry.tag.text ? `<span class="stag" data-tone="${escapeHtml(entry.tag.color || "")}">${escapeHtml(entry.tag.text)}</span>` : ""}${entry.current ? `<span class="pill pill--live">${t("Current")}</span>` : ""}</div>
       ${entry.summary ? `<p class="patch-summary">${escapeHtml(entry.summary)}</p>` : ""}
-      ${entry.changes.map(change => `<div class="patch-change">${change.skill?.icon ? `<img class="patch-icon" ${responsive(change.skill.icon, 40)} alt="" loading="lazy" decoding="async">` : `<span class="patch-icon image-fallback"></span>`}<div><strong>${escapeHtml(change.title || change.skill?.name || t("General"))}</strong>${change.skill?.label ? ` <span class="muted">· ${escapeHtml(change.skill.label)}</span>` : ""}<p class="patch-text">${escapeHtml(change.text)}</p></div></div>`).join("")}</li>`;
+      ${patchChanges(entry)}</li>`;
 }
 
 // ---- the artwork --------------------------------------------------------------------------------

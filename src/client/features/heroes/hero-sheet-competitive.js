@@ -3,6 +3,7 @@ import { gapLine } from "./hero-sheet-parts.js";
 import * as heroStats from "./hero-stats.js";
 import { rowsOf } from "./hero-panels.js";
 import { t } from "../../app/browser-i18n.js";
+import { state } from "../../app/app-state.js";
 import { activeTab } from "./hero-sheet-tabs.js";
 
 // ---- the page -----------------------------------------------------------------------------------
@@ -48,7 +49,7 @@ export function competitivePanel(sheet, ctx) {
             : t("This hero has no won game in this period.")
         )
       : "",
-    !withScrims
+    !withScrims && state.auth.user
       ? gapLine(
           t("Your scrims"),
           t("No recorded games in your scrims yet. Results appear here once you save games.")

@@ -1,4 +1,4 @@
-// catalog store, recommended builds: listBuildSets, listBuildSummaries, saveBuildSet, deleteBuildSet.
+// catalog store, recommended builds: listBuildSets, listBuilds, listBuildSummaries, saveBuildSet, deleteBuildSet.
 import { parse } from "./catalog-store-parts.js";
 
 // ---- recommended builds ---------------------------------------------------------------------
@@ -15,6 +15,14 @@ export async function listBuildSets(ctx, heroId) {
     sourceUrl: row.source_url,
     updatedAt: Number(row.updated_at)
   }));
+}
+
+/** The content of every recommended build: [{ heroId, build }]. */
+export async function listBuilds(ctx) {
+  const [rows] = await ctx.pool.execute(
+    "SELECT hero_id, build_json FROM hero_build_sets ORDER BY hero_id, variant"
+  );
+  return rows.map(row => ({ heroId: row.hero_id, build: parse(row.build_json, {}) }));
 }
 
 /** Every recommended build, without its content: which hero has which, and when it changed. */
@@ -55,4 +63,10 @@ export async function deleteBuildSet(ctx, heroId, variant) {
 }
 
 /** What this file does on the page: bindTo registers them on the view, so that the other files call them as view.name(...). */
-export const onView = { listBuildSets, listBuildSummaries, saveBuildSet, deleteBuildSet };
+export const onView = {
+  listBuildSets,
+  listBuilds,
+  listBuildSummaries,
+  saveBuildSet,
+  deleteBuildSet
+};

@@ -42,6 +42,7 @@
     "ratings": { "Farm Lane": "A" },
     "ratingSources": { "Farm Lane": "tournaments" },
     "combos": [],
+    "counters": true,
     "details": null,
     "detailsFetchedAt": null,
     "detailsLanguage": "en",

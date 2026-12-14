@@ -3012,3 +3012,70 @@
 3177|Pertandingan turnamen yang menjadi dasar statistik situs ini.
 3179|Tampilkan semua ({count})
 3178|Lawan, urutan pick, dan varian
+3180|Siapa counter {name} di Honor of Kings?
+3181|{enemy} memenangkan {rate} game turnamennya melawan {name}.
+3182|{name} kuat melawan siapa?
+3183|Siapa yang cocok bermain dengan {name}?
+3184|Counter hero lain
+3185|Counter {name}
+3186|{counters} paling sering mengalahkan {name}. {name} kuat melawan {beats}.
+3187|Siapa yang mengalahkan {name}, siapa yang dikalahkannya, dan dengan siapa ia menang, dari game turnamen.
+3188|{name}: skill dan build
+3189|{name} belum cukup dimainkan di turnamen untuk menyebut counternya.
+3190|Siapa yang mengalahkan {name}
+3191|Hero untuk dipilih melawan {name}: seberapa sering masing-masing menang.
+3192|game dimenangkan
+3193|Siapa yang dikalahkan {name}
+3194|Hero yang cocok dilawan dengan {name}: seberapa sering {name} menang.
+3195|Partner terbaik {name}
+3196|Satu tim dengan {name}: seberapa sering mereka menang bersama.
+3197|Semua game turnamen yang dicatat di situs dari {from} sampai {to}. Hero yang ditemui kurang dari {count} kali tidak dihitung, dan angka paling pasti ada di depan.
+3198|Counter {name} — matchup HOK Honor of Kings | {site}
+3199|Baca selanjutnya
+3200|Coba build untuk {name}
+3201|Catatan patch musim ini
+3202|Musim
+3203|Catatan patch HOK {season}
+3204|Catatan patch HOK
+3205|Perubahan balance Honor of Kings Global, hero demi hero: apa yang diperkuat atau dilemahkan, dengan angka sebelum dan sesudahnya.
+3207|Counter HOK — siapa mengalahkan hero Honor of Kings | {site}
+3208|Catatan patch HOK — buff dan nerf Honor of Kings | {site}
+3209|Musim harus berupa angka.
+3210|Tidak ada perubahan balance yang diketahui untuk musim ini.
+3212|Perubahan balance setiap musim Honor of Kings Global, hero demi hero: buff, nerf, dan rework dengan angka sebelum dan sesudahnya.
+3214|HOK {name} — item Honor of Kings | {site}
+3215|{name} berharga {price} gold di Honor of Kings.
+3216|Memberi {stats}.
+3217|Dipakai untuk membuat {items}.
+3250|Ada di build rekomendasi {heroes}.
+3249|Ada di build rekomendasi {count} hero, seperti {heroes}.
+3219|Hero yang memakai {name}
+3220|Catatan patch HOK {season} — Honor of Kings | {site}
+3221|Game turnamen dulu: di setiap lane, hero yang dimainkan setidaknya {count} kali dalam tiga bulan turnamen diperingkat dengan skor (win rate ditarik ke 50 %, game terbaru lebih berbobot). Yang terbaik SS, terburuk D, dan tier di antaranya membagi selisih secara rata.
+3222|Game turnamen terakhir di situs dimainkan pada {date}. Daftar ini mencakup tiga bulan sebelumnya.
+3223|Hero Honor of Kings Global terbaik di setiap lane, dari SS ke D: berdasarkan game turnamen, lalu oleh editor untuk hero yang jarang dimainkan.
+3224|{hero} memenangkan {rate} dari {count, plural, other {# pertandingan turnamen}}.
+3225|Dengan urutan ini: {heroes}. Daftar ini berasal dari game turnamen.
+3226|Hero terbaik di setiap lane, menurut game turnamen:
+3227|API HOK — data Honor of Kings untuk pengembang | {site}
+3228|Hero, item, arcana, tier list, dan draft turnamen Honor of Kings Global di program Anda, atau di Claude, ChatGPT, dan Cursor lewat MCP.
+3229|{site} — draft dan tier list Honor of Kings
+3230|Hero HOK — build, skill, dan lane Honor of Kings | {site}
+3231|Tier list HOK — hero Honor of Kings terbaik per lane | {site}
+3232|Tier list Honor of Kings Global untuk setiap lane, dari SS ke D: berdasarkan game turnamen, dan oleh editor untuk hero yang jarang dimainkan.
+3233|Simulator draft HOK — ban dan pick Honor of Kings gratis | {site}
+3234|Latihan HOK — refleks, kombo, dan makro Honor of Kings | {site}
+3235|Latihan refleks HOK — latihan reaksi Honor of Kings | {site}
+3236|Arcana HOK — merah, biru, dan hijau Honor of Kings | {site}
+3237|Meta HOK — draft turnamen Honor of Kings terbaik | {site}
+3238|Hero meta HOK — pick, ban, win rate Honor of Kings | {site}
+3239|Tier list HOK {lane} {when} — Honor of Kings | {site}
+3240|Tier list HOK {when} — Honor of Kings | {site}
+3241|Counter {name} di Honor of Kings: {counters}.
+3242|{name} kuat melawan {beats}.
+3243|Dari {count} game turnamen.
+3244|Catatan patch Honor of Kings {season}: {count, plural, other {# perubahan hero}}, buff dan nerf dengan angka sebelum dan sesudahnya. Terakhir: {date}.
+3245|Skill, video, dan riwayat patch.
+3246|Tier list Honor of Kings {lane}, {when}: {heroes} di puncak.
+3247|Tier list Honor of Kings, {when}: {heroes} di puncak.
+3248|Semua hero dari SS ke D, menurut game turnamen.

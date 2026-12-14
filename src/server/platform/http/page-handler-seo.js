@@ -3,8 +3,10 @@ import { SITE_NAME, pathFor } from "../../../shared/routes.js";
 import { safeJson } from "./first-paint.js";
 import { escapeHtml } from "./page-handler-shared.js";
 import { pieceUrls } from "./page-handler-pieces.js";
+import { guideUrls } from "./page-handler-guides.js";
 import { alternates } from "../../../shared/locale-path.js";
 import { heroPath } from "../../../shared/hero-slug.js";
+import { llmsText } from "./page-handler-llms.js";
 import { sitemapDates } from "./sitemap-dates.js";
 import { imageTags, sitemapImages } from "./sitemap-images.js";
 import { currentTierList } from "../../features/tier-lists/public-tier-list-service.js";
@@ -80,12 +82,22 @@ export function structuredData({ matched, info, base, language }) {
 }
 
 /** Pages that list things (heroes, items...) and pages that are tools (the build lab, scrims, training). */
-const COLLECTIONS = new Set(["heroes", "items", "arcana", "spells", "popular", "teams", "find"]);
+const COLLECTIONS = new Set([
+  "heroes",
+  "counters",
+  "patch-notes",
+  "items",
+  "arcana",
+  "spells",
+  "popular",
+  "teams",
+  "find"
+]);
 const TOOLS = new Set(["build-lab", "scrims", "training", "tier-lists"]);
 
 /** A list or a tool: what it is, and where it sits (the home, then the page). */
 function pageData({ matched, info, base, language }) {
-  const url = `${base}${pathFor({ view: matched.view, section: matched.section ?? "" })}`;
+  const url = `${base}${info.own ?? pathFor({ view: matched.view, section: matched.section ?? "" })}`;
   const page = {
     "@context": "https://schema.org",
     "@type": TOOLS.has(matched.view) ? "WebApplication" : "CollectionPage",
@@ -177,38 +189,7 @@ export function createSeoHandlers({ store, config }) {
     /** A plain description of the site for language models that read it (llmstxt.org): what it is and where its public pages are. */
     llms(request, response) {
       const base = origin(request);
-      response
-        .type("text/plain")
-        .set("Cache-Control", "public, max-age=3600")
-        .send(
-          [
-            `# ${SITE_NAME}`,
-            "",
-            "> Free tools for Honor of Kings Global players and teams: scrim drafts with bans and picks, tier lists, hero guides with skills, videos and patch history, a build lab, game data (items, arcana, spells) and statistics of tournament drafts. Written for players; the data comes from the official game pages.",
-            "",
-            "## Public pages",
-            `- [Heroes](${base}/heroes): every hero of the Global version with lane, class, skills, artwork and patch history`,
-            `- [Tier list](${base}/tier-list): the heroes of every lane from SS to D, ranked by the tournament games of the last three months (one page per lane: ${base}/tier-list/clash, /jungle, /mid, /farm, /roam)`,
-            `- [Tier list maker](${base}/tier-lists): make and share your own tier list`,
-            `- [Build lab](${base}/build-lab): try a build, items and arcana with the computed stats`,
-            `- [Items](${base}/items), [Arcana](${base}/arcana), [Spells](${base}/spells): the game data, one page per piece (${base}/items/<id>)`,
-            `- [Popular drafts](${base}/popular) and [popular heroes](${base}/popular/heroes): what wins most in tournaments`,
-            `- [HOK draft simulator and scrims](${base}/scrims): a free Honor of Kings draft simulator (Global Ban & Pick, Classic, Free For All), with or without a timer, no account, for scrim series`,
-            `- [Training](${base}/training): combos, [reflex drills](${base}/training/reflex) and [map situations](${base}/training/scenarios)`,
-            `- [Game Simulation](${base}/simulation): play a whole match as one hero and take its macro decisions, graded at the end`,
-            `- [Teams](${base}/teams) and [find a scrim](${base}/find): team rosters and scrim announcements`,
-            `- [HOK API](${base}/developers): read the heroes, items, arcana, spells, tier list and tournament drafts from a program or an AI assistant (read-only, with a free key)`,
-            "",
-            "## For machines",
-            `- [Sitemap](${base}/sitemap.xml): every public address, one page per hero`,
-            `- [OpenAPI description](${base}/api/v1/openapi.json): every address of the API (OpenAPI 3.1, no key needed to read it)`,
-            `- [MCP server](${base}/api/v1/mcp): the same addresses as tools for an AI assistant (Streamable HTTP, bearer key)`,
-            "",
-            "## Not for indexing",
-            "Accounts, the series of a team, history, the training notebook and the data of the API (/api/, read with a key) are private to their owners.",
-            ""
-          ].join("\n")
-        );
+      response.type("text/plain").set("Cache-Control", "public, max-age=3600").send(llmsText(base));
     },
     async sitemap(request, response, next) {
       try {
@@ -246,6 +227,7 @@ export function createSeoHandlers({ store, config }) {
           "/legal",
           "/contact",
           ...heroes.map(hero => heroPath(roster, hero.id)),
+          ...(await guideUrls(store, roster)),
           ...(await pieceUrls(store))
         ];
         // a date the sitemap cannot read is left out, the list of pages is still sent

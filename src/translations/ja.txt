@@ -3012,3 +3012,70 @@
 3177|サイトの統計のもとになっている大会の試合。
 3179|すべて表示（{count}）
 3178|対戦相手、ピック順、バリエーション
+3180|Honor of Kings で {name} のカウンターは？
+3181|{enemy} は {name} との大会試合の {rate} に勝利しています。
+3182|{name} は誰に強い？
+3183|{name} と相性の良い英雄は？
+3184|ほかの英雄のカウンター
+3185|{name} のカウンター
+3186|{name} に最も勝っているのは {counters}。{name} が強いのは {beats}。
+3188|{name}：スキルとビルド
+3189|{name} は大会での使用回数が少なく、カウンターを示せません。
+3190|{name} に勝つ英雄
+3191|{name} に対して選びたい英雄：それぞれの勝率。
+3192|の試合に勝利
+3193|{name} が勝つ相手
+3194|{name} を選びたい相手：{name} の勝率。
+3195|{name} の最高の相棒
+3196|{name} と同じ陣営：一緒に勝った割合。
+3197|{from}から{to}までにサイトに登録されたすべての大会試合。対戦が{count}回未満の英雄は除き、確かな勝率から順に並べています。
+3198|{name} のカウンター — HOK Honor of Kings 相性 | {site}
+3199|続けて読む
+3200|{name} のビルドを試す
+3201|今シーズンのパッチノート
+3202|シーズン
+3203|HOK パッチノート {season}
+3204|HOK パッチノート
+3205|Honor of Kings Global のバランス調整を英雄ごとに：強化と弱体化を、変更前後の数値つきで。
+3207|HOK カウンター — Honor of Kings の英雄に勝つのは誰 | {site}
+3208|HOK パッチノート — Honor of Kings の強化と弱体化 | {site}
+3209|シーズンは数字で指定してください。
+3210|このシーズンのバランス調整は見つかっていません。
+3212|Honor of Kings Global の各シーズンのバランス調整を英雄ごとに：強化、弱体化、リワークを変更前後の数値つきで。
+3214|HOK {name} — Honor of Kings のアイテム | {site}
+3215|{name} は Honor of Kings で {price} ゴールドです。
+3216|効果：{stats}。
+3217|{items} の素材になります。
+3250|{heroes} のおすすめビルドに入っています。
+3249|{heroes} など {count} 人の英雄のおすすめビルドに入っています。
+3219|{name} を使う英雄
+3220|HOK パッチノート {season} — Honor of Kings の調整 | {site}
+3221|まず大会の試合：各レーンで大会3か月分に{count}回以上使われた英雄をスコア（勝率を50 %に寄せ、最近の試合ほど重視）で並べます。最高がSS、最低がD、その間のティアは差を均等に分け合います。
+3222|サイトにある最後の大会試合は {date} に行われました。このリストはそれまでの3か月が対象です。
+3223|各レーンの Honor of Kings Global 最強英雄を SS から D まで：大会の試合で分類し、試合数が少なすぎる英雄は編集部が評価。
+3224|{hero} は {count, plural, other {# 試合の大会戦}}のうち {rate} に勝利しています。
+3225|この順番です：{heroes}。リストは大会の試合にもとづいています。
+3226|大会の試合による各レーンの最強英雄：
+3227|HOK API — 開発者向け Honor of Kings データ | {site}
+3228|Honor of Kings Global の英雄、アイテム、アルカナ、ティアリスト、大会ドラフトをあなたのプログラムで、または MCP 経由で Claude、ChatGPT、Cursor で。
+3229|{site} — Honor of Kings のドラフトとティアリスト
+3230|HOK 英雄 — Honor of Kings のビルド、スキル、レーン | {site}
+3231|HOK ティアリスト — Honor of Kings レーン別最強英雄 | {site}
+3232|Honor of Kings Global の全レーンのティアリスト（SS〜D）：大会の試合で分類し、試合数が少なすぎる英雄は編集部が評価。
+3233|HOK ドラフトシミュレーター — 無料の Honor of Kings バン＆ピック | {site}
+3234|HOK トレーニング — Honor of Kings の反射神経とコンボ | {site}
+3235|HOK 反射神経トレーニング — Honor of Kings の反応練習 | {site}
+3236|HOK アルカナ — Honor of Kings の赤・青・緑 | {site}
+3237|HOK メタ — Honor of Kings の大会最強ドラフト | {site}
+3238|HOK メタ英雄 — Honor of Kings のピック率・バン率・勝率 | {site}
+3239|HOK {lane} ティアリスト {when} — Honor of Kings | {site}
+3240|HOK ティアリスト {when} — Honor of Kings | {site}
+3241|Honor of Kings で {name} のカウンター：{counters}。
+3242|{name} が強い相手：{beats}。
+3243|大会 {count} 試合より。
+3244|Honor of Kings {season} パッチノート：{count, plural, other {英雄の調整 # 件}}、強化と弱体化を変更前後の数値つきで。最新：{date}。
+3245|スキル、動画、パッチ履歴。
+3246|Honor of Kings {lane} ティアリスト、{when}：トップは {heroes}。
+3247|Honor of Kings ティアリスト、{when}：トップは {heroes}。
+3248|全英雄を SS から D まで、大会の試合で分類。
+3187|{name} のカウンター、得意な相手、相性の良い英雄を大会の試合から。

@@ -3012,3 +3012,70 @@
 3177|本站统计数据所依据的赛事对局。
 3179|显示全部（{count}）
 3178|对手、选人顺序和变体
+3180|Honor of Kings 中谁克制 {name}？
+3181|{enemy} 在赛事中对阵 {name} 的胜率为 {rate}。
+3182|{name} 打谁更强？
+3183|谁和 {name} 搭配好？
+3184|其他英雄的克制关系
+3185|{name} 克制
+3186|最能击败 {name} 的是 {counters}。{name} 打 {beats} 更强。
+3187|根据赛事对局：谁能击败 {name}、它能击败谁、和谁一起赢。
+3188|{name}：技能与出装
+3189|{name} 的赛事出场太少，还看不出谁克制它。
+3190|谁能击败 {name}
+3191|对阵 {name} 时可选的英雄：各自的胜率。
+3192|的对局获胜
+3193|{name} 能击败谁
+3194|适合用 {name} 对阵的英雄：{name} 的胜率。
+3195|{name} 的最佳搭档
+3196|与 {name} 同队：一起获胜的比例。
+3197|本站录入的 {from} 至 {to} 的全部赛事对局。交手少于 {count} 次的英雄不计入，最可靠的胜率排在前面。
+3198|{name} 克制 — HOK Honor of Kings 对位 | {site}
+3199|继续阅读
+3200|试试 {name} 的出装
+3201|本赛季更新说明
+3202|赛季
+3203|HOK 更新说明 {season}
+3204|HOK 更新说明
+3205|Honor of Kings Global 平衡性调整，逐个英雄查看：谁被加强或削弱，附改动前后的数值。
+3207|HOK 克制 — 谁能击败每位 Honor of Kings 英雄 | {site}
+3208|HOK 更新说明 — Honor of Kings 加强与削弱 | {site}
+3209|赛季必须是数字。
+3210|该赛季没有已知的平衡性调整。
+3212|Honor of Kings Global 每个赛季的平衡性调整，逐个英雄查看：加强、削弱与重做，附改动前后的数值。
+3214|HOK {name} — Honor of Kings 装备属性 | {site}
+3215|{name} 在 Honor of Kings 中售价 {price} 金币。
+3216|提供 {stats}。
+3217|可合成 {items}。
+3250|出现在 {heroes} 的推荐出装中。
+3249|出现在 {count} 位英雄的推荐出装中，例如 {heroes}。
+3219|使用 {name} 的英雄
+3220|HOK 更新说明 {season} — Honor of Kings 调整 | {site}
+3221|赛事对局优先：每条分路中，三个月赛事里出场至少 {count} 次的英雄按评分排序（胜率向 50 % 收拢，近期对局权重更高）。最好的为 SS，最差的为 D，中间的梯度平分差距。
+3222|本站最近一场赛事对局在 {date} 进行。榜单涵盖此前的三个月。
+3223|Honor of Kings Global 各分路最强英雄，从 SS 到 D：依据赛事对局评定，出场太少的英雄由编辑评定。
+3224|{hero} 在 {count, plural, other {# 场赛事对局}}中胜率 {rate}。
+3225|依次为：{heroes}。榜单来自赛事对局。
+3226|根据赛事对局，各分路最强英雄：
+3227|HOK API — 面向开发者的 Honor of Kings 数据 | {site}
+3228|在你的程序中使用 Honor of Kings Global 的英雄、装备、铭文、梯度榜和赛事 BP 数据，或通过 MCP 在 Claude、ChatGPT 和 Cursor 中使用。
+3229|{site} — Honor of Kings BP 与梯度榜
+3230|HOK 英雄 — Honor of Kings 出装、技能与分路 | {site}
+3231|HOK 梯度榜 — Honor of Kings 各分路最强英雄 | {site}
+3232|Honor of Kings Global 各分路梯度榜（SS 到 D）：依据赛事对局评定，出场太少的英雄由编辑评定。
+3233|HOK BP 模拟器 — 免费的 Honor of Kings 禁选模拟 | {site}
+3234|HOK 训练 — Honor of Kings 反应、连招与大局观 | {site}
+3235|HOK 反应训练 — Honor of Kings 反应练习 | {site}
+3236|HOK 铭文 — Honor of Kings 红、蓝、绿铭文 | {site}
+3237|HOK 版本强势 — Honor of Kings 最佳赛事阵容 | {site}
+3238|HOK 版本英雄 — Honor of Kings 选取率、禁用率与胜率 | {site}
+3239|HOK {lane} 梯度榜 {when} — Honor of Kings | {site}
+3240|HOK 梯度榜 {when} — Honor of Kings | {site}
+3241|Honor of Kings 中克制 {name} 的英雄：{counters}。
+3242|{name} 打 {beats} 更强。
+3243|来自 {count} 场赛事对局。
+3244|Honor of Kings {season} 更新说明：{count, plural, other {# 项英雄调整}}，加强与削弱附改动前后的数值。最近一次：{date}。
+3245|技能、视频与版本更新记录。
+3246|Honor of Kings {lane} 梯度榜，{when}：{heroes} 领先。
+3247|Honor of Kings 梯度榜，{when}：{heroes} 领先。
+3248|全部英雄从 SS 到 D，依据赛事对局排名。

@@ -5,6 +5,7 @@ import { heroTitleKey } from "../../../shared/hero-title.js";
 import { SITE_NAME } from "../../../shared/routes.js";
 import { currentTierList, heroTiers } from "../../features/tier-lists/public-tier-list-service.js";
 import { tr } from "../server-i18n.js";
+import { wholeSentences } from "./page-description.js";
 
 /** Picks and wins of a hero in every tournament game that was entered. */
 export function tournamentRecord(games, heroId) {
@@ -31,11 +32,11 @@ export async function describeHero(ctx, hero, language, say) {
   ]);
   const record = tournamentRecord(games, hero.id);
   const sentences = [
-    say(
-      language,
-      "{name} in Honor of Kings Global: {roles} hero for {lanes}. Skills with videos, artwork and full patch history.",
-      { name, roles: hero.roles.join(" / "), lanes }
-    )
+    say(language, "{name} in Honor of Kings: {roles} for {lanes}.", {
+      name,
+      roles: hero.roles.join(" / "),
+      lanes
+    })
   ];
   const tiers = list ? heroTiers(list, hero.id, hero.lanes) : { ratings: {} };
   const [lane, tier] = Object.entries(tiers.ratings)[0] ?? [];
@@ -52,6 +53,7 @@ export async function describeHero(ctx, hero, language, say) {
       })
     );
   }
+  sentences.push(tr(language, "Skills, videos and patch history."));
   return {
     status: 200,
     index: true,
@@ -61,7 +63,7 @@ export async function describeHero(ctx, hero, language, say) {
       name: hero.name,
       site: SITE_NAME
     }),
-    description: sentences.join(" ").slice(0, 300),
+    description: wholeSentences(sentences),
     image: hero.image,
     heroName: hero.name,
     aliases: hero.aliases ?? []

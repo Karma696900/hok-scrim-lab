@@ -53,6 +53,8 @@ test("sitemap.xml declares the image namespace and the cover of each hero page",
     competitiveSummary: async () => ({}),
     listOfficialTierLists: async () => [],
     heroChangeDays: async () => ({}),
+    heroAdjustments: async () => ({}),
+    rememberCompetitive: async () => [],
     heroCovers: async () => COVERS
   };
   const { sitemap } = createSeoHandlers({

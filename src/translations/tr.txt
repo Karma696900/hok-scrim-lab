@@ -3012,3 +3012,70 @@
 3177|Sitedeki istatistiklerin kaynağı olan turnuva maçları.
 3179|Tümünü göster ({count})
 3178|Rakipler, seçim sırası ve varyantlar
+3180|Honor of Kings'te {name} kahramanına kim counter atar?
+3181|{enemy}, {name} karşısındaki turnuva maçlarının {rate} kadarını kazanıyor.
+3182|{name} kime karşı güçlü?
+3183|{name} kiminle iyi oynar?
+3184|Diğer kahramanların counter'ları
+3185|{name} counter'ları
+3186|{name} kahramanını en çok yenenler: {counters}. {name} şunlara karşı güçlü: {beats}.
+3187|Turnuva maçlarına göre {name} kahramanını kim yener, o kimi yener ve kiminle kazanır.
+3188|{name}: yetenekler ve buildler
+3189|{name}, counter'larını söylemeye yetecek kadar turnuvada oynanmadı.
+3190|{name} kahramanını kim yener
+3191|{name} karşısında seçilecek kahramanlar: her biri ne sıklıkla kazandı.
+3192|kazanılan maçlar
+3193|{name} kimi yener
+3194|{name} şu kahramanlara karşı seçilir: {name} ne sıklıkla kazandı.
+3195|{name} için en iyi takım arkadaşları
+3196|{name} ile aynı tarafta: birlikte ne sıklıkla kazandılar.
+3197|Siteye {from} ile {to} arasında girilen tüm turnuva maçları. {count} kereden az karşılaşılan kahraman sayılmaz, en güvenilir oranlar önce gelir.
+3198|{name} counter'ları — HOK Honor of Kings eşleşmeleri | {site}
+3199|Okumaya devam et
+3200|{name} için bir build dene
+3201|Sezonun yama notları
+3202|Sezonlar
+3203|HOK yama notları {season}
+3204|HOK yama notları
+3205|Honor of Kings Global denge değişiklikleri, kahraman kahraman: ne güçlendirildi, ne zayıflatıldı, önceki ve sonraki sayılarla.
+3207|HOK counter'lar — Honor of Kings kahramanını kim yener | {site}
+3208|HOK yama notları — Honor of Kings buff ve nerf'leri | {site}
+3209|Sezon bir sayı olmalı.
+3210|Bu sezon için bilinen bir denge değişikliği yok.
+3212|Her Honor of Kings Global sezonunun denge değişiklikleri, kahraman kahraman: buff, nerf ve yenilemeler, önceki ve sonraki sayılarla.
+3214|HOK {name} — Honor of Kings eşyası | {site}
+3215|{name}, Honor of Kings'te {price} altın tutar.
+3216|Şunları verir: {stats}.
+3217|Şunlara dönüşür: {items}.
+3250|Şu kahramanların önerilen buildinde: {heroes}.
+3249|{count} kahramanın önerilen buildinde, örneğin {heroes}.
+3219|{name} kullanan kahramanlar
+3220|HOK yama notları {season} — Honor of Kings | {site}
+3221|Önce turnuva maçları: her koridorda üç aylık turnuvalarda en az {count} kez oynanan kahramanlar bir puana göre sıralanır (kazanma oranı %50'ye çekilir, yakın tarihli maçlar daha ağırdır). En iyisi SS, en kötüsü D; aradaki tier'lar farkı eşit paylaşır.
+3222|Sitedeki son turnuva maçı {date} tarihinde oynandı. Liste ondan önceki üç ayı kapsar.
+3223|Her koridorun en iyi Honor of Kings Global kahramanları, SS'den D'ye: turnuva maçlarına göre, az oynanan kahramanlar için editörlere göre.
+3224|{hero}, {count, plural, one {# turnuva maçının} other {# turnuva maçının}} {rate} kadarını kazandı.
+3225|Şu sırayla: {heroes}. Liste turnuva maçlarından gelir.
+3226|Turnuva maçlarına göre her koridorun en iyi kahramanı:
+3227|HOK API — geliştiriciler için Honor of Kings verileri | {site}
+3228|Honor of Kings Global kahramanları, eşyaları, arkanaları, tier listesi ve turnuva draftları programlarınızda ya da MCP ile Claude, ChatGPT ve Cursor'da.
+3229|{site} — Honor of Kings draft ve tier listeleri
+3230|HOK kahramanları — Honor of Kings build ve yetenekleri | {site}
+3231|HOK tier listesi — en iyi Honor of Kings kahramanları | {site}
+3232|Her koridor için Honor of Kings Global tier listesi, SS'den D'ye: turnuva maçlarına göre, az oynanan kahramanlar için editörlere göre.
+3233|HOK draft simülatörü — ücretsiz Honor of Kings ban ve pick | {site}
+3234|HOK antrenmanı — Honor of Kings refleks, kombo ve makro | {site}
+3235|HOK refleks antrenmanı — Honor of Kings egzersizleri | {site}
+3236|HOK arkana — Honor of Kings kırmızı, mavi ve yeşil | {site}
+3237|HOK meta — en iyi Honor of Kings turnuva draftları | {site}
+3238|HOK meta kahramanları — Honor of Kings pick ve ban oranı | {site}
+3239|HOK {lane} tier listesi {when} — Honor of Kings | {site}
+3240|HOK tier listesi {when} — Honor of Kings | {site}
+3241|Honor of Kings'te {name} counter'ları: {counters}.
+3242|{name} şunlara karşı güçlü: {beats}.
+3243|{count} turnuva maçına göre.
+3244|Honor of Kings {season} yama notları: {count, plural, one {# kahraman değişikliği} other {# kahraman değişikliği}}, önceki ve sonraki sayılarla buff ve nerf'ler. Sonuncusu: {date}.
+3245|Yetenekler, videolar ve yama geçmişi.
+3246|Honor of Kings {lane} tier listesi, {when}: zirvede {heroes}.
+3247|Honor of Kings tier listesi, {when}: zirvede {heroes}.
+3248|SS'den D'ye tüm kahramanlar, turnuva maçlarına göre.

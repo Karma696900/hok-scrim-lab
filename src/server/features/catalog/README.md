@@ -30,6 +30,7 @@ Ce dossier est une tranche du serveur : ses routes, ses règles et ses requêtes
 | `catalog-store.js` | Les requêtes à la base de données. |
 | `conditions.js` |  |
 | `fields.js` |  |
+| `piece-uses.js` | Which heroes have each item, arcana and spell in their recommended build (GET /api/catalog/uses). |
 | `usage.js` |  |
 
 ## Tests

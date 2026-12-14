@@ -3012,3 +3012,70 @@
 3177|사이트 통계의 바탕이 되는 대회 경기.
 3179|모두 보기 ({count})
 3178|상대, 픽 순서, 변형
+3180|Honor of Kings에서 {name}의 카운터는?
+3181|{enemy}의 {name} 상대 대회 승률은 {rate}입니다.
+3182|{name}은(는) 누구에게 강한가요?
+3183|{name}와(과) 잘 맞는 영웅은?
+3184|다른 영웅의 카운터
+3185|{name} 카운터
+3186|{name}을(를) 가장 많이 이긴 영웅: {counters}. {name}이(가) 강한 상대: {beats}.
+3187|대회 경기로 본 {name}의 카운터, 유리한 상대, 잘 맞는 동료.
+3188|{name}: 스킬과 빌드
+3189|{name}은(는) 대회 출전이 적어 카운터를 알려 드릴 수 없습니다.
+3190|{name}을(를) 이기는 영웅
+3191|{name} 상대로 고를 영웅: 각 영웅의 승률.
+3192|경기 승리
+3193|{name}이(가) 이기는 영웅
+3194|{name}을(를) 고르기 좋은 상대: {name}의 승률.
+3195|{name} 최고의 동료
+3196|{name}와(과) 같은 편: 함께 이긴 비율.
+3197|{from}부터 {to}까지 사이트에 등록된 모든 대회 경기입니다. {count}번 미만으로 만난 영웅은 제외하며, 가장 확실한 승률부터 보여 줍니다.
+3198|{name} 카운터 — HOK Honor of Kings 상성 | {site}
+3199|이어서 읽기
+3200|{name} 빌드 시험하기
+3201|이번 시즌 패치 노트
+3202|시즌
+3203|HOK 패치 노트 {season}
+3204|HOK 패치 노트
+3205|Honor of Kings Global 밸런스 변경을 영웅별로: 무엇이 상향 또는 하향되었는지 전후 수치와 함께.
+3207|HOK 카운터 — Honor of Kings 영웅별 천적 | {site}
+3208|HOK 패치 노트 — Honor of Kings 상향과 하향 | {site}
+3209|시즌은 숫자여야 합니다.
+3210|이 시즌에 알려진 밸런스 변경이 없습니다.
+3212|Honor of Kings Global 모든 시즌의 밸런스 변경을 영웅별로: 상향, 하향, 리워크를 전후 수치와 함께.
+3214|HOK {name} — Honor of Kings 아이템 | {site}
+3215|{name}의 가격은 Honor of Kings에서 {price}골드입니다.
+3216|효과: {stats}.
+3217|상위 아이템: {items}.
+3250|{heroes}의 추천 빌드에 들어갑니다.
+3249|{heroes} 등 영웅 {count}명의 추천 빌드에 들어갑니다.
+3219|{name}을(를) 쓰는 영웅
+3220|HOK 패치 노트 {season} — Honor of Kings 변경 | {site}
+3221|대회 경기가 우선입니다. 각 라인에서 대회 3개월 동안 {count}회 이상 사용된 영웅을 점수(승률을 50 %쪽으로 보정, 최근 경기에 더 큰 비중)로 정렬합니다. 최고가 SS, 최저가 D이며, 그 사이 티어는 차이를 균등하게 나눕니다.
+3222|사이트의 마지막 대회 경기는 {date}에 열렸습니다. 이 목록은 그 이전 3개월을 다룹니다.
+3223|각 라인의 Honor of Kings Global 최고 영웅을 SS부터 D까지: 대회 경기 기준, 경기 수가 너무 적은 영웅은 편집진 평가.
+3224|{hero}는 {count, plural, other {대회 경기 #번}} 중 {rate}를 이겼습니다.
+3225|순서는 {heroes}입니다. 목록은 대회 경기에서 나옵니다.
+3226|대회 경기 기준 라인별 최고의 영웅:
+3227|HOK API — 개발자를 위한 Honor of Kings 데이터 | {site}
+3228|Honor of Kings Global의 영웅, 아이템, 아르카나, 티어 리스트, 대회 드래프트를 내 프로그램에서, 또는 MCP로 Claude, ChatGPT, Cursor에서.
+3229|{site} — Honor of Kings 드래프트와 티어 리스트
+3230|HOK 영웅 — Honor of Kings 빌드, 스킬, 라인 | {site}
+3231|HOK 티어 리스트 — Honor of Kings 라인별 최고 영웅 | {site}
+3232|라인별 Honor of Kings Global 티어 리스트(SS~D): 대회 경기 기준, 경기 수가 너무 적은 영웅은 편집진 평가.
+3233|HOK 드래프트 시뮬레이터 — 무료 Honor of Kings 밴픽 | {site}
+3234|HOK 훈련 — Honor of Kings 반응 속도, 콤보, 운영 | {site}
+3235|HOK 반응 속도 훈련 — Honor of Kings 연습 | {site}
+3236|HOK 아르카나 — Honor of Kings 빨강, 파랑, 초록 | {site}
+3237|HOK 메타 — Honor of Kings 최고의 대회 드래프트 | {site}
+3238|HOK 메타 영웅 — Honor of Kings 픽률, 밴률, 승률 | {site}
+3239|HOK {lane} 티어 리스트 {when} — Honor of Kings | {site}
+3240|HOK 티어 리스트 {when} — Honor of Kings | {site}
+3241|Honor of Kings {name} 카운터: {counters}.
+3242|{name}이(가) 강한 상대: {beats}.
+3243|대회 {count}경기 기준.
+3244|Honor of Kings {season} 패치 노트: {count, plural, other {영웅 변경 #건}}, 전후 수치가 있는 상향과 하향. 최근: {date}.
+3245|스킬, 영상, 패치 기록.
+3246|Honor of Kings {lane} 티어 리스트, {when}: 선두는 {heroes}.
+3247|Honor of Kings 티어 리스트, {when}: 선두는 {heroes}.
+3248|SS부터 D까지 모든 영웅, 대회 경기 기준.

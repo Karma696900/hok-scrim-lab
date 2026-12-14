@@ -58,6 +58,10 @@ export const loadHeroes = lazy(
   () => import("../features/heroes/hero-pages.js"),
   (module, parts) => module.createHeroesPages(parts)
 );
+export const loadHeroGuides = lazy(
+  () => import("../features/heroes/guide-pages.js"),
+  (module, parts) => module.createHeroGuides(parts)
+);
 export const loadTeams = lazy(
   () => import("../features/teams/team-page.js"),
   (module, parts) => module.createTeamsPage(parts)

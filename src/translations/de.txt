@@ -3012,3 +3012,70 @@
 3177|Die Turnierspiele, aus denen die Statistiken der Seite entstehen.
 3179|Alle anzeigen ({count})
 3178|Gegner, Pick-Reihenfolge und Varianten
+3180|Wer kontert {name} in Honor of Kings?
+3181|{enemy} gewinnt {rate} seiner Turnierspiele gegen {name}.
+3182|Gegen wen ist {name} stark?
+3183|Mit wem spielt {name} gut?
+3184|Konter der anderen Helden
+3185|{name}-Konter
+3186|{counters} schlagen {name} am häufigsten. {name} ist stark gegen {beats}.
+3188|{name}: Fähigkeiten und Builds
+3189|{name} wurde in Turnieren zu selten gespielt, um Konter zu nennen.
+3190|Wer {name} schlägt
+3191|Die Helden gegen {name}: wie oft jeder gewonnen hat.
+3192|der Spiele gewonnen
+3193|Wen {name} schlägt
+3194|Die Helden, gegen die man {name} wählt: wie oft {name} gewonnen hat.
+3195|Die besten Partner von {name}
+3196|Auf derselben Seite wie {name}: wie oft sie zusammen gewonnen haben.
+3197|Alle auf der Seite eingetragenen Turnierspiele vom {from} bis {to}. Ein Held mit weniger als {count} Begegnungen fehlt, und die sichersten Quoten stehen zuerst.
+3198|{name}-Konter — HOK Honor of Kings Matchups | {site}
+3199|Weiterlesen
+3200|Einen Build für {name} testen
+3201|Patchnotes der Saison
+3202|Saisons
+3203|HOK Patchnotes {season}
+3204|HOK Patchnotes
+3205|Die Balance-Änderungen von Honor of Kings Global, Held für Held: was gestärkt oder geschwächt wurde, mit den Zahlen vorher und nachher.
+3207|HOK Konter — wer jeden Honor of Kings Helden schlägt | {site}
+3208|HOK Patchnotes — Buffs und Nerfs in Honor of Kings | {site}
+3209|Die Saison muss eine Zahl sein.
+3210|Für diese Saison ist keine Balance-Änderung bekannt.
+3212|Die Balance-Änderungen jeder Saison von Honor of Kings Global, Held für Held: Buffs, Nerfs und Reworks mit den Zahlen vorher und nachher.
+3214|HOK {name} — Honor of Kings Item | {site}
+3215|{name} kostet {price} Gold in Honor of Kings.
+3216|Es gibt {stats}.
+3217|Daraus entsteht {items}.
+3250|Im empfohlenen Build von {heroes}.
+3249|Im empfohlenen Build von {count} Helden, zum Beispiel {heroes}.
+3219|Helden, die {name} nutzen
+3220|HOK Patchnotes {season} — Honor of Kings Änderungen | {site}
+3221|Zuerst die Turnierspiele: In jeder Lane werden die Helden, die in drei Turniermonaten mindestens {count}-mal gespielt wurden, nach einer Wertung sortiert (Siegquote Richtung 50 % gezogen, neuere Spiele zählen mehr). Der beste ist SS, der schlechteste D, die Tiers dazwischen teilen den Abstand gleichmäßig.
+3222|Das letzte Turnierspiel auf der Seite wurde am {date} gespielt. Die Liste umfasst die drei Monate davor.
+3223|Die besten Helden von Honor of Kings Global in jeder Lane, von SS bis D: nach Turnierspielen, und von der Redaktion für zu selten gespielte Helden.
+3224|{hero} hat {rate} von {count, plural, one {# Turnierspiel} other {# Turnierspielen}} gewonnen.
+3225|In dieser Reihenfolge: {heroes}. Die Liste stammt aus Turnierspielen.
+3226|Der beste Held jeder Lane, nach Turnierspielen:
+3227|HOK API — Honor of Kings Daten für Entwickler | {site}
+3228|Helden, Items, Arkana, Tierliste und Turnier-Drafts von Honor of Kings Global in deinen Programmen oder per MCP in Claude, ChatGPT und Cursor.
+3229|{site} — Honor of Kings Drafts und Tierlisten
+3230|HOK Helden — Honor of Kings Builds und Fähigkeiten | {site}
+3231|HOK Tierliste — beste Honor of Kings Helden je Lane | {site}
+3232|Die Honor of Kings Global Tierliste jeder Lane, von SS bis D: nach Turnierspielen, und von der Redaktion für zu selten gespielte Helden.
+3233|HOK Draft-Simulator — Honor of Kings Ban & Pick, gratis | {site}
+3234|HOK Training — Honor of Kings Reflexe, Combos und Makro | {site}
+3235|HOK Reflextraining — Honor of Kings Reaktionsübungen | {site}
+3236|HOK Arkana — rot, blau und grün in Honor of Kings | {site}
+3237|HOK Meta — beste Turnier-Drafts in Honor of Kings | {site}
+3238|HOK Meta-Helden — Honor of Kings Pick-, Ban-, Siegquoten | {site}
+3239|HOK {lane} Tierliste {when} — Honor of Kings | {site}
+3240|HOK Tierliste {when} — Honor of Kings | {site}
+3241|Wer {name} in Honor of Kings kontert: {counters}.
+3242|{name} ist stark gegen {beats}.
+3243|Aus {count} Turnierspielen.
+3244|Honor of Kings {season} Patchnotes: {count, plural, one {# Heldenänderung} other {# Heldenänderungen}}, Buffs und Nerfs mit den Zahlen vorher und nachher. Zuletzt: {date}.
+3245|Fähigkeiten, Videos und Patch-Verlauf.
+3246|Honor of Kings {lane} Tierliste, {when}: {heroes} ganz oben.
+3247|Honor of Kings Tierliste, {when}: {heroes} ganz oben.
+3248|Alle Helden von SS bis D, nach Turnierspielen.
+3187|Konter, gute Gegner und beste Partner von {name}, aus Turnierspielen.

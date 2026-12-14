@@ -171,13 +171,13 @@ describe("the title of the public tier list", () => {
     const all = await page(withSeason, "/tier-list");
     const jungle = await page(withSeason, "/tier-list/jungle");
     assert.match(all.title, /^HOK Tier List Season 15 \(/);
-    assert.match(jungle.title, /^HOK Jungle Tier List Season 15 \(/);
-    assert.match(all.description, /^Honor of Kings tier list for Season 15 \(/);
+    assert.match(jungle.title, /^HOK Jungle Tier List Season 15 — Honor of Kings/);
+    assert.match(all.description, /^Honor of Kings tier list, Season 15 \(/);
   });
 
   test("without a known season, says the month alone", async () => {
     const all = await page(tierStore, "/tier-list");
-    assert.match(all.title, /^HOK Tier List \(/);
+    assert.match(all.title, /^HOK Tier List \w+ \d{4} — Honor of Kings/);
     assert.doesNotMatch(all.title, /Season/);
   });
 });
@@ -192,5 +192,30 @@ describe("the title of a Flowborn page", () => {
     const hero = { id: 581, name: "Flowborn (Tank)", lanes: ["Clash Lane"], roles: ["Tank"] };
     const info = await describeHero({ store, bannerSrcset: async () => "" }, hero, "en", say);
     assert.match(info.title, /^Flowborn \(Tank\)/);
+  });
+
+  test("the description of a hero says what players look for first, whole, in the room of a search result", async () => {
+    const games = Array.from({ length: 40 }, (_, index) => ({
+      blueTeam: "A",
+      redTeam: "B",
+      winner: index < 22 ? "A" : "B",
+      picks: { blue: ["7"], red: ["8"] }
+    }));
+    const store = {
+      listBuildSets: async () => [],
+      competitiveGames: async () => games,
+      readHeroes: async () => []
+    };
+    const hero = { id: "7", name: "Arli", lanes: ["Farm Lane"], roles: ["Marksman"] };
+    const { description } = await describeHero(
+      { store, bannerSrcset: async () => "" },
+      hero,
+      "en",
+      say
+    );
+    assert.equal(
+      description,
+      "Arli in Honor of Kings: Marksman for Farm Lane. Tournament win rate: 55 % over 40 games. Skills, videos and patch history."
+    );
   });
 });

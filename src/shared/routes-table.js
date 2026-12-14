@@ -2,6 +2,7 @@
 import { message } from "./routes-shared.js";
 import { API_ROUTES } from "./routes-table-api.js";
 import { CASINO_ROUTES } from "./routes-table-casino.js";
+import { GUIDE_ROUTES } from "./routes-table-guides.js";
 import { ACCOUNT_ROUTES } from "./routes-table-account.js";
 
 export const ROUTES = [
@@ -9,7 +10,7 @@ export const ROUTES = [
     pattern: /^\/$/,
     view: "home",
     index: true,
-    title: message("{site} — HOK Honor of Kings draft simulator, scrims and tier list"),
+    title: message("{site} — Honor of Kings drafts and tier lists"),
     description: message(
       "Free Honor of Kings Global draft simulator: competitive ban and pick, scrim series, tier lists per lane and hero guides with skills and patch history."
     )
@@ -18,13 +19,14 @@ export const ROUTES = [
     pattern: /^\/heroes$/,
     view: "heroes",
     index: true,
-    title: message("HOK heroes — every Honor of Kings hero, skills, builds and lanes | {site}"),
+    title: message("HOK heroes — Honor of Kings builds, skills and lanes | {site}"),
     description: message(
       "Every Honor of Kings Global hero with lane, class, skills, videos, artwork and balance changes from the official Camp data."
     )
   },
   // a hero: /heroes/agudo (its name, shared/hero-slug.js); the old address with its number is sent on to it for good
   { pattern: /^\/heroes\/([a-z0-9-]{1,60})$/, view: "hero", index: true, param: "heroId" },
+  ...GUIDE_ROUTES,
   {
     // the public tier list: every lane, or one (the address ends with its slug); the server adds the month
     // to the title (page-handler-parts.js)
@@ -32,9 +34,9 @@ export const ROUTES = [
     view: "tier-list",
     index: true,
     param: "section",
-    title: message("HOK Tier List — best Honor of Kings heroes for every lane | {site}"),
+    title: message("HOK Tier List — best Honor of Kings heroes by lane | {site}"),
     description: message(
-      "The Honor of Kings Global tier list of every lane, from SS to D: ranked by the tournament games of the last three months, and by the editors for the heroes played too little."
+      "The Honor of Kings Global tier list of every lane, from SS to D: ranked by tournament games, and by the editors for the heroes played too little."
     )
   },
   {
@@ -50,7 +52,7 @@ export const ROUTES = [
     pattern: /^\/scrims$/,
     view: "scrims",
     index: true,
-    title: message("HOK Draft Simulator — free Honor of Kings ban and pick, scrims | {site}"),
+    title: message("HOK Draft Simulator — free Honor of Kings ban and pick | {site}"),
     description: message(
       "Free Honor of Kings draft simulator: Global Ban & Pick, Classic and Free For All, with or without a timer, no account. Run scrims and keep every game."
     )
@@ -69,13 +71,13 @@ export const ROUTES = [
     view: "training",
     index: true,
     param: "section",
-    title: message("HOK training — Honor of Kings combos, reflexes and map situations | {site}"),
+    title: message("HOK training — Honor of Kings reflexes, combos and macro | {site}"),
     description: message(
       "Train for Honor of Kings Global: choose the heroes you work on, write down combos and mechanics, test your reflexes and study situations on the map."
     ),
     sections: {
       "/reflex": {
-        title: message("HOK reflex training — Honor of Kings reaction and dodge drills | {site}"),
+        title: message("HOK reflex training — Honor of Kings reaction drills | {site}"),
         description: message(
           "Reflex drills for Honor of Kings Global players: react, dodge and aim against the clock, and see how your times improve."
         )
@@ -204,7 +206,7 @@ export const ROUTES = [
     // the page of one piece of the catalogue: /arcana/12 (the server names it in the title)
     param: "section",
     index: true,
-    title: message("HOK arcana — every Honor of Kings arcana, red, blue and green | {site}"),
+    title: message("HOK arcana — Honor of Kings red, blue and green arcana | {site}"),
     description: message(
       "Every arcana of Honor of Kings Global, red, blue and green, with the stats each one gives."
     )
@@ -235,15 +237,13 @@ export const ROUTES = [
     view: "popular",
     index: true,
     param: "section",
-    title: message("HOK meta — most played and best Honor of Kings tournament drafts | {site}"),
+    title: message("HOK meta — best Honor of Kings tournament drafts | {site}"),
     description: message(
       "The drafts and the heroes that win most and that are played most in Honor of Kings Global tournaments, for each side and each lane."
     ),
     sections: {
       "/heroes": {
-        title: message(
-          "HOK meta heroes — pick rate, ban rate and win rate in Honor of Kings tournaments | {site}"
-        ),
+        title: message("HOK meta heroes — Honor of Kings pick, ban and win rates | {site}"),
         description: message(
           "The Honor of Kings Global heroes of the tournament meta, lane by lane: how often each one is picked and banned, and how often it wins."
         )

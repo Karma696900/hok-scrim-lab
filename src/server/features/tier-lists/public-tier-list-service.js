@@ -1,8 +1,8 @@
-// The public tier list as the site shows it, read from the database: the tournament games of the
-// last three months (like /popular), the editors' ratings, the roster. The same answer feeds the
+// The public tier list as the site shows it, read from the database: the tournament games of the last three months
+// that have some (shared/period.js), the editors' ratings, the roster. The same answer feeds the
 // /tier-list page, the hero page and the editors' page, so a hero has one tier everywhere.
 import { createHash } from "node:crypto";
-import { defaultPeriod } from "../../../shared/period.js";
+import { playedPeriod } from "../../../shared/period.js";
 import { popularHeroes } from "../tournaments/popular.js";
 import { heroFacts } from "../tournaments/popular-facts.js";
 import { SCORE } from "../tournaments/popular-score.js";
@@ -21,7 +21,11 @@ export async function currentTierList(store, today = dayOf(Date.now())) {
     store.listOfficialTierLists(),
     store.readHeroes()
   ]);
-  const { from, to } = defaultPeriod({ today, first: summary.first });
+  const { from, to, stale } = playedPeriod({
+    today,
+    first: summary.first,
+    last: summary.last
+  });
   const versions = [...official].map(([lane, list]) => `${lane}:${list.version}`).join(",");
   const roster = createHash("sha1")
     .update(JSON.stringify(heroes.map(hero => [hero.id, hero.lanes ?? []])))
@@ -40,6 +44,9 @@ export async function currentTierList(store, today = dayOf(Date.now())) {
     const updatedAt = [summary.last, ...ratedOn].filter(Boolean).sort().at(-1) ?? null;
     return {
       period: { from, to },
+      // the day of the last tournament game, and whether it is old enough for the page to say so
+      lastGame: summary.last ?? null,
+      stale,
       minGames: SCORE.minGames,
       totalGames: games.length,
       // the season of the game (15), named by the title and the heading of the page; null when unknown

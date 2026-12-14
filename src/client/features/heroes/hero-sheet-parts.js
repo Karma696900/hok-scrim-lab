@@ -5,6 +5,7 @@ import { responsive } from "../../../shared/media.js";
 import { t } from "../../app/browser-i18n.js";
 import { escapeHtml } from "../../lib/dom.js";
 import { heroHref } from "../../domain/hero-links.js";
+import { state } from "../../app/app-state.js";
 
 /** The words of a description, with the colours Camp gives them (applied after the draw: applyTones). */
 export function toneText(segments) {
@@ -32,17 +33,22 @@ export function skillLabel(skill) {
   return t("Skill {index}", { index: skill.index });
 }
 
+/** The people who can fill what is missing (an administrator, an editor): they are told so, a visitor is not. */
+export const isStaff = () => Boolean(state.auth.user?.isAdmin || state.auth.user?.isEditor);
+
+const missingMark = () => (isStaff() ? `<strong>${t("Data unavailable")}</strong> ` : "");
+
 /**
- * What is not there, in ONE line: the name of the block, "Data unavailable", why, and the action that
+ * What is not there, in ONE line: the name of the block, "Data unavailable" (for the staff), why, and the action that
  * fixes it (if the person can do it). It never takes more room than a line of text.
  */
 export function gapLine(title, reason, action = "") {
-  return `<li class="hs-gap">${icon("info", "i--sm")}<span class="hs-gap__text">${title ? `<b>${escapeHtml(title)}</b>` : ""}<span><strong>${t("Data unavailable")}</strong> ${escapeHtml(reason)}</span></span>${action}</li>`;
+  return `<li class="hs-gap">${icon("info", "i--sm")}<span class="hs-gap__text">${title ? `<b>${escapeHtml(title)}</b>` : ""}<span>${missingMark()}${escapeHtml(reason)}</span></span>${action}</li>`;
 }
 
 /** The same sentence inside a block that has something else to show: one line, no box. */
 export const gapNote = reason =>
-  `<p class="hs-note">${icon("info", "i--sm")}<span><strong>${t("Data unavailable")}</strong> ${escapeHtml(reason)}</span></p>`;
+  `<p class="hs-note">${icon("info", "i--sm")}<span>${missingMark()}${escapeHtml(reason)}</span></p>`;
 
 /** Camp's colours of tags and skills, as a CSS variable (CSSOM: the content policy forbids style attributes). */
 export function applyTones(root) {

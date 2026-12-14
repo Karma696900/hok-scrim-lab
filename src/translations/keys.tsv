@@ -3012,3 +3012,74 @@
 3177	The tournament games the statistics of the site are made from.
 3178	Opponents, pick order and variants
 3179	Show all ({count})
+3180	Who counters {name} in Honor of Kings?
+3181	{enemy} wins {rate} of its tournament games against {name}.
+3182	Who is {name} strong against?
+3183	Who plays well with {name}?
+3184	Counters of the other heroes
+3185	{name} counters
+3186	{counters} beat {name} most. {name} is strong against {beats}.
+3187	Who beats {name}, whom it beats and who it wins with, from tournament games.
+3188	{name}: skills and builds
+3189	{name} was not played enough in tournaments to say who counters it.
+3190	Who beats {name}
+3191	The heroes to pick against {name}: how often each one won.
+3192	of the games won
+3193	Who {name} beats
+3194	The heroes {name} is picked against: how often {name} won.
+3195	The best partners of {name}
+3196	On the same side as {name}: how often they won together.
+3197	Every tournament game entered on the site from {from} to {to}. A hero met fewer than {count} times is left out, and the surest rates come first.
+3198	{name} counters — HOK Honor of Kings matchups | {site}
+3199	Read on
+3200	Try a build for {name}
+3201	Patch notes of the season
+3202	Seasons
+3203	HOK patch notes {season}
+3204	HOK patch notes
+3205	The balance changes of Honor of Kings Global, hero by hero: what was buffed or nerfed, with the numbers before and after.
+3206	HOK patch notes {season} — Honor of Kings buffs and nerfs | {site}
+3207	HOK counters — who beats each Honor of Kings hero | {site}
+3208	HOK patch notes — Honor of Kings buffs and nerfs | {site}
+3209	The season must be a number.
+3210	No balance change is known for this season.
+3211	Who counters {name} in Honor of Kings: {counters}. {name} is strong against {beats}. From {count} tournament games.
+3212	The balance changes of every Honor of Kings Global season, hero by hero: buffs, nerfs and reworks with the numbers before and after.
+3213	Honor of Kings {season} balance changes: {count, plural, one {# hero change} other {# hero changes}}, buffs and nerfs with the numbers before and after, last one on {date}.
+3214	HOK {name} — Honor of Kings item stats | {site}
+3215	{name} costs {price} gold in Honor of Kings.
+3216	It gives {stats}.
+3217	It builds into {items}.
+3218	{count, plural, one {# hero has it in a recommended build: {heroes}.} other {# heroes have it in a recommended build, among them {heroes}.}}
+3219	Heroes who use {name}
+3220	HOK patch notes {season} — Honor of Kings changes | {site}
+3221	Tournament games first: in each lane, the heroes played at least {count} times in three months of tournaments are ranked by a score (their win rate pulled toward 50 %, recent games weighing more). The best is SS, the worst D, and the tiers between share the gap equally.
+3222	The last tournament game on the site was played on {date}. The list covers the three months before it.
+3223	The best Honor of Kings Global heroes of each lane, from SS to D: ranked by tournament games, then by the editors for the heroes played too little.
+3224	{hero} has won {rate} of {count, plural, one {# tournament game} other {# tournament games}}.
+3225	In this order: {heroes}. The list comes from tournament games.
+3226	The best hero of each lane, from tournament games:
+3227	HOK API — Honor of Kings data for developers | {site}
+3228	Honor of Kings Global heroes, items, arcana, tier list and tournament drafts in your programs, or in Claude, ChatGPT and Cursor through MCP.
+3229	{site} — Honor of Kings drafts and tier lists
+3230	HOK heroes — Honor of Kings builds, skills and lanes | {site}
+3231	HOK Tier List — best Honor of Kings heroes by lane | {site}
+3232	The Honor of Kings Global tier list of every lane, from SS to D: ranked by tournament games, and by the editors for the heroes played too little.
+3233	HOK Draft Simulator — free Honor of Kings ban and pick | {site}
+3234	HOK training — Honor of Kings reflexes, combos and macro | {site}
+3235	HOK reflex training — Honor of Kings reaction drills | {site}
+3236	HOK arcana — Honor of Kings red, blue and green arcana | {site}
+3237	HOK meta — best Honor of Kings tournament drafts | {site}
+3238	HOK meta heroes — Honor of Kings pick, ban and win rates | {site}
+3239	HOK {lane} Tier List {when} — Honor of Kings | {site}
+3240	HOK Tier List {when} — Honor of Kings | {site}
+3241	Who counters {name} in Honor of Kings: {counters}.
+3242	{name} is strong against {beats}.
+3243	From {count} tournament games.
+3244	Honor of Kings {season} patch notes: {count, plural, one {# hero change} other {# hero changes}}, buffs and nerfs with the numbers before and after. Last one: {date}.
+3245	Skills, videos and patch history.
+3246	Honor of Kings {lane} tier list, {when}: {heroes} on top.
+3247	Honor of Kings tier list, {when}: {heroes} on top.
+3248	Every hero from SS to D, ranked by tournament games.
+3249	In the recommended build of {count} heroes, such as {heroes}.
+3250	In the recommended build of {heroes}.

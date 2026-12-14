@@ -104,6 +104,7 @@ const EXPECTED = {
   "DELETE /builds/:heroId/:variant": "editor",
   "PUT /builds/:heroId/:variant": "editor",
   "GET /catalog": "open",
+  "GET /catalog/uses": "open",
   "GET /catalog/:family": "open",
   "GET /catalog/:family/:id": "open",
   "GET /combos": "editor",
@@ -121,6 +122,8 @@ const EXPECTED = {
   "GET /heroes": "open",
   "GET /heroes/:id": "open",
   "GET /heroes/:id/scrims": "open",
+  "GET /heroes/:id/matchups": "open",
+  "GET /patch-notes": "open",
   // the bots server only, with the shared secret: every person is refused (403), the class that says so is member
   "POST /internal/api-keys/verify": "member",
   "POST /internal/simulation/games": "member",

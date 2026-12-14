@@ -85,6 +85,42 @@ export function heroChangeDays(ctx) {
 }
 
 /**
+ * The balance changes of every hero, from its Camp sheet: { heroId: adjustments }. In the language asked for when Camp's
+ * copy has been fetched for the hero, else in English. Kept 30 s like the games.
+ */
+export function heroAdjustments(ctx, lang = "en") {
+  return ctx.cache.remember(`hero-adjustments|${lang}`, async () => {
+    const out = {};
+    const collect = rows => {
+      for (const row of rows) {
+        const list = typeof row.changes === "string" ? JSON.parse(row.changes) : row.changes;
+        if (Array.isArray(list) && (list.length || !out[row.hero_id])) {
+          out[row.hero_id] = list;
+        }
+      }
+    };
+    collect(
+      (
+        await ctx.pool.query(
+          "SELECT hero_id, JSON_EXTRACT(data_json, '$.adjustments') AS changes FROM hero_details"
+        )
+      )[0]
+    );
+    if (lang !== "en") {
+      collect(
+        (
+          await ctx.pool.execute(
+            "SELECT hero_id, JSON_EXTRACT(data_json, '$.adjustments') AS changes FROM hero_details_i18n WHERE lang = ?",
+            [lang]
+          )
+        )[0]
+      );
+    }
+    return out;
+  });
+}
+
+/**
  * The season of the game today (15 for "S15"), from the seasons the Camp sheets give their balance changes; null when
  * none is known. Kept 30 s like the games.
  */
@@ -109,5 +145,6 @@ export const onView = {
   competitiveSummary,
   rememberCompetitive,
   heroChangeDays,
+  heroAdjustments,
   currentSeason
 };

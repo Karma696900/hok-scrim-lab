@@ -22,6 +22,7 @@ Ce dossier est une tranche du serveur : ses routes, ses règles et ses requêtes
 | `hero-store-metadata-roster.js` | hero store, metadata roster: readMetadata, writeMetadata, readHeroes, saveHeroes. |
 | `hero-store-other-names.js` | hero store, other names: listHeroAliases, addHeroAlias, removeHeroAlias. |
 | `hero-store.js` | Les requêtes à la base de données. |
+| `patch-notes.js` | The changes of every hero put together by season and by day (GET /api/patch-notes). |
 | `sync/details-sync-parts.js` | details sync, small helpers: execute, drain, isRunning, requestHero, and 2 more. |
 | `sync/details-sync.js` |  |
 | `sync/hero-sync.js` |  |

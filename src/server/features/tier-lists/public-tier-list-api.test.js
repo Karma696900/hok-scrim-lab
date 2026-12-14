@@ -66,6 +66,7 @@ describe("the public tier list API", { skip }, () => {
     assert.equal(answer.status, 200, "no account is needed");
     assert.equal(answer.body.lanes.length, 5);
     assert.equal(answer.body.totalGames, 10);
+    assert.deepEqual([answer.body.lastGame, answer.body.stale], [addDays(today, -1), false]);
     const clash = answer.body.lanes.find(lane => lane.lane === "Clash Lane");
     assert.equal(clash.slug, "clash");
     assert.equal(tierOf(clash, "h01").label, "SS", "the best of the lane");

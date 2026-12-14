@@ -9,6 +9,7 @@ import {
   loadOnboarding,
   loadGameData,
   loadHeroes,
+  loadHeroGuides,
   loadHistoryPages,
   loadHome,
   loadLegal,
@@ -92,6 +93,12 @@ export const LAZY_VIEWS = {
         loader: () => loadCommunity,
         show: page => page.show(app, state.view, state.activePlayerTag)
       }
+    ])
+  ),
+  ...Object.fromEntries(
+    ["counters", "patch-notes"].map(view => [
+      view,
+      { loader: () => loadHeroGuides, show: page => page.show(app, state.view, state.pieceSection) }
     ])
   ),
   ...Object.fromEntries(

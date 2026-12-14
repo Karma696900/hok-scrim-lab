@@ -3012,3 +3012,70 @@
 3177|Le partite di torneo da cui nascono le statistiche del sito.
 3179|Mostra tutto ({count})
 3178|Avversari, ordine dei pick e varianti
+3180|Chi countera {name} in Honor of Kings?
+3181|{enemy} vince il {rate} delle sue partite di torneo contro {name}.
+3182|Contro chi è forte {name}?
+3183|Con chi gioca bene {name}?
+3184|Counter degli altri eroi
+3185|Counter di {name}
+3186|{counters} battono {name} più spesso. {name} è forte contro {beats}.
+3187|Chi batte {name}, chi batte e con chi vince, secondo le partite di torneo.
+3188|{name}: abilità e build
+3189|{name} non è stato giocato abbastanza nei tornei per dire chi lo countera.
+3190|Chi batte {name}
+3191|Gli eroi da scegliere contro {name}: quante volte ha vinto ciascuno.
+3192|delle partite vinte
+3193|Contro chi vince {name}
+3194|Gli eroi contro cui scegliere {name}: quante volte ha vinto {name}.
+3195|I migliori compagni di {name}
+3196|Dalla stessa parte di {name}: quante volte hanno vinto insieme.
+3197|Tutte le partite di torneo inserite sul sito dal {from} al {to}. Un eroe incontrato meno di {count} volte non è contato, e le percentuali più sicure vengono prima.
+3198|Counter di {name} — matchup HOK Honor of Kings | {site}
+3199|Continua a leggere
+3200|Prova una build per {name}
+3201|Note della patch della stagione
+3202|Stagioni
+3203|Note della patch HOK {season}
+3204|Note della patch HOK
+3205|Le modifiche di bilanciamento di Honor of Kings Global, eroe per eroe: cosa è stato potenziato o indebolito, con i numeri prima e dopo.
+3207|Counter HOK — chi batte ogni eroe di Honor of Kings | {site}
+3208|Note della patch HOK — buff e nerf di Honor of Kings | {site}
+3209|La stagione deve essere un numero.
+3210|Nessuna modifica di bilanciamento nota per questa stagione.
+3212|Le modifiche di bilanciamento di ogni stagione di Honor of Kings Global, eroe per eroe: buff, nerf e rework con i numeri prima e dopo.
+3214|HOK {name} — oggetto di Honor of Kings | {site}
+3215|{name} costa {price} oro in Honor of Kings.
+3216|Dà {stats}.
+3217|Serve a costruire {items}.
+3250|Nella build consigliata di {heroes}.
+3249|Nella build consigliata di {count} eroi, come {heroes}.
+3219|Eroi che usano {name}
+3220|Note della patch HOK {season} — Honor of Kings | {site}
+3221|Prima le partite dei tornei: in ogni corsia, gli eroi giocati almeno {count} volte in tre mesi di tornei sono ordinati per punteggio (percentuale di vittorie avvicinata al 50 %, le partite recenti pesano di più). Il migliore è SS, il peggiore D, e i tier intermedi si dividono la distanza in parti uguali.
+3222|L'ultima partita di torneo sul sito è stata giocata il {date}. La lista copre i tre mesi precedenti.
+3223|I migliori eroi di Honor of Kings Global in ogni corsia, da SS a D: secondo le partite dei tornei, e dalla redazione per gli eroi giocati troppo poco.
+3224|{hero} ha vinto il {rate} di {count, plural, one {# partita di torneo} other {# partite di torneo}}.
+3225|In quest'ordine: {heroes}. La lista viene dalle partite dei tornei.
+3226|Il miglior eroe di ogni corsia, secondo le partite dei tornei:
+3227|API HOK — dati di Honor of Kings per sviluppatori | {site}
+3228|Eroi, oggetti, arcani, tier list e draft dei tornei di Honor of Kings Global nei tuoi programmi, o in Claude, ChatGPT e Cursor via MCP.
+3229|{site} — draft e tier list di Honor of Kings
+3230|Eroi HOK — build, abilità e corsie di Honor of Kings | {site}
+3231|Tier list HOK — migliori eroi Honor of Kings per corsia | {site}
+3232|La tier list di Honor of Kings Global per ogni corsia, da SS a D: secondo le partite dei tornei, e dalla redazione per gli eroi giocati troppo poco.
+3233|Simulatore di draft HOK — ban e pick Honor of Kings gratis | {site}
+3234|Allenamento HOK — riflessi, combo e macro Honor of Kings | {site}
+3235|Riflessi HOK — esercizi di reazione di Honor of Kings | {site}
+3236|Arcani HOK — rossi, blu e verdi di Honor of Kings | {site}
+3237|Meta HOK — migliori draft dei tornei di Honor of Kings | {site}
+3238|Eroi meta HOK — pick, ban e vittorie di Honor of Kings | {site}
+3239|Tier list HOK {lane} {when} — Honor of Kings | {site}
+3240|Tier list HOK {when} — Honor of Kings | {site}
+3241|Chi countera {name} in Honor of Kings: {counters}.
+3242|{name} è forte contro {beats}.
+3243|Da {count} partite di torneo.
+3244|Note della patch di Honor of Kings {season}: {count, plural, one {# modifica agli eroi} other {# modifiche agli eroi}}, buff e nerf con i numeri prima e dopo. Ultima: {date}.
+3245|Abilità, video e cronologia delle patch.
+3246|Tier list di Honor of Kings {lane}, {when}: {heroes} in cima.
+3247|Tier list di Honor of Kings, {when}: {heroes} in cima.
+3248|Tutti gli eroi da SS a D, secondo le partite dei tornei.

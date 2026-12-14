@@ -5,6 +5,8 @@ export const SSR_VIEWS = new Set([
   "home",
   "heroes",
   "hero",
+  "counters",
+  "patch-notes",
   "tier-list",
   "tier-lists",
   "scrims",

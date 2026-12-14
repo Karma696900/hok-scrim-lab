@@ -7,6 +7,7 @@ Ce dossier est une tranche du serveur : ses routes, ses règles et ses requêtes
 | Fichier | Rôle |
 |---|---|
 | `competitive-import.js` |  |
+| `matchups.js` | The heroes that beat a hero, the ones it beats and its best partners (GET /api/heroes/:id/matchups). |
 | `popular-routes.js` | Les adresses de l'API et leurs réponses. |
 | `popular.js` | What the tournament games say about the heroes that are played, banned and win most (and the entry that re-exports the drafts). |
 | `popular-drafts.js` | The popular drafts: grouped by the hero of each lane, led by the best score, with the phase each hero is picked in and the enemy it answers. |

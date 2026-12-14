@@ -17,13 +17,48 @@
   overflow: visible;
   box-shadow: var(--edge);
 }
+.gd-side {
+  display: grid;
+  gap: 28px;
+  min-width: 0;
+}
+/* the heroes whose recommended builds hold the piece */
+.gd-users {
+  padding: 20px;
+}
+.gd-users ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.gd-users a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.gd-users a:hover b {
+  color: var(--brand-ink);
+}
+.gd-users b {
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+}
 .gd-more {
   display: grid;
   gap: 14px;
   align-content: start;
   min-width: 0;
 }
-.gd-more h2 {
+.gd-more h2,
+.gd-users h2 {
   margin: 0;
   font: 600 18px/1 var(--font-body);
   text-transform: none;

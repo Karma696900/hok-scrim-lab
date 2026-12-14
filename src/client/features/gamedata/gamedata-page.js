@@ -26,6 +26,7 @@ export function createGameDataPages({ api, state }) {
   view.root = null;
   view.section = "items";
   view.catalog = null;
+  view.uses = null; // { items: { 12: [hero ids] }, arcana, spells }: asked for by the page of a piece
   view.problem = "";
   view.search = "";
   view.slot = ""; // items: a slot, or "" for all

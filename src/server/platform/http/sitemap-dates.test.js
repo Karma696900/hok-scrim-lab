@@ -27,6 +27,7 @@ describe("the dates of the sitemap (<lastmod>): only a real change of the page, 
     assert.equal(dates.get("/tier-list/roam"), "2026-11-14");
     assert.equal(dates.get("/heroes/agudo"), "2026-10-02");
     assert.equal(dates.has("/heroes/luban-no-7"), false, "no change known: no date");
+    assert.equal(dates.get("/patch-notes"), "2026-10-02", "the latest change of all the heroes");
     assert.equal(dates.has("/"), false);
   });
 

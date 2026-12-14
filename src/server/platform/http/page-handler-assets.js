@@ -97,6 +97,15 @@ export function dataCalls(matched, bootstrapped) {
     if (matched.view === "hero") {
       calls.push(`/api/heroes/${matched.heroId}`, `/api/heroes/${matched.heroId}/scrims`);
     }
+    if (matched.view === "counters") {
+      calls.push(`/api/heroes/${matched.section.split("/")[1]}/matchups`);
+    }
+    if (["items", "arcana", "spells"].includes(matched.view) && matched.section) {
+      calls.push("/api/catalog/uses");
+    }
+    if (matched.view === "patch-notes") {
+      calls.push(`/api/patch-notes${matched.section ? `?season=${matched.section.slice(2)}` : ""}`);
+    }
   }
   return calls;
 }

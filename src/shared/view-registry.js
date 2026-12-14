@@ -11,6 +11,8 @@ export const VIEW_MODULES = {
   history: "client/features/history/history-page.js",
   heroes: "client/features/heroes/hero-pages.js",
   hero: "client/features/heroes/hero-pages.js",
+  counters: "client/features/heroes/guide-pages.js",
+  "patch-notes": "client/features/heroes/guide-pages.js",
   "build-lab": "client/features/build-lab/build-lab-page.js",
   items: "client/features/gamedata/gamedata-page.js",
   arcana: "client/features/gamedata/gamedata-page.js",

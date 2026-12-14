@@ -71,6 +71,7 @@ export function createCatalogStore({ pool, inTransaction }) {
     heroTags: ctx.heroTags,
 
     listBuildSets: ctx.listBuildSets,
+    listBuilds: ctx.listBuilds,
     listBuildSummaries: ctx.listBuildSummaries,
     saveBuildSet: ctx.saveBuildSet,
     deleteBuildSet: ctx.deleteBuildSet

@@ -9,7 +9,8 @@ import { alternateLinks } from "./page-handler-seo.js";
  * same page in the other languages.
  */
 export function addressesOf(base, request, info) {
-  const page = request.path === "/" ? "/" : request.path.replace(/\/+$/, "");
+  // `info.own`: the address a page goes by when a second one opens it too (/patch-notes/s16 while it is the season of the game)
+  const page = info.own ?? (request.path === "/" ? "/" : request.path.replace(/\/+$/, ""));
   return {
     canonical: `${base}${localePath(page, request.addressLanguage)}`,
     alternates: info.index && info.status === 200 ? `\n    ${alternateLinks(base, page)}` : ""

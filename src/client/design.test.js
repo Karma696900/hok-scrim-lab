@@ -331,6 +331,7 @@ describe("a rule for a bare class stays on its page", () => {
     "gamedata.css": ["gamedata"],
     "gamedata-recipe.css": ["gamedata"],
     "find.css": ["community"],
+    "counters.css": ["heroes"],
     "hero-builds.css": ["heroes"],
     "hero-editor.css": ["heroes"],
     "hero-sections.css": ["heroes"],

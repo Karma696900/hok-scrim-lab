@@ -4,7 +4,7 @@ import { classLabel, laneName as fullLaneName, laneLabel } from "../../domain/la
 import { deferred, responsive } from "../../../shared/media.js";
 import { escapeHtml } from "../../lib/dom.js";
 import { formatDate, formatSeconds } from "../../lib/format.js";
-import { gapLine, skillLabel, toneText } from "./hero-sheet-parts.js";
+import { gapLine, isStaff, skillLabel, toneText } from "./hero-sheet-parts.js";
 import * as heroStats from "./hero-stats.js";
 import { icon } from "../../../shared/icons.js";
 import { state } from "../../app/app-state.js";
@@ -206,6 +206,17 @@ function overviewArtwork(details) {
   };
 }
 
+/** Where to read on about the hero: who beats it, a build to try, the changes of the season. */
+function nextPages(sheet) {
+  const { hero } = sheet;
+  const name = hero.displayName || hero.name;
+  return `<nav class="hs-next" aria-label="${t("Read on")}">${
+    sheet.counters
+      ? `<a class="btn btn--lg" href="${escapeHtml(heroHref(hero.id))}/counters">${icon("swords", "i--sm")}${escapeHtml(t("{name} counters", { name }))}</a>`
+      : ""
+  }<a class="btn btn--lg" href="/build-lab?h=${encodeURIComponent(hero.id)}">${icon("cube", "i--sm")}${escapeHtml(t("Try a build for {name}", { name }))}</a><a class="btn btn--lg" href="/patch-notes">${icon("trend", "i--sm")}${t("Patch notes of the season")}</a></nav>`;
+}
+
 /**
  * The overview: the presentation and the biography, the skills and the build, the hero stats, who it
  * plays with, the heroes of its lane, its latest patch and its artwork. What is missing is ONE line
@@ -227,42 +238,47 @@ export function overviewPanel(sheet, ctx, { isEditor, isAdmin }) {
     overviewArtwork(details)
   ];
   const labLink = `<a class="btn btn--sm" href="/build-lab?h=${id}">${icon("cube", "i--sm")}${t("Open the build lab")}</a>`;
-  const gaps = [
-    !details
-      ? gapLine(t("Profile"), missingSheet())
-      : !blocks[2]
-        ? gapLine(t("Skills"), t("Camp lists no skills for this hero."))
-        : "",
-    !blocks[3]
-      ? gapLine(
-          t("Recommended builds"),
-          t("No build has been entered for this hero yet."),
-          `<span class="hs-gap__actions">${labLink}${isEditor ? `<a class="btn btn--ghost btn--sm" href="/guides/${id}">${icon("pencil", "i--sm")}${t("Edit the builds")}</a>` : ""}</span>`
-        )
-      : "",
-    !blocks[4]
-      ? gapLine(
-          t("Hero stats"),
-          t("The base stats and tags of this hero have not been entered yet."),
-          isAdmin
-            ? `<span class="hs-gap__actions"><button type="button" class="btn btn--sm" data-action="edit-hero-data">${t("Edit hero data")}</button></span>`
+  // what is missing is told to the people who can fill it; a visitor reads what is there
+  const gaps = (
+    isStaff()
+      ? [
+          !details
+            ? gapLine(t("Profile"), missingSheet())
+            : !blocks[2]
+              ? gapLine(t("Skills"), t("Camp lists no skills for this hero."))
+              : "",
+          !blocks[3]
+            ? gapLine(
+                t("Recommended builds"),
+                t("No build has been entered for this hero yet."),
+                `<span class="hs-gap__actions">${labLink}${isEditor ? `<a class="btn btn--ghost btn--sm" href="/guides/${id}">${icon("pencil", "i--sm")}${t("Edit the builds")}</a>` : ""}</span>`
+              )
+            : "",
+          !blocks[4]
+            ? gapLine(
+                t("Hero stats"),
+                t("The base stats and tags of this hero have not been entered yet."),
+                isAdmin
+                  ? `<span class="hs-gap__actions"><button type="button" class="btn btn--sm" data-action="edit-hero-data">${t("Edit hero data")}</button></span>`
+                  : ""
+              )
+            : "",
+          !blocks[5]
+            ? gapLine(
+                t("Pairings"),
+                sheet.tournament?.totalGames
+                  ? t("This hero has no won game in this period.")
+                  : t("No tournament has been entered yet.")
+              )
+            : "",
+          details && !blocks[7]
+            ? gapLine(t("Patch history"), t("Camp lists no balance changes for this hero."))
+            : "",
+          details && !blocks[8]
+            ? gapLine(t("Artwork"), t("No official artwork is published for this hero."))
             : ""
-        )
-      : "",
-    !blocks[5]
-      ? gapLine(
-          t("Pairings"),
-          sheet.tournament?.totalGames
-            ? t("This hero has no won game in this period.")
-            : t("No tournament has been entered yet.")
-        )
-      : "",
-    details && !blocks[7]
-      ? gapLine(t("Patch history"), t("Camp lists no balance changes for this hero."))
-      : "",
-    details && !blocks[8]
-      ? gapLine(t("Artwork"), t("No official artwork is published for this hero."))
-      : ""
-  ].filter(Boolean);
-  return `${rowsOf(blocks)}${gaps.length ? `<ul class="hs-gaps hs-gaps--end">${gaps.join("")}</ul>` : ""}`;
+        ]
+      : []
+  ).filter(Boolean);
+  return `${rowsOf(blocks)}${nextPages(sheet)}${gaps.length ? `<ul class="hs-gaps hs-gaps--end">${gaps.join("")}</ul>` : ""}`;
 }

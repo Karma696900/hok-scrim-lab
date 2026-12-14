@@ -4,6 +4,9 @@ import { LANE_ICON_URLS, laneLogos, laneName } from "../../domain/lanes.js";
 import { currentLanguage, percentage, t } from "../../app/browser-i18n.js";
 import { tierPortrait, tierRow } from "../../domain/tier-labels.js";
 import { icon } from "../../../shared/icons.js";
+import { SITE_NAME } from "../../../shared/routes.js";
+import { fitTitle } from "../../../shared/page-title.js";
+import { tierListTitleKey, tierListWhen } from "../../../shared/tier-list-title.js";
 import { onView as words } from "./tier-list-public-words.js";
 import { heroHref } from "../../domain/hero-links.js";
 
@@ -76,10 +79,21 @@ export function tabs(view) {
 /** How the list is made, in plain words (the same rules as the server, public-tier-list.js). */
 export const method = view =>
   `<section class="tlp-method card"><h2>${t("How the heroes are ranked")}</h2>
-      <p>${t("Tournament games first: in each lane, the heroes played at least {count} times in the last three months are ranked by a score (their win rate pulled toward 50 %, recent games weighing more). The best is SS, the worst D, and the tiers between share the gap equally.", { count: view.data?.minGames ?? 10 })}</p>
+      <p>${t("Tournament games first: in each lane, the heroes played at least {count} times in three months of tournaments are ranked by a score (their win rate pulled toward 50 %, recent games weighing more). The best is SS, the worst D, and the tiers between share the gap equally.", { count: view.data?.minGames ?? 10 })}</p>
       <p>${t("The heroes played too little take the tier the editors gave them. The others wait under “Not ranked yet”. The list updates by itself with every tournament series that is entered.")}</p>
       <p><a class="btn" href="/tier-lists">${icon("trophy", "i--sm")}${t("Make your own tier list")}</a> <a class="btn btn--ghost" href="/popular/heroes">${icon("trend", "i--sm")}${t("Popular heroes")}</a></p>
     </section>`;
+
+/** The title of the tab, the same as the server's: the season and the lane (shared/tier-list-title.js). */
+function showTitle(lane, season) {
+  document.title = fitTitle(
+    t(tierListTitleKey(lane), {
+      lane: lane ? laneName(lane) : "",
+      when: tierListWhen({ lane, season, language: currentLanguage() }),
+      site: SITE_NAME
+    })
+  );
+}
 
 export function paint(view) {
   if (!view.root) {
@@ -89,6 +103,9 @@ export function paint(view) {
   const data = view.data;
   // the season of the game in the heading: players search "tier list season 15" (owner, 2026-11-16)
   const season = data?.season ? t("Season {number}", { number: data.season }) : "";
+  if (data) {
+    showTitle(lane, season);
+  }
   const heading = season
     ? lane
       ? t("Honor of Kings {lane} tier list — {season}", { lane: laneName(lane), season })
@@ -100,6 +117,10 @@ export function paint(view) {
   const updated = data?.updatedAt
     ? `<p class="tlp-updated">${t("Updated on {date}", { date: day(data.updatedAt) })} · ${t("{count, plural, one {# tournament game} other {# tournament games}}", { count: data.totalGames ?? 0 })}</p>`
     : "";
+  // nothing was played (or entered) for a month: said plainly, so that nobody takes the list for this week's
+  const old = data?.stale
+    ? `<p class="tlp-stale note" role="note">${icon("info", "i--sm")}<span>${t("The last tournament game on the site was played on {date}. The list covers the three months before it.", { date: day(data.lastGame) })}</span></p>`
+    : "";
   const body = view.problem
     ? `<p class="form-error" role="alert">${view.esc(view.problem)}</p>`
     : !data
@@ -107,8 +128,9 @@ export function paint(view) {
       : lanes.map(item => view.laneBoard(item)).join("");
   view.root.innerHTML = `<header class="page-head tlp-stage">
         <h1>${view.esc(heading)}</h1>
-        <p>${t("The best Honor of Kings Global heroes of each lane, from SS to D: the tournament games of the last three months first, the editors' ratings for the heroes played too little.")}</p>
+        <p>${t("The best Honor of Kings Global heroes of each lane, from SS to D: ranked by tournament games, then by the editors for the heroes played too little.")}</p>
         ${updated}
+        ${old}
         ${view.tabs()}
       </header>
       ${body}

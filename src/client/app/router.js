@@ -47,10 +47,8 @@ function syncUrl() {
         {
           popular: state.popularSection,
           "tier-list": state.tierListSection,
-          items: state.pieceSection,
-          arcana: state.pieceSection,
-          spells: state.pieceSection
-        }[state.view] ?? state.trainingSection
+          training: state.trainingSection
+        }[state.view] ?? state.pieceSection
     })
   );
   if (location.pathname !== target) {
@@ -140,9 +138,8 @@ export async function applyRoute(route) {
   state.trainingSection = route.view === "training" ? (route.section ?? "") : "";
   state.popularSection = route.view === "popular" ? (route.section ?? "") : "";
   state.tierListSection = route.view === "tier-list" ? (route.section ?? "") : "";
-  state.pieceSection = ["items", "arcana", "spells"].includes(route.view)
-    ? (route.section ?? "")
-    : "";
+  // the section of every other page: a piece of the catalogue, the counters of a hero, a season of the patch notes
+  state.pieceSection = route.section ?? "";
   state.guideHeroId = route.view === "guides" ? (route.guideHeroId ?? null) : null;
   if (route.view === "scrims" && route.seriesId) {
     state.activeSeriesId = route.seriesId;

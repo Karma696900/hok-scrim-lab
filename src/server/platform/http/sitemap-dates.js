@@ -1,6 +1,6 @@
 // The <lastmod> of the sitemap: the day a page really changed, so that search engines come back to read it (they stop
 // trusting a sitemap whose dates move every day). Only the pages whose change is known carry one: the tier list (the
-// day of its last game or rating) and a hero page (its latest balance change). The others carry none.
+// day of its last game or rating), a hero page (its latest balance change) and the patch notes (the latest of them all). The others carry none.
 import { heroPath } from "../../../shared/hero-slug.js";
 
 const TIER_LIST_PAGES = [
@@ -34,6 +34,11 @@ export function sitemapDates({ tierListDay, changes, heroes, today }) {
     if (day) {
       dates.set(heroPath(heroes, hero.id), day);
     }
+  }
+  // the patch notes of the season move with its last balance change, whichever hero it was about
+  const patch = lastChange(Object.values(changes ?? {}).flat(), today);
+  if (patch) {
+    dates.set("/patch-notes", patch);
   }
   return dates;
 }

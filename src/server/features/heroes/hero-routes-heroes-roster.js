@@ -1,11 +1,16 @@
 // hero routes, heroes roster: registerHeroesRosterRoutes.
 import { computeHeroScrimStats } from "../series/scrim-stats.js";
-import { describeError, notFound } from "../../platform/errors.js";
+import { badRequest, describeError, notFound } from "../../platform/errors.js";
 import { presentHero } from "./hero-domain.js";
 import { requireAdmin, wrap } from "../../platform/http/async.js";
 import { heroIdOf } from "../../../shared/hero-slug.js";
+import { publicFor, revalidate } from "../../platform/http/cache-control.js";
+import { heroMatchups, heroesWithCounters } from "../tournaments/matchups.js";
+import { patchNotes } from "./patch-notes.js";
 
 export function registerHeroesRosterRoutes(ctx) {
+  registerGuideRoutes(ctx);
+
   // "Your scrims": computed from the viewer's own recorded games only, percentages withheld below
   // minGames.
   ctx.router.get(
@@ -53,6 +58,51 @@ export function registerHeroesRosterRoutes(ctx) {
           usingCache: true
         });
       }
+    })
+  );
+}
+
+/** The counters of a hero and the patch notes: public, the same answer for everybody in one language. */
+function registerGuideRoutes(ctx) {
+  ctx.router.get(
+    "/heroes/:id/matchups",
+    wrap(async (request, response) => {
+      const heroes = await ctx.store.readHeroes();
+      const id = heroIdOf(heroes, request.params.id);
+      const hero = heroes.find(item => item.id === id);
+      if (!hero) {
+        throw notFound("Hero not found.");
+      }
+      const [games, pages, stored] = await Promise.all([
+        ctx.store.competitiveGames(null),
+        heroesWithCounters(ctx.store, heroes),
+        ctx.store.getHeroDetails(hero.id, "en")
+      ]);
+      publicFor(response);
+      return {
+        ...heroMatchups(games, hero.id),
+        cover: stored?.details?.art?.cover ?? null,
+        pages // the heroes that have a page of counters: the ones a link can open
+      };
+    })
+  );
+
+  ctx.router.get(
+    "/patch-notes",
+    wrap(async (request, response) => {
+      const asked = request.query.season;
+      if (asked !== undefined && !/^\d{1,3}$/.test(String(asked))) {
+        throw badRequest("The season must be a number.", "invalid_query");
+      }
+      const notes = patchNotes(await ctx.store.heroAdjustments(request.language ?? "en"), {
+        season: asked === undefined ? null : Number(asked),
+        today: new Date().toISOString().slice(0, 10)
+      });
+      if (!notes) {
+        throw notFound("No balance change is known for this season.");
+      }
+      revalidate(response); // it varies with the language, so only the browser keeps it, and asks again
+      return notes;
     })
   );
 }
