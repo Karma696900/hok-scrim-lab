@@ -1,5 +1,6 @@
 import { icon } from "../../../shared/icons.js";
 import { responsive } from "../../../shared/media.js";
+import { EXERCISES } from "../../../shared/reflex-model.js";
 import { skeleton } from "../../lib/skeleton.js";
 import { api } from "../../app/api-client.js";
 import { app, escapeHtml, tell } from "../../lib/dom.js";
@@ -249,10 +250,16 @@ function teamsCard() {
   }</div></section>`;
 }
 
-/** The four numbers of the app, in a row, with the rule of the data under them. */
-function statsStrip(counts) {
+/**
+ * Four numbers in a row. Somebody who has played reads their own, with the rule of the data under them; anybody else
+ * reads what the site holds (their own would be four zeros).
+ */
+export function statsStrip(counts) {
   const tile = (iconName, value, label) =>
     `<div class="home-figure">${icon(iconName, "i--lg")}<b>${number(value)}</b><span>${label}</span></div>`;
+  if (!counts.games && !counts.tierLists && !counts.activeSeries) {
+    return `<section class="home-figures rise d-4" aria-label="${t("Quick stats")}">${tile("book", counts.heroes, t("Heroes"))}${tile("gem", state.overview.gameData?.items.count ?? 0, t("Items"))}${tile("trophy", counts.tournamentGames ?? 0, t("Tournament games"))}${tile("bolt", EXERCISES.length, t("Exercises"))}</section>`;
+  }
   return `<section class="home-figures rise d-4" aria-label="${t("Quick stats")}">${tile("book", counts.heroes, t("Heroes"))}${tile("swords", counts.games, t("Games recorded"))}${tile("trophy", counts.tierLists, t("Tier lists"))}${tile("bolt", counts.activeSeries, t("Active series"))}<p class="note">${icon("info", "i--sm")}<span><b>${t("Global data only")}</b> ${t("No ranked and no ladder data. Your own statistics stay hidden until there are enough games.")}</span></p></section>`;
 }
 
@@ -267,12 +274,14 @@ const RAIL_SIZE = 12;
 const RAIL_SIZES =
   "(min-width: 1240px) calc((min(100vw, 1500px) - 56px) / 9), (min-width: 641px) calc((100vw - 56px) / 4.5), (min-width: 360px) calc((100vw - 56px) / 3), calc((100vw - 56px) / 2.25)";
 
-/** The portraits of the rail: the heroes of one lane (all lanes at first), a dozen of them. */
+/** The portraits of the rail: the heroes of one lane (all lanes at first), a dozen of them, one Flowborn at most. */
 export function heroRail(lane = "All") {
-  const pool = state.heroes.filter(
+  const listed = state.heroes.filter(
     hero =>
       hero.availableGlobal !== false && hero.image && (lane === "All" || hero.lanes?.includes(lane))
   );
+  const flowborn = listed.find(hero => hero.isFlowborn);
+  const pool = listed.filter(hero => !hero.isFlowborn || hero === flowborn);
   // always the same ones for a day, whatever the lane: the day number picks where the dozen starts
   const day = Math.floor(Date.now() / DAY);
   const start = pool.length ? (day * 7) % pool.length : 0;

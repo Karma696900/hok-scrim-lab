@@ -95,6 +95,17 @@ check(
     (await page.locator(".pop-side--blue .pop-row").first().locator(".pop-heroes .pt").count()) ===
       5
 );
+// the page the server drew is reconciled with the first drawing: the bars were left empty by it (2026-12-14)
+check(
+  "the bars are as long as the figures they draw, on a cold load too",
+  await page.evaluate(() =>
+    [...document.querySelectorAll(".pop-stats .bar i")].every(
+      bar =>
+        Math.abs(bar.offsetWidth / bar.parentElement.offsetWidth - Number(bar.dataset.p) / 100) <
+        0.03
+    )
+  )
+);
 const mostPlayed = page.locator(".pop-side--blue .pop-row").first();
 check(
   "ranked by games played by default: the draft played three times comes first, won twice",

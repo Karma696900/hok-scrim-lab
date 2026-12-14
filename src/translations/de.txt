@@ -1328,7 +1328,7 @@
 1457|Von den Administratoren vorbereitete Situationen: Platziere dich auf der Karte und entscheide, was zu tun ist.
 1458|Neue Situation
 1459|{count} Markierungen
-1460|Entwurf
+1460|Draft
 1461|Noch keine Situation
 1462|Die Administratoren haben noch keine Situation vorbereitet. Schau bald wieder vorbei.
 1463|Lade zuerst eine Karte hoch.
@@ -3004,3 +3004,4 @@
 3165|So funktioniert der HOK-Draft
 3170|{name}, Held aus Honor of Kings
 3171|Auch bekannt als: {names}
+3172|Nicht veröffentlicht

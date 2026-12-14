@@ -18,6 +18,7 @@ describe("the game data of the overview", { skip: app ? false : "MySQL is not re
       arcana: { count: 0, images: [] },
       spells: { count: 0, images: [] }
     });
+    assert.equal(body.counts.tournamentGames, 0);
   });
 
   test("it counts everything and keeps ten pictures that exist, among those that have one", async () => {

@@ -1328,7 +1328,7 @@
 1457|Situaciones preparadas por los administradores: colócate en el mapa y decide qué hacer.
 1458|Nueva situación
 1459|{count} marcadores
-1460|Borrador
+1460|Draft
 1461|Aún no hay situaciones
 1462|Los administradores no han preparado ninguna situación. Vuelve pronto.
 1463|Sube primero un mapa.
@@ -3004,3 +3004,4 @@
 3165|Cómo funciona el draft de HOK
 3170|{name}, héroe de Honor of Kings
 3171|También conocido como: {names}
+3172|Sin publicar

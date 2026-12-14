@@ -1269,13 +1269,13 @@
 1393|Ce salon n'existe pas sur votre serveur.
 1394|Aucun draft en cours. Créez une série pour en lancer un.
 1395|Draft en direct | {site}
-1396|Ouvrez le draft en cours : les picks et les bans des deux camps, en direct.
+1396|Ouvrez la draft en cours : les picks et les bans des deux camps, en direct.
 1397|Draft en direct
 1398|Classique
-1399|Picks uniquement, et les deux camps peuvent prendre le même héros. En ligne, vous ne voyez que vos propres picks jusqu'à la fin du draft.
+1399|Picks uniquement, et les deux camps peuvent prendre le même héros. En ligne, vous ne voyez que vos propres picks jusqu'à la fin de la draft.
 1400|Pick masqué
 1401|{team} a pické un héros.
-1402|{label} contient des bans dans un draft sans bans.
+1402|{label} contient des bans dans une draft sans bans.
 1405|Ce draft n'a pas de bans.
 1406|Entraînement | {site}
 1407|Vos héros, votre carnet de combos et de mécaniques, et des situations à étudier sur la carte.
@@ -1328,7 +1328,7 @@
 1457|Situations préparées par les administrateurs : placez-vous sur la carte et décidez quoi faire.
 1458|Nouvelle situation
 1459|{count} repères
-1460|Brouillon
+1460|Draft
 1461|Aucune situation pour l'instant
 1462|Les administrateurs n'ont préparé aucune situation. Revenez bientôt.
 1463|Importez d'abord une carte.
@@ -1389,7 +1389,7 @@
 1520|Bienvenue
 1521|Vos parties
 1522|Scrims et drafts
-1523|Lancez des séries de scrims avec le draft de bans et de picks, suivez le draft en direct, et consultez votre historique et vos statistiques.
+1523|Lancez des séries de scrims avec la draft de bans et de picks, suivez la draft en direct, et consultez votre historique et vos statistiques.
 1524|Créer une série
 1525|Créez des tier lists pour chaque lane en glisser-déposer, et partagez-les.
 1526|Ouvrir les tier lists
@@ -1404,7 +1404,7 @@
 1535|Votre page publique : héros principaux, langues, équipes.
 1536|Liez votre compte pour recevoir des rappels et répondre aux demandes depuis Discord.
 1537|Bienvenue sur HOK Global Scrim Lab
-1538|Un lieu pour la communauté compétitive de Honor of Kings Global : faites des scrims avec le draft officiel, trouvez des adversaires, planifiez et entraînez-vous.
+1538|Un lieu pour la communauté compétitive de Honor of Kings Global : faites des scrims avec la draft officielle, trouvez des adversaires, planifiez et entraînez-vous.
 1539|Uniquement des données de jeu Global. Aucune donnée classée. Rien n'est inventé.
 1540|Cela prend une minute : vous choisissez ce que vous voulez voir, et vous pouvez en changer à tout moment.
 1541|Que voulez-vous voir ?
@@ -1459,7 +1459,7 @@
 1591|Rôle joué
 1592|Aucun rôle
 1593|Glissez un rôle sur un héros, ou cliquez sur un rôle puis sur un héros.
-1594|Règle du draft
+1594|Règle de la draft
 1595|{label} doit donner un rôle (ou aucun) à chacun des cinq picks.
 1596|{label} contient un rôle qui n'existe pas.
 1597|{label} donne le même rôle à deux héros d'un même camp.
@@ -1486,11 +1486,11 @@
 1621|Qui vient
 1622|{going} sur {total} viennent
 1623|Rien de prévu
-1624|Créez une série pour lancer un draft, ou trouvez une équipe contre qui jouer.
+1624|Créez une série pour lancer une draft, ou trouvez une équipe contre qui jouer.
 1625|À suivre : {title} avec {team}, {when}.
 1626|Ouvrir le salon de draft
 1627|Voir l'agenda
-1628|Ouvrir le draft
+1628|Ouvrir la draft
 1629|Draft, scrims, entraînement.
 1630|Préparez vos scrims, progressez, explorez les héros et construisez votre équipe sur HOK Global Scrim Lab.
 1631|Compte gratuit
@@ -1523,7 +1523,7 @@
 1663|TEMPS ÉCOULÉ
 1664|{seconds} s
 1665|Prochain pick
-1666|Révélé à la fin du draft
+1666|Révélé à la fin de la draft
 1667|Pick {number} sur 5
 1668|Picks cachés
 1670|En cours
@@ -1531,8 +1531,8 @@
 1672|Préparez une série, draftez en direct et gardez l'historique de chaque partie.
 1673|Entrer dans le salon
 1674|Équipe, mode…
-1675|Ce héros est déjà dans ton entraînement.
-1676|Ajouté à ton entraînement.
+1675|Ce héros est déjà dans votre entraînement.
+1676|Ajouté à votre entraînement.
 1677|Voie du haut
 1678|Voie du milieu
 1679|Voie du bas
@@ -1544,10 +1544,10 @@
 1688|Propriétaire et capitaines
 1689|Joueurs et remplaçants
 1690|Staff (manager, coach, analyste)
-1687|Tu n'es dans aucune équipe pour l'instant.
-1691|Clique sur un logo pour définir la voie d'un joueur.
-1693|Tes annonces
-1694|Tes demandes
+1687|Vous n'êtes dans aucune équipe pour l'instant.
+1691|Cliquez sur un logo pour définir la voie d'un joueur.
+1693|Vos annonces
+1694|Vos demandes
 1697|Créneau
 1695|Réponses signées
 1696|Sur Discord, une demande arrive avec des boutons Accepter et Refuser. Chaque clic est signé par Discord et vérifié ici, et seul le staff de l'équipe peut répondre.
@@ -1573,7 +1573,7 @@
 1718|Joueur connecté
 1719|En attente d'un joueur
 1720|Victoire
-1721|Revoir le draft
+1721|Revoir la draft
 1722|Durée moyenne
 1723|Résumé
 1724|Héros les plus choisis
@@ -1598,8 +1598,8 @@
 1775|Guides de héros | {site}
 1757|Héros à afficher
 1756|Héros avec au moins un build
-1744|Gardés dans ce navigateur uniquement, sans compte. Effacer les données du navigateur les supprime : copie le lien d'un build pour le garder ailleurs.
-1770|Quitter ce build ? Ce que tu as modifié n'est pas enregistré.
+1744|Gardés dans ce navigateur uniquement, sans compte. Effacer les données du navigateur les supprime : copiez le lien d'un build pour le garder ailleurs.
+1770|Quitter ce build ? Ce que vous avez modifié n'est pas enregistré.
 1731|Charger
 1751|Marque {min} ou {max} objets core (actuellement {count})
 1736|Mes builds
@@ -1609,32 +1609,32 @@
 1759|Sans nom
 1760|Pas encore enregistré
 1737|Sur cet appareil
-1765|Choisis un héros dans la liste pour écrire ses builds.
+1765|Choisissez un héros dans la liste pour écrire ses builds.
 1745|Publier comme build recommandé
 1741|Enregistrer comme nouveau build
 1762|Enregistrer le build {variant}
 1742|Enregistrer ce build
 1766|Voir la page du héros
-1773|Connecte-toi pour écrire les guides des héros.
+1773|Connectez-vous pour écrire les guides des héros.
 1761|Lien de la source (facultatif)
 1753|La source est un lien qui commence par https://
 1777|Cette action est réservée aux administrateurs et aux contributeurs.
 1748|Ce navigateur n'a pas voulu garder le build (fenêtre privée ou stockage plein).
-1769|Ce build vient du labo de builds. Vérifie-le, puis enregistre-le.
+1769|Ce build vient du labo de builds. Vérifiez-le, puis enregistrez-le.
 1735|Ce héros
-1772|Cette page est réservée aux personnes qui écrivent les guides des héros. Un administrateur peut te donner l'étiquette Contributeur.
+1772|Cette page est réservée aux personnes qui écrivent les guides des héros. Un administrateur peut vous donner l'étiquette Contributeur.
 1740|Mettre à jour « {name} »
 1755|Avec un build
 1754|Sans build
-1776|Écris les builds recommandés et les combos affichés sur la page de chaque héros.
-1768|Écris les builds recommandés et les combos affichés sur la page de chaque héros. Chaque build est vérifié d'après le catalogue du jeu.
-1746|Tu peux garder {max} builds pour un héros : supprime-en un d'abord.
-1747|Tu peux garder {max} builds au total : supprime-en un d'abord.
-1778|Choisis le premier et le dernier jour de la période.
+1776|Écrivez les builds recommandés et les combos affichés sur la page de chaque héros.
+1768|Écrivez les builds recommandés et les combos affichés sur la page de chaque héros. Chaque build est vérifié d'après le catalogue du jeu.
+1746|Vous pouvez garder {max} builds pour un héros : supprimez-en un d'abord.
+1747|Vous pouvez garder {max} builds au total : supprimez-en un d'abord.
+1778|Choisissez le premier et le dernier jour de la période.
 1779|La période doit couvrir au moins {months} mois.
 1781|A gagné contre
 1784|Petit échantillon
-1785|Aucune ligne n'atteint {count} parties sur cette période : baisse le minimum.
+1785|Aucune ligne n'atteint {count} parties sur cette période : baissez le minimum.
 1786|Rien à classer sur cette période.
 1787|{count, plural, one {# draft} other {# drafts}}
 1788|Les deux camps
@@ -1652,7 +1652,7 @@
 1800|Les drafts de cinq héros qui gagnent le plus et qui sont le plus joués en tournoi, pour chaque camp.
 1801|Les héros qui gagnent le plus et qui sont le plus joués en tournoi, pour chaque rôle.
 1802|Aucune partie de tournoi sur cette période.
-1803|Élargis la période, ou demande à un administrateur de saisir les parties jouées.
+1803|Élargissez la période, ou demandez à un administrateur de saisir les parties jouées.
 1804|Populaire
 1805|Drafts
 1806|Drafts et héros populaires en tournoi | {site}
@@ -1660,20 +1660,20 @@
 1808|minGames doit être un nombre entier entre 1 et 50.
 1810|Note en {lane} : {tier}
 1812|Déplacer {name} vers
-1813|Glisse un héros vers un tier, ou clique dessus puis choisis le tier.
+1813|Glissez un héros vers un tier, ou cliquez dessus puis choisissez le tier.
 1814|Jamais enregistré
 1815|Enregistrer les notes
 1816|Notes officielles
-1817|Note les héros de chaque rôle de SS à D. La note s'affiche à côté de chaque rôle sur la page du héros ; les listes elles-mêmes ne sont visibles que des éditeurs.
+1817|Notez les héros de chaque rôle de SS à D. La note s'affiche à côté de chaque rôle sur la page du héros ; les listes elles-mêmes ne sont visibles que des éditeurs.
 1818|Notes enregistrées
-1819|Quitter ce rôle ? Ce que tu as modifié n'est pas enregistré.
-1820|Cette page est réservée aux personnes qui écrivent les notes des héros. Un administrateur peut te donner l'étiquette Contributeur.
-1821|Connecte-toi pour écrire les notes des héros.
+1819|Quitter ce rôle ? Ce que vous avez modifié n'est pas enregistré.
+1820|Cette page est réservée aux personnes qui écrivent les notes des héros. Un administrateur peut vous donner l'étiquette Contributeur.
+1821|Connectez-vous pour écrire les notes des héros.
 1822|Notes officielles | {site}
-1823|Note les héros de chaque rôle, de SS à D.
-1824|Ces notes ont changé depuis que tu les as ouvertes. Recharge puis réessaie.
+1823|Notez les héros de chaque rôle, de SS à D.
+1824|Ces notes ont changé depuis que vous les avez ouvertes. Rechargez puis réessayez.
 1825|Les tiers doivent être un objet JSON.
-1826|Envoie les héros de chaque tier, de SS à D.
+1826|Envoyez les héros de chaque tier, de SS à D.
 1827|Les tiers sont SS, S, A, B, C et D, chacun une fois.
 1828|Les héros d'un tier doivent être une liste d'identifiants de héros.
 1829|Un héros ne peut être que dans un seul tier, par son identifiant.
@@ -1685,8 +1685,8 @@
 1835|{count} sur {max} étapes
 1836|Enregistrer le combo
 1837|Aucun combo pour l'instant
-1838|Écris le premier combo de ce héros : choisis ses compétences dans l'ordre où elles s'enchaînent.
-1839|Quitter ce combo ? Ce que tu as modifié n'est pas enregistré.
+1838|Écrivez le premier combo de ce héros : choisissez ses compétences dans l'ordre où elles s'enchaînent.
+1839|Quitter ce combo ? Ce que vous avez modifié n'est pas enregistré.
 1840|Combo enregistré
 1841|Supprimer le combo {name} ?
 1842|Combo supprimé
@@ -1703,9 +1703,9 @@
 1853|Formes acquises : {name}
 1854|Normal
 1855|Annulation d'animation
-1856|Envoie chaque combo du héros une fois, dans l'ordre voulu.
+1856|Envoyez chaque combo du héros une fois, dans l'ordre voulu.
 1857|Chaque forme d'un combo est acquise ou non : true ou false.
-1858|Indique quelle forme du combo est acquise.
+1858|Indiquez quelle forme du combo est acquise.
 1859|Combo introuvable.
 1860|Un héros a au plus {max} combos.
 1861|Temps de réaction
@@ -1716,14 +1716,14 @@
 1866|Ami ou ennemi
 1867|Dernier coup
 1868|Touches de compétences
-1869|Touche le pad dès qu'il passe au vert.
-1870|Répète l'ordre dans lequel les cases s'allument.
-1871|Retiens où étaient les chiffres et touche-les dans l'ordre.
-1872|Touche trente cibles aussi vite que possible.
-1873|Suis les balles allumées pendant qu'elles bougent.
-1874|Touche les ennemis, laisse tes alliés tranquilles.
-1875|Frappe quand la barre de vie passe sous l'encoche.
-1876|Appuie sur les touches de compétences dans l'ordre affiché.
+1869|Touchez le pad dès qu'il passe au vert.
+1870|Répétez l'ordre dans lequel les cases s'allument.
+1871|Retenez où étaient les chiffres et touchez-les dans l'ordre.
+1872|Touchez trente cibles aussi vite que possible.
+1873|Suivez les balles allumées pendant qu'elles bougent.
+1874|Touchez les ennemis, laissez vos alliés tranquilles.
+1875|Frappez quand la barre de vie passe sous l'encoche.
+1876|Appuyez sur les touches de compétences dans l'ordre affiché.
 1877|Temps moyen
 1878|Niveau atteint
 1879|Chiffres validés
@@ -1748,12 +1748,12 @@
 1898|Exercice
 1899|Ajouter l'objectif
 1900|Personne n'a encore à s'entraîner : les objectifs concernent les joueurs, les remplaçants et les capitaines.
-1901|Aucun objectif pour l'instant. Demande aux joueurs un nombre d'essais ou de minutes chaque jour ou chaque semaine.
+1901|Aucun objectif pour l'instant. Demandez aux joueurs un nombre d'essais ou de minutes chaque jour ou chaque semaine.
 1902|Le staff n'a encore fixé aucun objectif.
 1903|Objectifs d'entraînement
 1904|Chaque joueur doit faire un certain nombre d'essais, ou de minutes, des exercices de réflexes chaque jour ou chaque semaine. Un jour, et une semaine à partir du lundi, suivent l'horloge de l'équipe.
 1905|Progression des joueurs
-1906|Ta progression
+1906|Votre progression
 1907|Entraînement des réflexes
 1908|Rien à suivre tant qu'aucun objectif n'est fixé.
 1909|Enregistrer l'objectif
@@ -1762,7 +1762,7 @@
 1912|Cible
 1913|Cible {done} sur {total}
 1914|Chiffre {number}
-1915|Touche de 1 à {count} dans l'ordre
+1915|Touchez de 1 à {count} dans l'ordre
 1916|Réussi : de 1 à {count}
 1917|Erreur {strikes} sur {max}
 1918|Unité {done} sur {total}
@@ -1777,46 +1777,46 @@
 1927|En plein dans le mille !
 1928|{ms} ms trop tôt
 1929|{ms} ms trop tard
-1930|Attends le vert…
+1930|Attendez le vert…
 1931|Manche {round} sur {rounds}
-1932|Clique maintenant !
+1932|Cliquez maintenant !
 1933|Trop tôt !
-1934|Attends le vert. Cette manche est rejouée.
+1934|Attendez le vert. Cette manche est rejouée.
 1935|Case {number}
-1936|Niveau {level} : regarde
-1937|Niveau {level} : à toi
+1936|Niveau {level} : regardez
+1937|Niveau {level} : à vous
 1938|Mauvaise case
 1939|Niveau {level} terminé
 1940|Balle {number}
-1941|Retiens les balles allumées ({count})
-1942|Suis-les des yeux
-1943|Touche les balles que tu as suivies ({count})
-1944|Tu les as toutes trouvées !
+1941|Retenez les balles allumées ({count})
+1942|Suivez-les des yeux
+1943|Touchez les balles que vous avez suivies ({count})
+1944|Vous les avez toutes trouvées !
 1945|Pas tout à fait. Vies restantes : {lives}
-1946|Le pad passe au vert après une attente aléatoire. Touche-le dès qu'il le fait. Un appui avant le vert ne compte pas : la manche est rejouée. Cinq manches.
-1947|Des cases s'allument l'une après l'autre. Répète l'ordre. Chaque niveau ajoute une case, et une seule mauvaise case met fin à la partie.
-1948|Des chiffres sont éparpillés sur le plateau. Touche-les dans l'ordre à partir de 1 : dès que tu touches le 1, les autres sont cachés. Trois erreurs mettent fin à la partie.
-1949|Une cible apparaît : touche-la et la suivante apparaît ailleurs. Trente cibles. Un clic à côté de la cible lui ajoute 150 ms.
-1950|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touche celles qui étaient allumées. Chaque niveau ajoute une balle ; trois vies.
-1951|Des unités apparaissent pendant une seconde. Touche les rouges (ennemis) et laisse les bleues (alliés) tranquilles. Trente unités.
-1952|La barre de vie d'un sbire descend et une encoche y est marquée. Frappe exactement quand la barre passe sous l'encoche, ni avant ni après. Dix sbires.
-1953|Quatre compétences apparaissent. Appuie dessus dans l'ordre avec les touches 1 à 4, ou au toucher. Quinze séquences. Une mauvaise touche ajoute 300 ms.
-1954|La moyenne de tes cinq manches, en millisecondes.
+1946|Le pad passe au vert après une attente aléatoire. Touchez-le dès qu'il le fait. Un appui avant le vert ne compte pas : la manche est rejouée. Cinq manches.
+1947|Des cases s'allument l'une après l'autre. Répétez l'ordre. Chaque niveau ajoute une case, et une seule mauvaise case met fin à la partie.
+1948|Des chiffres sont éparpillés sur le plateau. Touchez-les dans l'ordre à partir de 1 : dès que vous touchez le 1, les autres sont cachés. Trois erreurs mettent fin à la partie.
+1949|Une cible apparaît : touchez-la et la suivante apparaît ailleurs. Trente cibles. Un clic à côté de la cible lui ajoute 150 ms.
+1950|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touchez celles qui étaient allumées. Chaque niveau ajoute une balle ; trois vies.
+1951|Des unités apparaissent pendant une seconde. Touchez les rouges (ennemis) et laissez les bleues (alliés) tranquilles. Trente unités.
+1952|La barre de vie d'un sbire descend et une encoche y est marquée. Frappez exactement quand la barre passe sous l'encoche, ni avant ni après. Dix sbires.
+1953|Quatre compétences apparaissent. Appuyez dessus dans l'ordre avec les touches 1 à 4, ou au toucher. Quinze séquences. Une mauvaise touche ajoute 300 ms.
+1954|La moyenne de vos cinq manches, en millisecondes.
 1955|La plus longue séquence répétée sans erreur.
 1956|Le plus grand nombre de chiffres validés sur un plateau.
 1957|Le temps moyen pour toucher une cible, en millisecondes.
 1958|Le plus grand nombre de balles suivies sans erreur.
 1959|Le temps moyen pour toucher un ennemi, en millisecondes (un ennemi raté compte pour toute la seconde), plus 250 ms pour chaque allié touché.
-1960|L'écart moyen de tes frappes, en millisecondes.
+1960|L'écart moyen de vos frappes, en millisecondes.
 1961|Le temps moyen pour une séquence, en millisecondes.
-1962|Fixés par tes équipes
+1962|Fixés par vos équipes
 1963|Pas encore joué
 1964|Meilleur
-1965|De courts exercices pour tes réflexes, ta mémoire et ta visée. Ils tournent dans ton navigateur et n'envoient rien pendant que tu joues.
+1965|De courts exercices pour vos réflexes, votre mémoire et votre visée. Ils tournent dans votre navigateur et n'envoient rien pendant que vous jouez.
 1966|Cette semaine
 1967|Série
-1968|Tu n'as pas encore joué à celui-ci.
-1969|Tes derniers scores
+1968|Vous n'avez pas encore joué à celui-ci.
+1969|Vos derniers scores
 1970|Tous les exercices
 1971|Arrêter
 1972|Enregistrement…
@@ -1828,7 +1828,7 @@
 1978|Exercice inconnu.
 1979|{label} doit être l'une de ces valeurs : {allowed}.
 1980|Le décalage horaire doit être un nombre de minutes entre -840 et 840.
-1981|C'est beaucoup d'entraînement pour une journée : reviens plus tard.
+1981|C'est beaucoup d'entraînement pour une journée : revenez plus tard.
 1982|Seuls les membres de l'équipe peuvent voir son entraînement.
 1983|Seuls le propriétaire, les managers et les coachs peuvent fixer l'entraînement de l'équipe.
 1984|Objectif introuvable.
@@ -1836,19 +1836,19 @@
 1986|Comment on joue
 1987|Comment le score est calculé
 1988|Garder ce build dans mon espace
-1989|Pour retrouver un build sur n'importe quel appareil, et le partager, garde-le dans ton espace.
-1990|Connecte-toi pour garder des builds dans ton espace, sur n'importe quel appareil.
-1991|Gardé dans ton espace
+1989|Pour retrouver un build sur n'importe quel appareil, et le partager, gardez-le dans votre espace.
+1990|Connectez-vous pour garder des builds dans votre espace, sur n'importe quel appareil.
+1991|Gardé dans votre espace
 1992|Fiche d'entraînement
 1993|Tous les rôles
 1994|{count, plural, one {# héros} other {# héros}}
 1995|Aucun héros n'est encore classé dans cette liste.
 1996|Aucune tier list pour l'instant
-1997|Crée une tier list : elle est gardée ici.
+1997|Créez une tier list : elle est gardée ici.
 1998|Ouvrir dans le labo de builds
 1999|Retirer ce build de mon espace
 2000|Aucun build gardé pour l'instant
-2001|Enregistre un build dans le labo de builds, puis garde-le dans ton espace.
+2001|Enregistrez un build dans le labo de builds, puis gardez-le dans votre espace.
 2002|Rien n'est gardé ici.
 2003|Héros travaillés
 2004|Aucun héros choisi.
@@ -1858,7 +1858,7 @@
 2008|Aucun exercice joué pour l'instant.
 2009|Ouvrir l'entraînement
 2010|Mon espace
-2011|Connecte-toi pour garder tes builds, tes tier lists et ta fiche d'entraînement, et les partager avec un lien.
+2011|Connectez-vous pour garder vos builds, vos tier lists et votre fiche d'entraînement, et les partager avec un lien.
 2012|Ne se termine pas
 2013|Se termine le {date}
 2014|{count, plural, one {Ouvert # fois} other {Ouvert # fois}}
@@ -1867,72 +1867,72 @@
 2017|Retirer le lien
 2018|Partager mon espace
 2019|{count} liens sur {max}
-2020|Quiconque a un lien voit ce qu'il partage, en lecture seule, sans compte. Un lien est la seule façon de partager ton espace : rien n'en est listé nulle part.
+2020|Quiconque a un lien voit ce qu'il partage, en lecture seule, sans compte. Un lien est la seule façon de partager votre espace : rien n'en est listé nulle part.
 2021|Le lien partage
 2022|Nom du lien (facultatif)
 2023|Pour mon coach
 2024|Le lien dure
 2025|Jusqu'à ce que je le retire
 2026|Créer le lien
-2027|Ton nouveau lien
-2028|Il n'est montré qu'une fois : copie-le maintenant. Quiconque l'a voit ce qu'il partage.
+2027|Votre nouveau lien
+2028|Il n'est montré qu'une fois : copiez-le maintenant. Quiconque l'a voit ce qu'il partage.
 2029|Adresse du lien
 2030|Copier le lien
-2031|Tes liens
-2032|Aucun lien pour l'instant : personne ne peut voir ton espace.
-2033|Ce que tu gardes sur le site : tes tier lists, tes builds et ta fiche d'entraînement. Partage tout, ou seulement ce que tu choisis, avec un lien.
-2034|Retirer ce lien ? Les personnes qui l'ont ne verront plus ton espace.
+2031|Vos liens
+2032|Aucun lien pour l'instant : personne ne peut voir votre espace.
+2033|Ce que vous gardez sur le site : vos tier lists, vos builds et votre fiche d'entraînement. Partagez tout, ou seulement ce que vous choisissez, avec un lien.
+2034|Retirer ce lien ? Les personnes qui l'ont ne verront plus votre espace.
 2035|Lien retiré
-2036|Retirer ce build de ton espace ?
+2036|Retirer ce build de votre espace ?
 2037|Build retiré
 2038|Cet espace n'est pas disponible
 2039|Retour au site
-2040|Cette adresse ne contient aucun lien. Demande le lien complet à la personne.
+2040|Cette adresse ne contient aucun lien. Demandez le lien complet à la personne.
 2041|Espace partagé
 2042|Espace de {name}
-2043|Partagé avec toi par un lien. Tu le vois tel qu'il est maintenant, et rien ici ne peut être modifié.
+2043|Partagé avec vous par un lien. Vous le voyez tel qu'il est maintenant, et rien ici ne peut être modifié.
 2044|Rien n'est partagé.
 2045|Mon espace | {site}
-2046|Ce que tu gardes sur le site, et les liens qui le partagent.
+2046|Ce que vous gardez sur le site, et les liens qui le partagent.
 2047|Espace partagé | {site}
-2048|Un espace que quelqu'un a partagé avec toi.
-2049|Choisis un héros de la liste, ou aucun.
-2050|Choisis ce que le lien partage.
-2051|Un lien dure 7, 30 ou 90 jours, ou jusqu'à ce que tu le retires.
+2048|Un espace que quelqu'un a partagé avec vous.
+2049|Choisissez un héros de la liste, ou aucun.
+2050|Choisissez ce que le lien partage.
+2051|Un lien dure 7, 30 ou 90 jours, ou jusqu'à ce que vous le retiriez.
 2052|Ce lien n'est pas valide.
-2053|Connecte-toi pour utiliser ton espace.
+2053|Connectez-vous pour utiliser votre espace.
 2054|Lien introuvable.
 2055|Ce lien n'existe pas ou a pris fin.
-2056|Tu peux garder au plus {max} builds dans ton espace.
-2057|Tu peux garder au plus {max} builds pour un héros.
-2058|Tu peux donner au plus {max} liens. Retires-en un d'abord.
+2056|Vous pouvez garder au plus {max} builds dans votre espace.
+2057|Vous pouvez garder au plus {max} builds pour un héros.
+2058|Vous pouvez donner au plus {max} liens. Retirez-en un d'abord.
 2059|Échauffement
 2060|Mécaniques
 2061|Concentration et mémoire
 2062|Tout
-2063|Réaction, visée et touches de compétences : réveille tes mains avant un scrim.
+2063|Réaction, visée et touches de compétences : réveillez vos mains avant un scrim.
 2064|Touches de compétences, dernier coup, ami ou ennemi et visée : la précision des mains.
-2065|Mémoire de séquence, test du chimpanzé et suivi visuel : garde l'information en tête.
+2065|Mémoire de séquence, test du chimpanzé et suivi visuel : gardez l'information en tête.
 2066|Les huit exercices, l'un après l'autre.
 2067|Joué aujourd'hui
 2068|Routines
-2069|Enchaîne plusieurs exercices, l'un après l'autre, et vois à la fin comment tu t'en es sorti.
+2069|Enchaînez plusieurs exercices, l'un après l'autre, et voyez à la fin comment vous vous en êtes sorti.
 2070|Choisir une routine
 2071|{count, plural, one {# exercice} other {# exercices}}
 2072|Commencer la routine
-2073|Ta propre routine
-2074|Coche les exercices voulus : ils se jouent dans l'ordre de la liste.
-2075|Coche au moins deux exercices.
+2073|Votre propre routine
+2074|Cochez les exercices voulus : ils se jouent dans l'ordre de la liste.
+2075|Cochez au moins deux exercices.
 2076|Routine terminée
-2077|Tes résultats, exercice par exercice.
-2078|Tes résultats
+2077|Vos résultats, exercice par exercice.
+2078|Vos résultats
 2079|Record
 2080|Rien n'a été joué dans cette routine.
 2081|Recommencer
 2082|Routine
 2083|Passer cet exercice
 2084|Arrêter la routine
-2085|Voir ton résultat
+2085|Voir votre résultat
 2086|Suivant : {name}
 2087|Classement
 2088|Montrer le classement aux joueurs
@@ -1945,7 +1945,7 @@
 2095|Le staff n'a pas ouvert le classement aux joueurs.
 2096|Les deux formes
 2097|{count, plural, one {# combo} other {# combos}}
-2098|Aucun objectif sur un héros pour l'instant. Demande aux joueurs d'acquérir les combos d'un héros.
+2098|Aucun objectif sur un héros pour l'instant. Demandez aux joueurs d'acquérir les combos d'un héros.
 2099|Le staff n'a encore rien demandé sur les héros.
 2100|Une équipe a au plus {max} objectifs sur des héros.
 2101|Aucun héros n'a encore de combo : les éditeurs les écrivent dans les guides des héros.
@@ -1955,27 +1955,27 @@
 2105|Chaque joueur doit acquérir les combos de ces héros, dans la forme choisie. Les combos sont ceux que les éditeurs ont écrits pour le héros.
 2106|S'entraîner
 2107|Combos à vérifier aujourd'hui
-2108|Tu as acquis ces combos il y a un moment : les maîtrises-tu encore ?
+2108|Vous avez acquis ces combos il y a un moment : les maîtrisez-vous encore ?
 2109|Toujours maîtrisé
 2110|Rouillé
 2111|{count} de plus après celles-ci.
 2112|Rien à vérifier aujourd'hui.
 2113|Combos à apprendre
-2114|Les combos des héros sur lesquels tu travailles et de ceux que tes équipes demandent, que tu n'as pas encore acquis.
-2115|Tu le reverras dans {days}.
-2116|Dis si tu maîtrises encore ce combo : true ou false.
-2117|Ce combo n'est pas dans ton programme de révision.
+2114|Les combos des héros sur lesquels vous travaillez et de ceux que vos équipes demandent, que vous n'avez pas encore acquis.
+2115|Vous le reverrez dans {days}.
+2116|Dites si vous maîtrisez encore ce combo : true ou false.
+2117|Ce combo n'est pas dans votre programme de révision.
 2118|Ce héros n'a pas encore de combo.
 2119|L'équipe demande déjà cela.
 2120|Regarder à partir de {time}
 2121|Voir la vidéo
-2122|Ligne {line} : écris un temps comme 12:30, puis ce qu'il faut regarder.
+2122|Ligne {line} : écrivez un temps comme 12:30, puis ce qu'il faut regarder.
 2123|Ligne {line} : {max} caractères au maximum.
 2124|Une revue de vidéo compte au plus {max} moments.
 2125|Lien de la vidéo
 2126|Moments à revoir
 2128|Un moment par ligne : le temps (12:30 ou 1:02:03), puis ce qu'il faut regarder.
-2129|Ce qu'il faut travailler : objectifs, mécaniques, combos et revues de vidéos. Toi seul peux le voir.
+2129|Ce qu'il faut travailler : objectifs, mécaniques, combos et revues de vidéos. Vous seul pouvez le voir.
 2130|Revue de vidéo
 2131|À regarder
 2132|En cours de revue
@@ -2009,7 +2009,7 @@
 2161|Impossible à vérifier : les données de ce héros sont incomplètes.
 2162|{count, plural, one {# valeur ne s'applique pas à ce héros} other {# valeurs ne s'appliquent pas à ce héros}}
 2163|{count, plural, one {# valeur ne peut pas être vérifiée : les données du héros sont incomplètes} other {# valeurs ne peuvent pas être vérifiées : les données du héros sont incomplètes}}
-2164|{count, plural, one {# valeur dépend du héros : choisis-en un pour la compter} other {# valeurs dépendent du héros : choisis-en un pour les compter}}
+2164|{count, plural, one {# valeur dépend du héros : choisissez-en un pour la compter} other {# valeurs dépendent du héros : choisissez-en un pour les compter}}
 2165|{count, plural, one {# valeur temporaire, hors du total} other {# valeurs temporaires, hors du total}}
 2159|Une valeur qui dépend du héros ne compte que si elle s'applique au héros choisi. Une valeur temporaire est montrée à part et n'est pas dans le total.
 2166|Stat du héros
@@ -2047,7 +2047,7 @@
 2198|Retirer cette option
 2199|Ajouter une option
 2200|Options du choix (ce qu'un héros ou un objet peut prendre)
-2201|Une condition n'est pas terminée : remplis-la ou retire-la.
+2201|Une condition n'est pas terminée : remplissez-la ou retirez-la.
 2202|{label} fait référence à quelque chose qui n'existe pas.
 2203|{label} doit lister les options de la stat.
 2204|{label} liste deux fois la même option.
@@ -2063,9 +2063,9 @@
 2214|{label} liste deux fois la même stat avec les mêmes conditions.
 2215|Un choix demande entre {min} et {max} options.
 2216|Cette stat est utilisée par {count} objets, arcanes ou héros : elle ne peut pas passer d'un nombre à un choix (ou l'inverse) tant qu'ils s'en servent.
-2217|L'option « {name} » est utilisée par {count} objets, arcanes ou héros : retire-la d'abord de chez eux.
-2218|{count} valeurs de cette stat ne sont pas des nombres entiers : change-les d'abord.
-2219|Ce tag est nommé dans les conditions de {count} objets ou arcanes : retire-le d'abord de chez eux.
+2217|L'option « {name} » est utilisée par {count} objets, arcanes ou héros : retirez-la d'abord de chez eux.
+2218|{count} valeurs de cette stat ne sont pas des nombres entiers : changez-les d'abord.
+2219|Ce tag est nommé dans les conditions de {count} objets ou arcanes : retirez-le d'abord de chez eux.
 2220|Traductions
 2221|Échec
 2222|À la main
@@ -2111,7 +2111,7 @@
 2265|Textes en {language}
 2266|Afficher
 2267|Aucun texte ne correspond.
-2268|Rien à traduire pour l'instant : écris une stat, un objet ou un tag et il apparaît ici.
+2268|Rien à traduire pour l'instant : écrivez une stat, un objet ou un tag et il apparaît ici.
 2269|La traduction a commencé
 2270|Les textes en échec seront réessayés
 2271|Traduction enregistrée
@@ -2140,18 +2140,18 @@
 2294|{count, plural, one {# objet mis à jour} other {# objets mis à jour}}
 2295|Terminer le classement
 2296|Classer en lot
-2301|Coche les objets de la liste, puis choisis leur catégorie ou leur emplacement.
+2301|Cochez les objets de la liste, puis choisissez leur catégorie ou leur emplacement.
 2298|{label} doit lister entre 1 et {max} objets.
 2299|{label} contient deux fois le même objet.
-2300|Dis ce qu'il faut changer : l'emplacement, la catégorie, ou les deux.
+2300|Dites ce qu'il faut changer : l'emplacement, la catégorie, ou les deux.
 2302|Caractères utilisés sur le compte cette période : {used} (sans limite).
 2303|Caractères utilisés sur le compte cette période : {used} sur {limit}.
 2304|Elle s'arrête à {percent} % du quota, pour en laisser aux autres usages de la clé.
 2305|Quota utilisé
 2306|Traduire en {language}
-2307|Une langue est traduite dès que quelqu'un la demande : un visiteur qui lit le site dans cette langue, ou toi avec les boutons plus.
+2307|Une langue est traduite dès que quelqu'un la demande : un visiteur qui lit le site dans cette langue, ou vous avec les boutons plus.
 2308|Traduire dans toutes les langues
-2309|Chaque texte est affiché tel qu'il a été saisi, et tu peux le traduire à la main plus bas. Pour que tout soit traduit tout seul, ajoute ta clé DeepL au serveur sous le nom DEEPL_API_KEY (voir le README), puis redémarre-le.
+2309|Chaque texte est affiché tel qu'il a été saisi, et vous pouvez le traduire à la main plus bas. Pour que tout soit traduit tout seul, ajoutez votre clé DeepL au serveur sous le nom DEEPL_API_KEY (voir le README), puis redémarrez-le.
 2310|Quota atteint
 2311|Rien n'est envoyé tant que le quota n'est pas renouvelé ou augmenté.
 2312|Ce que le staff écrit est gardé tel quel et traduit dans les langues dans lesquelles le site est lu. Un visiteur le lit dans sa langue ; tant qu'une traduction n'existe pas, il le lit tel que saisi.
@@ -2162,11 +2162,11 @@
 2316|Proposer les voies
 2321|Proposer les voies de toutes les séries
 2319|Rien de plus ne peut être proposé avec certitude.
-2324|Rien de plus ne peut être proposé avec certitude : glisse les voies toi-même.
-2318|Seules les voies que celles des héros rendent certaines sont proposées ; celles que tu as saisies sont gardées, et tu pourras changer chacune ensuite dans l'éditeur.
+2324|Rien de plus ne peut être proposé avec certitude : glissez les voies vous-même.
+2318|Seules les voies que celles des héros rendent certaines sont proposées ; celles que vous avez saisies sont gardées, et vous pourrez changer chacune ensuite dans l'éditeur.
 2317|{series, plural, one {# série peut} other {# séries peuvent}} recevoir des voies proposées ({count, plural, one {# voie} other {# voies}} en tout).
 2322|Voies enregistrées sur {count, plural, one {# série} other {# séries}}
-2323|{count, plural, one {# voie proposée} other {# voies proposées}} : change-les en les glissant.
+2323|{count, plural, one {# voie proposée} other {# voies proposées}} : changez-les en les glissant.
 2325|Débloqué au niveau {level}
 2326|Tous les objets du jeu, par emplacement et par catégorie de la boutique.
 2327|Les arcanes du jeu, rouges, bleues et vertes, et ce que chacune apporte.
@@ -2201,7 +2201,7 @@
 2356|Relisez et partagez
 2357|Chaque manche est conservée : exportez-la, partagez un lien ou bâtissez-en des tier lists.
 2358|Attaque de base
-2359|Journal du draft
+2359|Journal de la draft
 2360|Chrono de la partie
 2362|Filtres
 2368|Démarrage rapide
@@ -2234,7 +2234,7 @@
 2383|Le taux de pick et le taux de ban comptent les parties de la période où le héros a été choisi ou banni.
 2384|Un petit échantillon est signalé, jamais masqué : lisez-le avec prudence.
 2367|Aucune partie n'a été saisie sous cette règle sur cette période.
-2408|Ordre du draft
+2408|Ordre de la draft
 2409|Scène compétitive
 2410|Vos tier lists
 2411|30 jours
@@ -2316,7 +2316,7 @@
 2539|Afficher toutes les séries
 2540|Saisie rapide
 2541|Décrire la série
-2542|L'évènement, la date, les deux équipes et la règle du draft.
+2542|L'évènement, la date, les deux équipes et la règle de la draft.
 2543|Choisir les héros
 2544|Cliquez sur un emplacement, tapez le nom d'un héros et appuyez sur Entrée : l'emplacement libre suivant se remplit.
 2545|Donner sa voie à chaque héros
@@ -2527,7 +2527,7 @@
 2692|Code source
 2693|Rechercher une stat
 2694|Rechercher un tag
-2697|Choisis un nom dans la liste.
+2697|Choisissez un nom dans la liste.
 2696|{count, plural, one {# choisi} other {# choisis}}
 2695|Un nom a été tapé mais pas choisi dans la liste : {name}
 2698|Couleur et groupe
@@ -2577,7 +2577,7 @@
 2742|Comment les héros sont classés
 2743|Les parties de tournoi d'abord : dans chaque voie, les héros joués au moins {count} fois ces trois derniers mois sont classés par un score (leur taux de victoire ramené vers 50 %, les parties récentes pesant plus). Le meilleur est SS, le pire D, et les tiers du milieu se partagent l'écart à parts égales.
 2744|Les héros trop peu joués prennent le tier que la rédaction leur a donné. Les autres attendent sous « Pas encore classé ». La liste se met à jour toute seule à chaque série de tournoi saisie.
-2745|Fais ta propre tier list
+2745|Faites votre propre tier list
 2746|Tier list Honor of Kings : {lane}
 2747|Tier list Honor of Kings
 2748|Mis à jour le {date}
@@ -2585,7 +2585,7 @@
 2750|Les meilleurs héros d'Honor of Kings Global dans chaque voie, de SS à D : d'abord les parties de tournoi des trois derniers mois, puis les notes de la rédaction pour les héros trop peu joués.
 2751|Tier list HOK — les meilleurs héros d'Honor of Kings par voie | {site}
 2752|La tier list d'Honor of Kings Global pour chaque voie, de SS à D : classée par les parties de tournoi des trois derniers mois, et par la rédaction pour les héros trop peu joués.
-2753|Créateur de tier list HOK — fais ta tier list Honor of Kings | {site}
+2753|Créateur de tier list HOK — faites votre tier list Honor of Kings | {site}
 2754|Tier list
 2755|Créateur de tier list
 2756|Tier list HOK {lane} ({month}) — les meilleurs héros {lane} d'Honor of Kings | {site}
@@ -2594,7 +2594,7 @@
 2759|HOK {name} — arcane d'Honor of Kings : stats et couleur | {site}
 2760|HOK {name} — sort d'Honor of Kings : effet et temps de recharge | {site}
 2761|Entraînement Honor of Kings
-2762|Combos, réflexes et situations de carte pour les joueurs d'Honor of Kings Global : choisis les héros que tu travailles, note leurs combos et mécaniques, entraîne tes réactions et étudie des situations sur la carte.
+2762|Combos, réflexes et situations de carte pour les joueurs d'Honor of Kings Global : choisissez les héros que vous travaillez, notez leurs combos et mécaniques, entraînez vos réactions et étudiez des situations sur la carte.
 2763|Situations de carte
 2764|{name} : build, compétences et counters — HOK Honor of Kings | {site}
 2765|{name} : build et compétences — HOK Honor of Kings | {site}
@@ -2603,17 +2603,17 @@
 2768|{site} — simulateur de draft HOK Honor of Kings, scrims et tier list
 2769|Héros HOK — tous les héros d'Honor of Kings, compétences, builds et voies | {site}
 2770|Scrims HOK — simulateur de draft Honor of Kings avec bans et picks | {site}
-2771|Organise des séries de scrims Honor of Kings Global avec l'ordre de bans et picks compétitif : un simulateur de draft gratuit pour les équipes, avec une salle de draft en direct et l'historique de chaque partie.
+2771|Organisez des séries de scrims Honor of Kings Global avec l'ordre de bans et picks compétitif : un simulateur de draft gratuit pour les équipes, avec une salle de draft en direct et l'historique de chaque partie.
 2772|Entraînement HOK — combos, réflexes et situations de carte Honor of Kings | {site}
-2773|Entraîne-toi pour Honor of Kings Global : choisis les héros que tu travailles, note les combos et mécaniques, teste tes réflexes et étudie des situations sur la carte.
+2773|Entraînez-vous pour Honor of Kings Global : choisissez les héros que vous travaillez, notez les combos et mécaniques, testez vos réflexes et étudiez des situations sur la carte.
 2774|Entraînement des réflexes HOK — exercices de réaction et d'esquive Honor of Kings | {site}
-2775|Des exercices de réflexes pour les joueurs d'Honor of Kings Global : réagis, esquive et vise contre la montre, et vois tes temps progresser.
+2775|Des exercices de réflexes pour les joueurs d'Honor of Kings Global : réagissez, esquivez et visez contre la montre, et voyez vos temps progresser.
 2776|Situations de carte HOK — entraînement macro Honor of Kings | {site}
 2777|Des situations de parties d'Honor of Kings Global dessinées sur la carte : où aller, quoi faire et pourquoi. De l'entraînement macro pour chaque voie.
 2778|Équipes HOK — effectifs et staff d'équipes Honor of Kings Global | {site}
-2779|Les équipes d'Honor of Kings Global : crée une équipe, invite joueurs et staff, partage un agenda et trouve des partenaires de scrim.
+2779|Les équipes d'Honor of Kings Global : créez une équipe, invitez joueurs et staff, partagez un agenda et trouvez des partenaires de scrim.
 2780|Trouver un scrim HOK — partenaires de scrim Honor of Kings Global | {site}
-2781|Calculateur de build HOK — teste des builds et stats Honor of Kings | {site}
+2781|Calculateur de build HOK — testez des builds et stats Honor of Kings | {site}
 2782|Objets HOK — tous les objets d'Honor of Kings avec stats et prix | {site}
 2783|Arcanes HOK — tous les arcanes d'Honor of Kings, rouges, bleus et verts | {site}
 2784|Sorts HOK — sorts d'invocateur d'Honor of Kings et temps de recharge | {site}
@@ -2796,11 +2796,11 @@
 2961|Mode
 2962|Jouer un héros
 2963|Regarder dix bots
-2964|Dix bots jouent tout le match. Pendant que tu regardes, change la vitesse et la vue : tout, ou ce que voit une équipe.
+2964|Dix bots jouent tout le match. Pendant que vous regardez, changez la vitesse et la vue : tout, ou ce que voit une équipe.
 2965|Éliminations et morts
 2966|Équipe rouge
 2967|Équipe bleue
-2968|Tourne ton téléphone à l’horizontale pour regarder.
+2968|Tournez votre téléphone à l’horizontale pour regarder.
 2969|Vitesse
 2970|Victoire des Bleus
 2971|Victoire des Rouges
@@ -2808,8 +2808,8 @@
 2973|Durée de la partie
 2974|Éliminations bleues
 2975|Éliminations rouges
-2982|Joue un match complet d’Honor of Kings avec un héros, vu de haut sur la carte. Déplace-toi avec le joystick ou Z Q S D et attaque avec les boutons : tes compétences sont lancées pour toi. Ta macro est notée en coulisses (où tu vas, ce que tu prends et quand), et la note arrive à la fin.
-2976|Déplacement : maintiens et glisse, ou Z Q S D
+2982|Jouez un match complet d’Honor of Kings avec un héros, vu de haut sur la carte. Déplacez-vous avec le joystick ou Z Q S D et attaquez avec les boutons : vos compétences sont lancées pour vous. Votre macro est notée en coulisses (où vous allez, ce que vous prenez et quand), et la note arrive à la fin.
+2976|Déplacement : maintenez et glissez, ou Z Q S D
 2977|Attaquer
 2978|Ennemis en vue
 2979|Sbires et monstres
@@ -2974,22 +2974,22 @@
 3141|Trop d'essais sur ce compte. Réessayez plus tard.
 3139|Trop d'essais sur ce compte. Vous pourrez réessayer à {time}.
 3140|Trop d'essais sur ce compte. Vous pourrez réessayer le {date}.
-3142|Des chiffres sont éparpillés sur le plateau. Tu as 5 secondes pour retenir où ils sont : ensuite, ou dès que tu touches le 1, ils sont cachés. Touche-les dans l'ordre à partir de 1. Trois erreurs mettent fin à la partie.
-3143|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touche celles qui étaient allumées. Chaque niveau ajoute une balle à suivre et plus de balles sur le terrain ; trois vies.
+3142|Des chiffres sont éparpillés sur le plateau. Vous avez 5 secondes pour retenir où ils sont : ensuite, ou dès que vous touchez le 1, ils sont cachés. Touchez-les dans l'ordre à partir de 1. Trois erreurs mettent fin à la partie.
+3143|Certaines balles s'allument, puis toutes se ressemblent et bougent. Quand elles s'arrêtent, touchez celles qui étaient allumées. Chaque niveau ajoute une balle à suivre et plus de balles sur le terrain ; trois vies.
 3144|Sans timer
 3148|30 secondes par action
-3149|Comme en jeu : si le temps est écoulé, un héros est choisi pour toi et un ban est passé.
-3150|Prends tout ton temps : rien n'est choisi ni passé à ta place.
+3149|Comme en jeu : si le temps est écoulé, un héros est choisi pour vous et un ban est passé.
+3150|Prenez tout votre temps : rien n'est choisi ni passé à votre place.
 3147|Timer de la draft
-3145|N'importe quel héros peut être choisi, quel que soit son rôle · sans timer : prends ton temps
-3146|Choisis un héros à bannir · sans timer : prends ton temps
-3151|Choisis un timer de draft : 30 secondes par action ou sans timer.
+3145|N'importe quel héros peut être choisi, quel que soit son rôle · sans timer : prenez votre temps
+3146|Choisissez un héros à bannir · sans timer : prenez votre temps
+3151|Choisissez un timer de draft : 30 secondes par action ou sans timer.
 3152|Choisissez une pièce pour voir ses détails
 3168|Simulateur de draft HOK — ban et pick Honor of Kings gratuit, scrims | {site}
 3169|Simulateur de draft Honor of Kings gratuit : Global Ban & Pick, Classique et Free For All, avec ou sans timer, sans compte. Organisez des scrims et gardez chaque partie.
 3167|Simulateur de draft HOK et scrims
 3166|Bannissez et choisissez avec un chrono de 30 secondes ou sans timer, seul, sur un seul appareil ou en ligne.
-3153|Ordre du draft Global Ban & Pick
+3153|Ordre de la draft Global Ban & Pick
 3154|Dix bans et dix picks, dans l'ordre dessiné ci-dessous. Sur une série, une équipe ne peut pas reprendre un héros qu'elle a déjà joué dans une partie précédente.
 3155|Dix picks et aucun ban, dans cet ordre : {order}. Un héros ne peut être pris qu'une fois par partie, par l'un ou l'autre camp.
 3156|Le même ordre sans bans, mais un héros ne bloque que son propre camp : les deux équipes peuvent jouer les mêmes héros. En ligne, chaque camp ne voit que ses propres picks jusqu'à la fin.
@@ -3001,6 +3001,7 @@
 3162|Oui. Le Global Ban & Pick fait dix bans et dix picks dans l'ordre compétitif montré plus haut, et les héros de chaque équipe s'épuisent au fil de la série.
 3163|Deux équipes peuvent-elles drafter en ligne ?
 3164|Oui. Partagez le lien de la salle : chaque capitaine bannit et choisit depuis son propre appareil, avec un chrono de 30 secondes ou sans timer.
-3165|Comment fonctionne le draft HOK
+3165|Comment fonctionne la draft HOK
 3170|{name}, héros de Honor of Kings
 3171|Aussi appelé : {names}
+3172|Non publiée

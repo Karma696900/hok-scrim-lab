@@ -49,7 +49,7 @@ export function createStatsRouter({ store, config }) {
     "/overview",
     wrap(async request => {
       const id = viewerId(request);
-      const [totals, active, recent, tierLists, heroes, lastUpdated, sourceUpdated, catalog] =
+      const [totals, active, recent, tierLists, heroes, lastUpdated, sourceUpdated, catalog, played] =
         await Promise.all([
           store.countVisibleSeries(id),
           store.listSeries(id, { limit: 5, offset: 0, filters: { status: "active" } }),
@@ -58,7 +58,8 @@ export function createStatsRouter({ store, config }) {
           store.readHeroes(),
           store.readMetadata("rosterUpdatedAt"),
           store.readMetadata("rosterSourceUpdated"),
-          store.readCatalog()
+          store.readCatalog(),
+          store.competitiveSummary()
         ]);
       const present = ({ series, ctx }) => summarize(series, ctx);
       return {
@@ -67,7 +68,8 @@ export function createStatsRouter({ store, config }) {
           series: totals.series,
           activeSeries: totals.active,
           games: totals.games,
-          tierLists: tierLists.total
+          tierLists: tierLists.total,
+          tournamentGames: played.games // what the site holds, for somebody who has no game of their own
         },
         active: active.items.map(present),
         recent: recent.items.map(present),

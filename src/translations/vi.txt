@@ -1328,7 +1328,7 @@
 1457|Các tình huống do quản trị viên chuẩn bị: đặt mình trên bản đồ và quyết định phải làm gì.
 1458|Tình huống mới
 1459|{count} điểm đánh dấu
-1460|Bản nháp
+1460|Draft
 1461|Chưa có tình huống
 1462|Quản trị viên chưa chuẩn bị tình huống nào. Hãy quay lại sau.
 1463|Hãy tải bản đồ lên trước.
@@ -3004,3 +3004,4 @@
 3165|Cách draft HOK hoạt động
 3170|{name}, tướng Honor of Kings
 3171|Còn được gọi là: {names}
+3172|Chưa đăng

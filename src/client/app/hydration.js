@@ -1,4 +1,4 @@
-import { app } from "../lib/dom.js";
+import { app, applyVars } from "../lib/dom.js";
 
 // Hydration: the page the server drew (data-ssr) is reconciled with the first client render instead
 // of being replaced, so the painted elements (heading, text) stay the same nodes and the largest
@@ -46,14 +46,19 @@ function morphChildren(from, to) {
   }
 }
 
+// The reconciliation compares attributes, and the drawing that comes has no style attribute: the widths that the page
+// writes through the style object (data-p, see lib/dom.js) are written again on what was kept.
+function reconcile(element, html) {
+  const template = document.createElement("template");
+  template.innerHTML = html;
+  morphChildren(element, template.content);
+  applyVars(element);
+}
+
 /** What the pages loaded on demand need to keep the server-drawn markup (see hydrate.js). */
 export const hydration = {
   active: () => hydrating,
-  morph(element, html) {
-    const template = document.createElement("template");
-    template.innerHTML = html;
-    morphChildren(element, template.content);
-  }
+  morph: reconcile
 };
 
 /**
@@ -80,9 +85,7 @@ export function installHydration() {
       if (html.includes('class="loading-line"') && this.childElementCount > 1) {
         return;
       } // data still on its way: keep the drawn page instead of collapsing it
-      const template = document.createElement("template");
-      template.innerHTML = html;
-      morphChildren(this, template.content);
+      reconcile(this, html);
     }
   });
 }

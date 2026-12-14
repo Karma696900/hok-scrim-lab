@@ -11,7 +11,7 @@ export const app = document.querySelector("#view");
 // come from data (the width of a bar, a share of a ring) travel as data-p and are written as the
 // custom property --p through the style object, which the policy allows. This runs for everything
 // that is added to the page, now and later.
-function applyVars(root) {
+export function applyVars(root) {
   const nodes = root.matches?.("[data-p]") ? [root] : [];
   nodes.push(...(root.querySelectorAll?.("[data-p]") ?? []));
   for (const node of nodes) {
@@ -98,12 +98,15 @@ export function heroCard(hero, options = {}) {
     ${imageMarkup(hero, "", eager, late, true)}<span class="hero-card-copy"><span class="hero-card-name">${escapeHtml(hero.name)}</span><span class="hero-card-meta"><span class="hero-card-lanes">${laneIconsOf}</span><span>${escapeHtml(role)}</span></span></span>${stateLabel ? `<span class="hero-card-state">${escapeHtml(stateLabel)}</span>` : ""}</button>`;
 }
 
-/** The roster note under a page heading: the cache that is used, or a roster that is missing. */
+/**
+ * The roster note under a page heading: a roster that is missing, for everybody; the cache that is used, for the
+ * administrator alone (it means nothing to a player).
+ */
 export function dataNotice() {
   const note = message =>
     `<div class="note note--warn">${icon("warn", "i--sm")}<span>${message}</span></div>`;
   if (state.roster?.heroes?.length) {
-    return state.roster.usingCache
+    return state.roster.usingCache && state.auth.user?.isAdmin
       ? note(
           t("Using the last validated roster cache · Source sync: {date}", {
             date: escapeHtml(state.roster.sourceUpdated || t("unknown"))

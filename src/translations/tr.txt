@@ -1328,7 +1328,7 @@
 1457|Yöneticilerin hazırladığı durumlar: haritada yerini al ve ne yapacağına karar ver.
 1458|Yeni durum
 1459|{count} işaret
-1460|Taslak
+1460|Draft
 1461|Henüz durum yok
 1462|Yöneticiler henüz bir durum hazırlamadı. Yakında tekrar gel.
 1463|Önce bir harita yükle.
@@ -3004,3 +3004,4 @@
 3165|HOK draftı nasıl işler
 3170|{name}, Honor of Kings kahramanı
 3171|Diğer adları: {names}
+3172|Yayınlanmadı

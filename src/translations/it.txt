@@ -1328,7 +1328,7 @@
 1457|Situazioni preparate dagli amministratori: posizionati sulla mappa e decidi cosa fare.
 1458|Nuova situazione
 1459|{count} segnaposto
-1460|Bozza
+1460|Draft
 1461|Ancora nessuna situazione
 1462|Gli amministratori non hanno ancora preparato situazioni. Torna presto.
 1463|Carica prima una mappa.
@@ -3004,3 +3004,4 @@
 3165|Come funziona il draft di HOK
 3170|{name}, eroe di Honor of Kings
 3171|Noto anche come: {names}
+3172|Non pubblicata

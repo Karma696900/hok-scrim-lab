@@ -24,6 +24,7 @@ export function installFakeDom({ search = "", pathname = "/" } = {}) {
     documentElement: { ...element(), lang: "en", dir: "ltr" },
     body: element(),
     createElement: element,
+    getElementById: () => element(),
     querySelector: () => element(),
     querySelectorAll: () => []
   };
@@ -31,6 +32,13 @@ export function installFakeDom({ search = "", pathname = "/" } = {}) {
     observe() {}
   };
   globalThis.Node = { ELEMENT_NODE: 1 };
+  // the hydration reads the native accessor of innerHTML when it loads
+  globalThis.Element = class {
+    get innerHTML() {
+      return "";
+    }
+    set innerHTML(_html) {}
+  };
   globalThis.location = { search, pathname, href: `http://localhost${pathname}${search}` };
   globalThis.history = { replaceState() {}, pushState() {} };
   globalThis.window = globalThis;

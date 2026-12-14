@@ -1328,7 +1328,7 @@
 1457|Situasi yang disiapkan administrator: tempatkan dirimu di peta dan putuskan apa yang harus dilakukan.
 1458|Situasi baru
 1459|{count} penanda
-1460|Draf
+1460|Draft
 1461|Belum ada situasi
 1462|Administrator belum menyiapkan situasi apa pun. Kembali lagi nanti.
 1463|Unggah peta dulu.
@@ -3004,3 +3004,4 @@
 3165|Cara kerja draft HOK
 3170|{name}, hero Honor of Kings
 3171|Juga dikenal sebagai: {names}
+3172|Belum diterbitkan
