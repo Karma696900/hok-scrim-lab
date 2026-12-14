@@ -50,6 +50,8 @@
   },
   "/tier-list": {
     "period": { "from": "2026-08-01", "to": "2026-10-31" },
+    "lastGame": "2026-10-15",
+    "stale": false,
     "minGames": 10,
     "totalGames": 120,
     "season": 15,
