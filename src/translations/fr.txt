@@ -3005,3 +3005,8 @@
 3170|{name}, héros de Honor of Kings
 3171|Aussi appelé : {names}
 3172|Non publiée
+3174|Ouvert à tous
+3173|Tous les héros de chaque voie, classés de SS à D.
+3175|Comment jouer chaque héros, écrit par des joueurs : builds, combos et conseils.
+3176|Le rang de chaque héros dans chaque voie, selon les éditeurs.
+3177|Les parties de tournoi dont viennent les statistiques du site.

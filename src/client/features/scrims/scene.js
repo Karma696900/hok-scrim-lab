@@ -26,6 +26,17 @@ function candidates(salt, prefer) {
  * The stage: `title` and `text` are already translated, `figures` are [value, label] pairs, `actions` is
  * the markup of the buttons. `prefer` lists the ids of the heroes whose covers come first.
  */
+/** The big numbers of the stage; none when the person has nothing yet (a row of zeros reads as a broken page). */
+const figuresHtml = (figures, className) =>
+  figures.length
+    ? `<ul class="sc-figures ${className}">${figures
+        .map(
+          ([value, label]) =>
+            `<li><b class="stat-value">${value}</b><span class="stat-label">${label}</span></li>`
+        )
+        .join("")}</ul>`
+    : "";
+
 export function sceneHtml({
   title,
   text,
@@ -45,12 +56,7 @@ export function sceneHtml({
         <div class="page-head sc-scene__head"><div><h1>${title}</h1><p>${text}</p></div></div>
         <div class="hstack wrap sc-scene__actions">${actions}</div>
       </div>
-      <ul class="sc-figures ${figuresClass}">${figures
-        .map(
-          ([value, label]) =>
-            `<li><b class="stat-value">${value}</b><span class="stat-label">${label}</span></li>`
-        )
-        .join("")}</ul>
+      ${figuresHtml(figures, figuresClass)}
     </div>
   </section>`;
 }

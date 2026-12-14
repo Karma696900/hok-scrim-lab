@@ -8,6 +8,7 @@ import { TIERS } from "../../../shared/tier-names.js";
 import { t } from "../../app/browser-i18n.js";
 import { laneLabel } from "../../domain/lanes.js";
 import { app, dataNotice, escapeHtml, id } from "../../lib/dom.js";
+import { doorsHtml, paintDoors } from "../../domain/doors.js";
 import { fillSceneArt, sceneHero } from "../../domain/scene-art.js";
 import { state } from "../../app/app-state.js";
 import { boardMarkup, leadHero, moveBar, reserve, stage, toolbar } from "./tier-list-markup.js";
@@ -28,6 +29,9 @@ export function createEmptyTierList(lane) {
     unranked: []
   };
 }
+
+/** Where the heroes of the doors start in the roster (an empty maker shows ready tier lists and the way to the heroes). */
+const DOORS_AT = 33;
 
 export function renderTierLists() {
   if (!tierUi.chosen && !visibleTierLists().length && state.tierLists.length) {
@@ -52,8 +56,9 @@ export function renderTierLists() {
   const rosterMissing = !state.roster?.heroes?.length;
   const body = list
     ? `${toolbar(list, canEdit)}<div class="tl-board rise d-2${tierUi.picked ? " is-picking" : ""}">${boardMarkup(list, canEdit)}</div>${canEdit ? `<p class="tl-hint muted">${icon("info", "i--sm")}<span>${t("Drag a hero to a tier, or click it and choose the tier.")} ${t("Arrow keys move between heroes, Enter picks one, 1 to 9 send it to that tier, 0 back to Unranked.")}</span></p>` : ""}<div class="tier-dock">${moveBar(list)}${reserve(list, canEdit)}</div>`
-    : `<section class="tl-empty rise d-1"><p><b>${t("No {laneName} tier list yet", { laneName: escapeHtml(laneName) })}</b><span>${state.tierLaneFilter === "all" ? t("An All Roles list ranks every Global hero.") : t("A lane list holds only the heroes of that lane (one Flowborn).")}</span></p></section>`;
+    : `<section class="tl-empty rise d-1"><p><b>${t("No {laneName} tier list yet", { laneName: escapeHtml(laneName) })}</b><span>${state.tierLaneFilter === "all" ? t("An All Roles list ranks every Global hero.") : t("A lane list holds only the heroes of that lane (one Flowborn).")}</span></p></section>${doorsHtml(["tierList", "meta", "heroes"], DOORS_AT)}`;
   app.innerHTML = `${stage(list, laneName)}${rosterMissing ? dataNotice() : ""}${body}${rosterMissing ? "" : dataNotice()}`;
+  paintDoors(app, DOORS_AT);
   fillSceneArt(app.querySelector(".tl-stage__art"), leadHero(list) ?? sceneHero(0));
   if (tierUi.focus) {
     const chip = [...app.querySelectorAll(".tier-avatar[data-hero-id]")].find(

@@ -33,6 +33,7 @@
     ],
     "tier-list": ["components/tier-board.css", "pages/tier-list-public.css"],
     "tier-lists": [
+      "components/doors.css",
       "components/tier-board.css",
       "pages/tier-lists.css",
       "pages/tier-lists-picked-hero.css"
@@ -81,17 +82,19 @@
     ],
     "space": ["pages/community.css", "pages/space.css"],
     "space-shared": ["pages/community.css", "pages/space.css"],
-    "agenda": ["pages/community.css", "pages/agenda.css"],
+    "agenda": ["components/doors.css", "pages/community.css", "pages/agenda.css"],
     "inbox": ["pages/community.css", "pages/inbox.css"],
-    "discord": ["pages/community.css", "pages/discord.css"],
+    "discord": ["components/doors.css", "pages/community.css", "pages/discord.css"],
     "reports": ["pages/community.css", "pages/admin.css"],
     "tournaments": [
+      "components/doors.css",
       "components/workspace.css",
       "components/workspace-side-panel.css",
       "pages/tournaments.css",
       "pages/tournaments-picker.css"
     ],
     "guides": [
+      "components/doors.css",
       "components/build.css",
       "components/workspace.css",
       "components/workspace-side-panel.css",
@@ -104,6 +107,7 @@
     "arcana": ["pages/gamedata.css", "pages/gamedata-piece.css"],
     "spells": ["pages/gamedata.css", "pages/gamedata-piece.css"],
     "simulation": [
+      "components/doors.css",
       "pages/community.css",
       "pages/simulation.css",
       "pages/simulation-board.css",

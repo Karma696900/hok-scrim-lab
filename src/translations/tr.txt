@@ -3005,3 +3005,8 @@
 3170|{name}, Honor of Kings kahramanı
 3171|Diğer adları: {names}
 3172|Yayınlanmadı
+3174|Herkese açık
+3173|Her koridorun tüm kahramanları, SS'den D'ye sıralı.
+3175|Her kahraman nasıl oynanır, oyuncuların kaleminden: buildler, kombolar ve ipuçları.
+3176|Editörlere göre her kahramanın her koridordaki seviyesi.
+3177|Sitedeki istatistiklerin kaynağı olan turnuva maçları.

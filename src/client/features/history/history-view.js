@@ -239,12 +239,14 @@ export function renderHistory() {
   const hero1 = picked.toSorted((left, right) => right.picked - left.picked)[0]?.heroId;
   const hero2 = board.rows.toSorted((left, right) => right.banned - left.banned)[0]?.heroId;
   app.innerHTML = `${scene(
-    [
-      figure(number(stats.seriesCount), t("Series played")),
-      figure(number(stats.gamesCount), t("Games played")),
-      figure(duration(stats.averageDurationSeconds), t("Average game")),
-      figure(formatDuration(stats.totalDurationSeconds), t("Total game time"))
-    ],
+    stats.seriesCount
+      ? [
+          figure(number(stats.seriesCount), t("Series played")),
+          figure(number(stats.gamesCount), t("Games played")),
+          figure(duration(stats.averageDurationSeconds), t("Average game")),
+          figure(formatDuration(stats.totalDurationSeconds), t("Total game time"))
+        ]
+      : [],
     [hero1, hero2].filter(Boolean)
   )}${note}
     ${stats.gamesCount ? dashboardHtml({ stats, board }) : rosterHtml()}

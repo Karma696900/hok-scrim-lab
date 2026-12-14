@@ -104,11 +104,13 @@ export function scrimsPage() {
   const scene = sceneHtml({
     title: t("HOK draft simulator and scrims"),
     text: t("Prepare a series, draft live and keep the history of every game."),
-    figures: [
-      [number(live), t("In progress")],
-      [number(total - live), t("Finished")],
-      [number(total), t("Total")]
-    ],
+    figures: total
+      ? [
+          [number(live), t("In progress")],
+          [number(total - live), t("Finished")],
+          [number(total), t("Total")]
+        ]
+      : [],
     actions: `<button type="button" class="btn btn--primary btn--lg" data-action="focus-new-series">${icon("plus")}${t("New series")}</button><a class="btn btn--lg" href="/live">${icon("bolt")}${t("Enter the room")}</a><button type="button" class="btn btn--lg btn--ghost" data-action="import-series">${icon("upload")}${t("Import series")}</button>`,
     salt: 0
   });
@@ -119,7 +121,7 @@ export function scrimsPage() {
         <section class="card card--flush sc-listing rise d-2"><div class="tabrow"><div class="tabs" role="tablist" aria-label="${t("Series")}">${tabs
           .map(
             ([id, label, count]) =>
-              `<button type="button" role="tab" aria-selected="${id === state.scrimTab}" class="${id === state.scrimTab ? "on" : ""}" data-action="scrim-tab" data-tab="${id}">${label}<em class="count">${count}</em></button>`
+              `<button type="button" role="tab" aria-selected="${id === state.scrimTab}" class="${id === state.scrimTab ? "on" : ""}" data-action="scrim-tab" data-tab="${id}">${label}${count ? `<em class="count">${count}</em>` : ""}</button>`
           )
           .join(
             ""

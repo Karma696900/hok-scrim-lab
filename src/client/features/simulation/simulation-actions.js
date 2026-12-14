@@ -2,7 +2,8 @@
 // Each takes the page's view object first (shared/bind-to.js).
 import { t } from "../../app/browser-i18n.js";
 import { paintStage, stageHero } from "../community/stage.js";
-import { pageHtml } from "./simulation-setup.js";
+import { paintDoors } from "../../domain/doors.js";
+import { SIM_DOORS, pageHtml } from "./simulation-setup.js";
 import { loadGame, loadHistory, loadPool } from "./simulation-load.js";
 import { enterFullscreen } from "./simulation-fullscreen.js";
 import { startRun } from "./simulation-run.js";
@@ -15,6 +16,7 @@ export function paint(view) {
   }
   view.root.innerHTML = pageHtml(view);
   paintStage(view.root, stageHero(4));
+  paintDoors(view.root, SIM_DOORS);
   // the board of a game in progress (or its grade) stays on top of the set-up screen
   if (view.run) {
     view.root.append(view.run.layer);

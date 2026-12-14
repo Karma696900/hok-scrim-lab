@@ -4,10 +4,9 @@
 // next free slot, so a whole game is about ten key presses.
 // The list is a table with a filter, a page of series and a summary by event; the editor of a series is
 // two panes: the series on the left (its fields, its buttons), the games on the right.
-import { icon } from "../../../shared/icons.js";
 import { pageRoot } from "../../app/view-wrapper.js";
 import { t } from "../../app/browser-i18n.js";
-import { gatePage } from "../../app/status-pages.js";
+import { drawGate } from "../../app/status-pages.js";
 import { bindTo } from "../../../shared/bind-to.js";
 import { onView as tournamentParts } from "./tournament-parts.js";
 import { onView as tournamentGame } from "./tournament-game.js";
@@ -61,14 +60,16 @@ export function createTournamentsPage({ hydration, api, tell, state }) {
     /** Draws the page into `app` (administrators only). */
     async show(app) {
       if (!view.state.auth.user?.isAdmin) {
-        app.innerHTML = gatePage({
-          crumb: `${t("Admin")}${icon("right")}${t("Tournaments")}`,
+        drawGate(app, {
           title: t("Tournaments"),
           message: view.state.auth.user
             ? t("This page is for administrators.")
             : t("Sign in with an administrator account to enter tournaments."),
           signedIn: Boolean(view.state.auth.user),
-          next: location.pathname
+          next: location.pathname,
+          text: t("The tournament games the statistics of the site are made from."),
+          doors: ["drafts", "meta", "tierList"],
+          offset: 21
         });
         return;
       }

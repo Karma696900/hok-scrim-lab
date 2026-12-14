@@ -17,8 +17,12 @@
 .sim-phone-only h2 {
   margin: 0 0 8px;
 }
+.sim-doors {
+  display: none;
+}
 @media (hover: hover) and (pointer: fine) {
-  .sim-phone-only {
+  .sim-phone-only,
+  .sim-doors {
     display: block;
   }
   .sim-columns {

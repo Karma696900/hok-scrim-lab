@@ -14,6 +14,7 @@ import { createFindPage } from "./find.js";
 import { createInboxPage } from "./inbox.js";
 import { createPlayerPage } from "./player.js";
 import { createReportsPage } from "./reports.js";
+import { doorsHtml, paintDoors } from "../../domain/doors.js";
 import { escapeHtml } from "../../lib/escape.js";
 import { t } from "../../app/browser-i18n.js";
 
@@ -84,8 +85,9 @@ export const needSignIn = (pane, view) => {
     t("Sign in to use the community features."),
     `<a class="btn btn--primary btn--sm" href="/login?next=${encodeURIComponent(location.pathname)}">${t("Sign in")}</a>`,
     "empty sign-in-prompt"
-  )}<section class="fd-how" aria-hidden="false">${steps}</section>`;
+  )}<section class="fd-how" aria-hidden="false">${steps}</section>${doorsHtml(["scrims", "tierList", "reflex"], offset)}`;
   paintStage(pane.root, hero);
+  paintDoors(pane.root, offset);
 };
 
 /** What this file does on the page: bindTo registers them on the view, so that the other files call them as view.name(...). */

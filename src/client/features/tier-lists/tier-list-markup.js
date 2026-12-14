@@ -153,12 +153,18 @@ function shelf(list, laneName) {
   return `<div class="tl-shelf" role="group" aria-label="${t("Tier lists")}">${cards.join("")}${cards.length ? `<button type="button" class="tl-card tl-card--new" data-action="create-tier-list">${icon("plus")}<b>${noPlus(t("New {laneName} tier list +", { laneName: escapeHtml(laneName) }))}</b></button>` : ""}</div>`;
 }
 
+/** How many lists a lane has, beside its name; nothing when it has none. */
+const countOf = value => {
+  const many = state.tierLists.filter(item => (item.lane ?? "all") === value).length;
+  return many ? `<small>${many}</small>` : "";
+};
+
 export function stage(list, laneName) {
   const lead = leadHero(list) ?? sceneHero(0);
   const tabs = `<div class="lane-tabs tier-lane-tabs" role="tablist" aria-label="${t("Lane of the tier list")}">${tierLaneOptions()
     .map(
       ([value, label]) =>
-        `<button class="lane-tab${state.tierLaneFilter === value ? " active" : ""}" role="tab" aria-selected="${state.tierLaneFilter === value}" data-action="tier-lane-filter" data-lane="${escapeHtml(value)}">${value === "all" ? "" : `<img src="${LANE_ICON_URLS[value]}" alt="" width="30" height="30">`}<span>${escapeHtml(label)}</span><small>${state.tierLists.filter(item => (item.lane ?? null) === (value === "all" ? null : value)).length}</small></button>`
+        `<button class="lane-tab${state.tierLaneFilter === value ? " active" : ""}" role="tab" aria-selected="${state.tierLaneFilter === value}" data-action="tier-lane-filter" data-lane="${escapeHtml(value)}">${value === "all" ? "" : `<img src="${LANE_ICON_URLS[value]}" alt="" width="30" height="30">`}<span>${escapeHtml(label)}</span>${countOf(value)}</button>`
     )
     .join("")}</div>`;
   return `<header class="page-head tl-stage keep-dark rise">${sceneArtSlot("tl-stage__art", lead)}<div class="tl-stage__top"><div class="tl-stage__title"><h1>${t("HOK tier list maker")}</h1><p>${t("Build, share and export rankings per lane. New Global heroes enter Unranked automatically.")}</p></div><div class="tl-stage__actions"><a class="btn btn--ghost btn--lg" href="/tier-list">${icon("crown")}${t("See the HOK tier list")}</a><button class="btn btn--primary btn--lg" data-action="create-tier-list">${icon("plus")}${noPlus(t("New {laneName} tier list +", { laneName: escapeHtml(laneName) }))}</button></div></div><div class="tl-stage__bottom">${tabs}${shelf(list, laneName)}</div></header>`;

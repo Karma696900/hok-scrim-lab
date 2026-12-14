@@ -1,0 +1,88 @@
+/* Three illustrated links under a page that has nothing to show yet (client/domain/doors.js). The picture is above the
+   text, never under it: the text is read on the flat surface of the card. */
+.doors {
+  margin-top: 20px;
+}
+.doors h2 {
+  margin-bottom: 14px;
+  color: var(--ink);
+  font-size: 22px;
+}
+.doors ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.doors li {
+  display: grid;
+  min-width: 0;
+}
+.door {
+  position: relative;
+  display: grid;
+  grid-template-rows: 210px auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-bg);
+  color: var(--ink);
+  overflow: hidden;
+}
+.door:hover {
+  border-color: var(--brand);
+}
+.door__art {
+  background: var(--panel-raised);
+  overflow: hidden;
+}
+.door__art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 66% 18%;
+}
+.door__text {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  padding: 18px 52px 20px 20px;
+}
+[dir="rtl"] .door__text {
+  padding: 18px 20px 20px 52px;
+}
+.door__text b {
+  font: 700 22px/1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.door__text span {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.door__go {
+  position: absolute;
+  inset-block-end: 22px;
+  inset-inline-end: 18px;
+  color: var(--brand-ink);
+}
+[dir="rtl"] .door__go {
+  transform: scaleX(-1);
+}
+@media (max-width: 900px) {
+  .doors ul {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .door {
+    grid-template-rows: none;
+    grid-template-columns: 116px minmax(0, 1fr);
+    min-height: 116px;
+  }
+  .door__text {
+    align-content: center;
+    padding-block: 14px;
+    padding-inline-start: 16px;
+  }
+  .door__text b {
+    font-size: 20px;
+  }
+}

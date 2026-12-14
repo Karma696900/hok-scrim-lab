@@ -52,11 +52,12 @@ export async function loadPosts(view) {
   view.posts = result.items;
   const active = [...query.keys()].length > 0;
   if (!active) {
-    setFigure(root, "fig-open", number(result.total));
+    setFigure(root, "fig-open", number(result.total), { hideZero: true });
     setFigure(
       root,
       "fig-regions",
-      new Set(view.posts.map(post => post.team.region).filter(Boolean)).size
+      new Set(view.posts.map(post => post.team.region).filter(Boolean)).size,
+      { hideZero: true }
     );
   }
   root.querySelector("#posts-count").innerHTML = t("{count} open", {

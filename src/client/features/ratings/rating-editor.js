@@ -4,9 +4,8 @@
 // sees these lists: everybody sees their result as the rating next to each lane on the page of a hero.
 // A work screen: the lane tabs on a low stage, the six tiers on the left and, beside them, the state of the
 // lane (its version, how the heroes are spread, the buttons, what was moved) with the heroes that wait.
-import { icon } from "../../../shared/icons.js";
 import { t } from "../../app/browser-i18n.js";
-import { gatePage } from "../../app/status-pages.js";
+import { drawGate } from "../../app/status-pages.js";
 import { escapeHtml } from "../../lib/escape.js";
 import { bindTo } from "../../../shared/bind-to.js";
 import { onView as ratingEditorParts } from "./rating-editor-parts.js";
@@ -36,8 +35,7 @@ export function createRatingsEditor({ api, tell, state }) {
     async show(app) {
       const user = view.state.auth.user;
       if (!user?.isEditor) {
-        app.innerHTML = gatePage({
-          crumb: `${t("Heroes & Builds")}${icon("right")}${t("Official ratings")}`,
+        drawGate(app, {
           title: t("Official ratings"),
           message: user
             ? t(
@@ -45,7 +43,10 @@ export function createRatingsEditor({ api, tell, state }) {
               )
             : t("Sign in to write the ratings of the heroes."),
           signedIn: Boolean(user),
-          next: location.pathname
+          next: location.pathname,
+          text: t("The tier of every hero in each lane, as the editors see it."),
+          doors: ["tierList", "heroes", "meta"],
+          offset: 17
         });
         return;
       }

@@ -3005,3 +3005,8 @@
 3170|{name}, tướng Honor of Kings
 3171|Còn được gọi là: {names}
 3172|Chưa đăng
+3174|Mở cho mọi người
+3173|Mọi tướng ở mọi đường, xếp hạng từ SS đến D.
+3175|Cách chơi từng tướng, do người chơi viết: lối lên đồ, combo và mẹo.
+3176|Hạng của từng tướng ở mỗi đường, theo đánh giá của ban biên tập.
+3177|Các ván đấu giải là nguồn số liệu thống kê của trang.

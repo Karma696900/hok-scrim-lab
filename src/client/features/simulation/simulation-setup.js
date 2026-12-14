@@ -4,6 +4,7 @@
 // hand slot by slot. Pure markup: the page keeps the choices in its view object.
 import { icon } from "../../../shared/icons.js";
 import { dateTime, t } from "../../app/browser-i18n.js";
+import { doorsHtml } from "../../domain/doors.js";
 import { laneName } from "../../domain/lanes.js";
 import { stageHero, stageHtml } from "../community/stage.js";
 import { CAMERA_HEIGHTS } from "./simulation-camera.js";
@@ -163,9 +164,12 @@ export function historyHtml(view) {
   }</section>`;
 }
 
+/** Where the heroes of the doors start in the roster. */
+export const SIM_DOORS = 29;
+
 /** On a computer (a mouse, no touch screen): the game is played on a phone or a tablet only (simulation.css). */
 const phoneOnlyHtml = () =>
-  `<section class="card sim-phone-only"><h2>${t("Play it on your phone")}</h2><p class="muted">${t("The Game Simulation is made for touch screens. Open this page on your phone or your tablet to play or watch a game.")}</p></section>`;
+  `<section class="card sim-phone-only"><h2>${t("Play it on your phone")}</h2><p class="muted">${t("The Game Simulation is made for touch screens. Open this page on your phone or your tablet to play or watch a game.")}</p></section><div class="sim-doors">${doorsHtml(["reflex", "situations", "scrims"], SIM_DOORS)}</div>`;
 
 /** The whole set-up screen. */
 export const pageHtml = view =>

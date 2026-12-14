@@ -121,11 +121,17 @@ export function communityFrame(view) {
   };
 }
 
-/** Writes a number into a figure of the stage, when it is on the screen. */
-export function setFigure(root, id, value) {
+/**
+ * Writes a number into a figure of the stage, when it is on the screen. `hideZero`: a figure about the whole community
+ * leaves the stage when it is zero (one about the person stays: "0 to answer" is an answer).
+ */
+export function setFigure(root, id, value, { hideZero = false } = {}) {
   const node = root.querySelector(`#${id}`);
   if (node) {
     node.textContent = String(value);
+    if (hideZero) {
+      node.closest("li").hidden = String(value) === "0";
+    }
   }
 }
 

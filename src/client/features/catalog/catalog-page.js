@@ -5,10 +5,9 @@
 // arcana are written with the stats list (so every stat is displayed properly), and carry tags. A stat is a
 // whole number, a number, a percentage or a choice (Melee or Ranged); a line of an item can be temporary and
 // can depend on conditions about the hero, and so can each of its passives and actives.
-import { icon } from "../../../shared/icons.js";
 import { escapeHtml as esc } from "../../lib/escape.js";
 import { t } from "../../app/browser-i18n.js";
-import { gatePage } from "../../app/status-pages.js";
+import { drawGate } from "../../app/status-pages.js";
 import { createCatalogDrafts } from "./catalog-drafts.js";
 import { createConditionsEditor } from "./conditions-editor.js";
 import { createTranslationsPanel } from "./translations.js";
@@ -92,14 +91,16 @@ export function createCatalogPage({ api, tell }) {
   return {
     async show(app, state) {
       if (!state.auth.user?.isAdmin) {
-        app.innerHTML = gatePage({
-          crumb: `${t("Admin")}${icon("right")}${t("Catalog")}`,
+        drawGate(app, {
           title: t("Catalog"),
           message: state.auth.user
             ? t("This page is for administrators.")
             : t("Sign in with an administrator account to enter the catalog."),
           signedIn: Boolean(state.auth.user),
-          next: location.pathname
+          next: location.pathname,
+          text: t("The stats, tags, items and arcana of the game."),
+          doors: ["items", "arcana", "spells"],
+          offset: 25
         });
         return;
       }

@@ -3005,3 +3005,8 @@
 3170|{name}, hero Honor of Kings
 3171|Juga dikenal sebagai: {names}
 3172|Belum diterbitkan
+3174|Terbuka untuk semua
+3173|Semua hero di setiap lane, diurutkan dari SS sampai D.
+3175|Cara memainkan setiap hero, ditulis oleh pemain: build, combo, dan tips.
+3176|Tier setiap hero di setiap lane, menurut para editor.
+3177|Pertandingan turnamen yang menjadi dasar statistik situs ini.

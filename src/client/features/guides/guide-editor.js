@@ -4,10 +4,9 @@
 // and how many builds and combos each has; on the right, for the chosen hero, three tabs: its two builds
 // (the pieces to pick from beside the build itself, which is checked live against the rules the server
 // applies when it is saved), its combos (combos.js) and an overview of the texts written for it.
-import { icon } from "../../../shared/icons.js";
 import { pageRoot } from "../../app/view-wrapper.js";
 import { t } from "../../app/browser-i18n.js";
-import { gatePage } from "../../app/status-pages.js";
+import { drawGate } from "../../app/status-pages.js";
 import { decodeBuild } from "../../../shared/build-model.js";
 import { createWorkbench } from "../build-lab/workbench.js";
 import { createComboEditor } from "./combos.js";
@@ -62,8 +61,7 @@ export function createGuideEditor({ hydration, api, tell, state }) {
     async show(app, wantedHero = null) {
       const user = view.state.auth.user;
       if (!user?.isEditor) {
-        app.innerHTML = gatePage({
-          crumb: `${t("Heroes & Builds")}${icon("right")}${t("Hero guides")}`,
+        drawGate(app, {
           title: t("Hero guides"),
           message: user
             ? t(
@@ -71,7 +69,10 @@ export function createGuideEditor({ hydration, api, tell, state }) {
               )
             : t("Sign in to write the guides of the heroes."),
           signedIn: Boolean(user),
-          next: location.pathname
+          next: location.pathname,
+          text: t("How to play each hero, written by players: builds, combos and tips."),
+          doors: ["heroes", "tierList", "meta"],
+          offset: 13
         });
         return;
       }

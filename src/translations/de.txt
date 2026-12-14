@@ -3005,3 +3005,8 @@
 3170|{name}, Held aus Honor of Kings
 3171|Auch bekannt als: {names}
 3172|Nicht veröffentlicht
+3174|Für alle offen
+3173|Alle Helden jeder Lane, von SS bis D eingestuft.
+3175|So spielt man jeden Helden, von Spielern geschrieben: Builds, Combos und Tipps.
+3176|Die Stufe jedes Helden in jeder Lane, aus Sicht der Redaktion.
+3177|Die Turnierspiele, aus denen die Statistiken der Seite entstehen.
