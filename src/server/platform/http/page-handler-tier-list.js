@@ -43,10 +43,7 @@ function describeBest(language, say, lane, month, best, season) {
         heroes
       })
     : tr(language, "Honor of Kings tier list, {when}: {heroes} on top.", { when, heroes });
-  return wholeSentences([
-    first,
-    tr(language, "Every hero from SS to D, ranked by hand.")
-  ]);
+  return wholeSentences([first, tr(language, "Every hero from SS to D, ranked by hand.")]);
 }
 
 /** The title, the description and the heroes of /tier-list or /tier-list/{lane}. */
