@@ -52,12 +52,12 @@ export const landingMarkup = (
   <div class="casino-board casino-board--demo" aria-hidden="true">${LANES.map(([, lane]) => `<div class="casino-slot"><div class="casino-square"><div class="casino-reel"><span class="casino-hero casino-hero--blank">?</span></div><span class="casino-square__lane">${laneLogos([lane], 22, { decorative: true })}</span></div></div>`).join("")}</div>
 </section>`;
 
-/** /casino/<id> when no roulette has that id (never made, or deleted after 7 days without use). */
+/** /casino/<id> when no roulette has that id (never made, or one of those purged before 2026-12-15). */
 export const missingMarkup = (
   view,
   { art = null } = {}
 ) => `<section class="casino casino--missing">
-  ${stage({ art, lead: t("This roulette does not exist or has expired."), actions: createButton() })}
+  ${stage({ art, lead: t("This roulette does not exist."), actions: createButton() })}
 </section>`;
 
 // what a lane can draw, for everyone (owner, 2026-11-07): its pool as small avatars, the drawn hero marked, a banned

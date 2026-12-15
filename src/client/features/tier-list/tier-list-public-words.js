@@ -1,8 +1,8 @@
 // public tier list, words: what the boards show, said in sentences, for the players who read and for the search
 // engines (owner, 2026-11-16: the page must come first on "hok tier list" and the questions around it). The best
-// heroes of each lane with the record of the first, and the questions players type, answered from the same list.
+// heroes of each lane, and the questions players type, answered from the same list (the editors' one).
 import { laneName } from "../../domain/lanes.js";
-import { currentLanguage, list, percentage, t } from "../../app/browser-i18n.js";
+import { currentLanguage, list, t } from "../../app/browser-i18n.js";
 
 const longDay = value =>
   new Intl.DateTimeFormat(currentLanguage(), { dateStyle: "long" }).format(
@@ -12,7 +12,7 @@ const longDay = value =>
 /** The heroes of a lane, best tier first. */
 const ranked = lane => lane.tiers.flatMap(tier => tier.heroes);
 
-/** "Best Clash Lane heroes right now: Dharma, Devara and Fuzi. Dharma has won 62 % of 29 tournament games…" */
+/** "Best Clash Lane heroes right now: Dharma, Devara and Fuzi." */
 export function laneSummary(view, lane) {
   const heroes = ranked(lane);
   if (!heroes.length) {
@@ -22,19 +22,7 @@ export function laneSummary(view, lane) {
     lane: laneName(lane.lane),
     heroes: list(heroes.slice(0, 3).map(hero => view.nameOf(hero.heroId)))
   });
-  const first = heroes[0];
-  const record =
-    first.source === "tournaments" && first.games
-      ? ` ${t(
-          "{hero} has won {rate} of {count, plural, one {# tournament game} other {# tournament games}}.",
-          {
-            hero: view.nameOf(first.heroId),
-            rate: percentage(first.winRate ?? 0, 0),
-            count: first.games
-          }
-        )}`
-      : "";
-  return `<p class="tlp-summary">${view.esc(best + record)}</p>`;
+  return `<p class="tlp-summary">${view.esc(best)}</p>`;
 }
 
 /** One question and its answer. */
@@ -53,7 +41,7 @@ export function questions(view) {
           })
         ),
         view.esc(
-          t("In this order: {heroes}. The list comes from tournament games.", {
+          t("In this order: {heroes}. The editors rank them by hand.", {
             heroes: list(
               ranked(own)
                 .slice(0, 3)
@@ -64,7 +52,7 @@ export function questions(view) {
       )
     : question(
         view.esc(t("What is the best hero in Honor of Kings right now?")),
-        `${view.esc(t("The best hero of each lane, from tournament games:"))} ${lanes
+        `${view.esc(t("The best hero of each lane, ranked by hand by the editors:"))} ${lanes
           .filter(lane => ranked(lane).length)
           .map(lane => `${view.esc(laneName(lane.lane))}: ${nameOf(ranked(lane)[0])}`)
           .join(" · ")}.`
@@ -77,14 +65,12 @@ export function questions(view) {
       ${question(
         view.esc(t("Is this tier list for Honor of Kings Global?")),
         view.esc(
-          t(
-            "Yes. It covers the global version of the game only: its heroes, their names and the tournaments played on it."
-          )
+          t("Yes. It covers the global version of the game only: its heroes and their names.")
         )
       )}
       ${question(
         view.esc(t("How often does the tier list change?")),
-        view.esc(t("With every tournament series entered on the site.") + updated)
+        view.esc(t("Whenever the editors change it.") + updated)
       )}
     </section>`;
 }

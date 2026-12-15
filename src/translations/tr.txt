@@ -3079,3 +3079,14 @@
 3246|Honor of Kings {lane} tier listesi, {when}: zirvede {heroes}.
 3247|Honor of Kings tier listesi, {when}: zirvede {heroes}.
 3248|SS'den D'ye tüm kahramanlar, turnuva maçlarına göre.
+3251|Burada kaydettiğiniz şey anında herkese açık tier list olur.
+3252|Sitenin editörleri her kahramanı koridor koridor, SS'ten (en iyi) D'ye kadar elle sıralar. Oyun değiştikçe listeyi değiştirirler: bu sayfa her zaman en son hâlini gösterir.
+3253|Henüz yerleştirmedikleri bir kahraman “Henüz sıralanmadı” altında bekler.
+3254|Her koridorun en iyi Honor of Kings Global kahramanları, SS'ten D'ye, sitenin editörleri tarafından elle sıralandı.
+3255|Bu sırayla: {heroes}. Editörler onları elle sıralar.
+3256|Her koridorun en iyi kahramanı, editörlerin elle sıralamasıyla:
+3257|Evet. Yalnızca oyunun global sürümünü kapsar: kahramanlarını ve adlarını.
+3258|Editörler her değiştirdiğinde.
+3259|SS'ten D'ye her kahraman, elle sıralandı.
+3260|Honor of Kings Global'ın her koridor için SS'den D'ye tier listesi, sitenin editörleri tarafından elle sıralanır.
+3261|Bağlantı kopyalandı · düzenleyebilir · tier listesi var olduğu sürece herkes için

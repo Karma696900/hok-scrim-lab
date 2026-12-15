@@ -63,7 +63,7 @@ export const API_ENDPOINTS = [
     pattern: at("/tier-list"),
     tool: "get_tier_list",
     summary:
-      "The public tier list of each lane: tournament results first, the editors' ratings for the heroes played too little."
+      "The public tier list of each lane, from SS to D, as the editors rank the heroes by hand."
   },
   {
     scope: "game",

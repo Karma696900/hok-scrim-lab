@@ -34,12 +34,8 @@ function ratingBadge(lane, tier, source) {
     return "";
   }
   const values = { lane: fullLaneName(lane), tier };
-  const label =
-    source === "tournaments"
-      ? t("Tier in {lane}: {tier}, from the tournament games", values)
-      : source === "editors"
-        ? t("Tier in {lane}: {tier}, from the editors (too few tournament games)", values)
-        : t("Rating in {lane}: {tier}", values);
+  // the tier of the public tier list, which the editors give by hand (/ratings)
+  const label = t("Rating in {lane}: {tier}", values);
   // the tier list of that lane, where the hero is placed among the others
   const page = TIER_PAGE[lane] ? `/tier-list/${TIER_PAGE[lane]}` : "/tier-list";
   return `<a class="hero-rating" href="${page}" data-tier="${escapeHtml(tier)}"${source ? ` data-source="${escapeHtml(source)}"` : ""} aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}">${escapeHtml(tier)}</a>`;

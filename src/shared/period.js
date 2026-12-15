@@ -43,13 +43,3 @@ export function defaultPeriod({ today, first = null }) {
   const to = today >= earliestEnd(from) ? today : earliestEnd(from);
   return { from, to };
 }
-
-/**
- * The period of the tier list: the last three months while tournaments go on. When the last game is older than a month
- * (nothing was entered since, or the season stopped), it is the three months that end on that game instead, so that the
- * list never empties by itself; `stale` then says that the page must tell its readers.
- */
-export function playedPeriod({ today, first = null, last = null }) {
-  const stale = Boolean(last) && last < addMonths(today, -1);
-  return { ...defaultPeriod({ today: stale ? last : today, first }), stale };
-}

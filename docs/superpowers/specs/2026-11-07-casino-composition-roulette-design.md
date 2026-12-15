@@ -74,7 +74,7 @@ The last 10 spins, newest first: the time, the five heroes, and which lanes were
 - **Validation** in `casino-domain.js`: known lanes only, hero ids that exist, at most 200 heroes per pool. Errors use the site's usual codes.
 - **No account, no cookie**: these routes never call `identity.ensureUser`. In `route-access.test.js` they are classified as public, with the key as their guard.
 - **Abuse**: new limiters, `casinoCreate` (20 an hour per address) and `casinoAction` (120 a minute per address). The polling `GET` uses the existing `media` limiter (1200 a minute).
-- **Cleanup**: a roulette untouched for 7 days is deleted. The server deletes them at start-up and then once a day.
+- **Cleanup**: none since 2026-12-15 (DECISIONS rev 53): a roulette is kept for ever. Until then, one untouched for 7 days was deleted.
 
 ## Client
 

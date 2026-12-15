@@ -36,7 +36,7 @@ export const ROUTES = [
     param: "section",
     title: message("HOK Tier List — best Honor of Kings heroes by lane | {site}"),
     description: message(
-      "The Honor of Kings Global tier list of every lane, from SS to D: ranked by tournament games, and by the editors for the heroes played too little."
+      "The Honor of Kings Global tier list of every lane, from SS to D, ranked by hand by the editors of the site."
     )
   },
   {

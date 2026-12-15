@@ -241,20 +241,39 @@ describe("tier list ownership and sharing", { skip }, () => {
     );
   });
 
-  test("an edit link of a tier list still works for one person only", async () => {
+  test("an edit link of a tier list works for everyone who has it, with no end date (owner, 2026-12-15)", async () => {
     const alice = app.browser();
     const { body: list } = await alice.post("/api/tier-lists", body);
     const invite = (await alice.post(`/api/tier-lists/${list.id}/invites`, { role: "editor" }))
       .body;
-    assert.equal(
-      (await app.browser().post("/api/invites/accept", { token: invite.token })).status,
-      200
+    assert.deepEqual(
+      { expiresAt: invite.expiresAt, maxUses: invite.maxUses },
+      { expiresAt: null, maxUses: null }
     );
-    assert.equal(
-      (await app.browser().post("/api/invites/accept", { token: invite.token })).status,
-      409,
-      "single use"
+    for (const person of [app.browser(), app.browser(), app.browser()]) {
+      const accepted = await person.post("/api/invites/accept", { token: invite.token });
+      assert.equal(accepted.status, 200, accepted.text);
+      assert.equal(accepted.body.role, "editor");
+    }
+    const [listed] = (await alice.get(`/api/tier-lists/${list.id}/sharing`)).body.invites;
+    assert.deepEqual(
+      { expiresAt: listed.expiresAt, maxUses: listed.maxUses },
+      { expiresAt: null, maxUses: null }
     );
+  });
+
+  test("an edit link of a tier list made before that rule (an end date, one use, used) still opens", async () => {
+    const alice = app.browser();
+    const { body: list } = await alice.post("/api/tier-lists", { ...body, name: "Old edit link" });
+    const invite = (await alice.post(`/api/tier-lists/${list.id}/invites`, { role: "editor" }))
+      .body;
+    await app.store.pool.query(
+      "UPDATE tier_list_invites SET expires_at = ?, max_uses = 1, uses = 1 WHERE tier_list_id = ?",
+      [Date.now() - 1000, list.id]
+    );
+    const editor = app.browser();
+    assert.equal((await editor.post("/api/invites/accept", { token: invite.token })).status, 200);
+    assert.equal((await editor.get(`/api/tier-lists/${list.id}`)).body.viewer.role, "editor");
   });
 
   test("an invitation link grants viewer or editor access, and can be revoked", async () => {
@@ -331,15 +350,14 @@ describe("tier list ownership and sharing", { skip }, () => {
     );
   });
 
-  test("expired invitations are refused", async () => {
+  test("expired invitations of a series are refused", async () => {
     const alice = app.browser();
-    const { body: list } = await alice.post("/api/tier-lists", body);
-    const invite = (await alice.post(`/api/tier-lists/${list.id}/invites`, { role: "editor" }))
-      .body;
-    await app.store.pool.query(
-      "UPDATE tier_list_invites SET expires_at = ? WHERE tier_list_id = ?",
-      [Date.now() - 1000, list.id]
-    );
+    const { body: series } = await alice.post("/api/series", CREATE_BODY);
+    const invite = (await alice.post(`/api/series/${series.id}/invites`, { role: "editor" })).body;
+    await app.store.pool.query("UPDATE series_invites SET expires_at = ? WHERE series_id = ?", [
+      Date.now() - 1000,
+      series.id
+    ]);
     assert.equal(
       (await app.browser().post("/api/invites/accept", { token: invite.token })).status,
       404

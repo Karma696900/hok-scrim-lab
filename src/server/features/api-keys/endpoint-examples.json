@@ -49,35 +49,16 @@
     "language": "en"
   },
   "/tier-list": {
-    "period": { "from": "2026-08-01", "to": "2026-10-31" },
-    "lastGame": "2026-10-15",
-    "stale": false,
-    "minGames": 10,
-    "totalGames": 120,
     "season": 15,
     "lanes": [
       {
         "lane": "Farm Lane",
         "slug": "farm",
-        "tiers": [
-          {
-            "label": "SS",
-            "heroes": [
-              {
-                "heroId": "h105",
-                "source": "tournaments",
-                "games": 48,
-                "winRate": 0.571,
-                "pickRate": 0.438,
-                "score": 0.62
-              }
-            ]
-          }
-        ],
+        "tiers": [{ "label": "SS", "heroes": [{ "heroId": "h105", "source": "editors" }] }],
         "unranked": ["h199"]
       }
     ],
-    "updatedAt": "2026-10-31T08:00:00.000Z"
+    "updatedAt": "2026-12-15"
   },
   "/catalog": {
     "stats": [{ "id": 1, "name": "Physical Attack" }],

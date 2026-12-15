@@ -51,7 +51,7 @@ export async function createInvite(ctx, kind, resourceId, ownerId, { role, ttlMs
     }
   }
   const token = `${spec.prefix}_${randomBytes(24).toString("base64url")}`;
-  const open = isOpenLink(kind, role);
+  const open = isOpenLink(kind);
   const expiresAt = open ? NEVER : Date.now() + ttlMs;
   await ctx.pool.execute(
     `INSERT INTO ${spec.invites} (token_hash, ${spec.fk}, role, created_by, created_at, expires_at, max_uses) VALUES (?, ?, ?, ?, ?, ?, ?)`,
@@ -74,9 +74,9 @@ export async function acceptInvite(ctx, token, userId) {
       [hashToken(token)]
     );
     const invite = invites[0];
-    // an open link (a view link of a tier list) has no end date and no number of uses, even one made
+    // an open link (any link of a tier list) has no end date and no number of uses, even one made
     // before that rule
-    const open = Boolean(invite) && isOpenLink(kind, invite.role);
+    const open = Boolean(invite) && isOpenLink(kind);
     if (!invite || invite.revoked || (!open && Number(invite.expires_at) <= Date.now())) {
       throw notFound("This invitation is not valid or has expired.");
     }
@@ -130,7 +130,7 @@ export async function listSharing(ctx, kind, resourceId, ownerId) {
     [resourceId]
   );
   const now = Date.now();
-  const live = invites.filter(row => isOpenLink(kind, row.role) || Number(row.expires_at) > now);
+  const live = invites.filter(row => isOpenLink(kind) || Number(row.expires_at) > now);
   return {
     members: members.map(row => ({
       userId: row.user_id,
@@ -139,7 +139,7 @@ export async function listSharing(ctx, kind, resourceId, ownerId) {
       picture: row.picture
     })),
     invites: live.map(row => {
-      const open = isOpenLink(kind, row.role);
+      const open = isOpenLink(kind);
       return {
         id: row.token_hash.slice(0, 12),
         role: row.role,

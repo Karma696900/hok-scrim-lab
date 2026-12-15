@@ -60,7 +60,7 @@ Messages come in the language of the request (`Accept-Language`).
 | Scope         | Address                                                                | What it reads                                                                               |
 | ------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | `game`        | `/heroes`                                                              | The heroes of the Global roster                                                             |
-|               | `/tier-list`                                                           | The public tier list of each lane (tournaments first, then the editors' ratings)            |
+|               | `/tier-list`                                                           | The public tier list of each lane, ranked by hand by the editors                            |
 |               | `/heroes/:id`                                                          | One hero: sheet, skills, builds, combos, official ratings, competitive figures              |
 |               | `/catalog`                                                             | Items, arcana, battle spells, stats and tags                                                |
 |               | `/catalog/:family`, `/catalog/:family/:id`                             | One family (`items`, `arcana`, `spells`, `stats`, `tags`), or one piece of it by its number |

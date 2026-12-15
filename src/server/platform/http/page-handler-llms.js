@@ -12,7 +12,7 @@ export const llmsText = base =>
     `- [Heroes](${base}/heroes): every hero of the Global version with lane, class, skills, artwork and patch history`,
     `- [Counters of a hero](${base}/heroes/arli/counters): who beats a hero, whom it beats and who it wins with, from tournament games (one page per hero played enough: ${base}/heroes/<name>/counters)`,
     `- [Patch notes](${base}/patch-notes): the balance changes of the season, hero by hero, with the numbers before and after (one page per season: ${base}/patch-notes/s15)`,
-    `- [Tier list](${base}/tier-list): the heroes of every lane from SS to D, ranked by tournament games (one page per lane: ${base}/tier-list/clash, /jungle, /mid, /farm, /roam)`,
+    `- [Tier list](${base}/tier-list): the heroes of every lane from SS to D, ranked by hand by the site's editors (one page per lane: ${base}/tier-list/clash, /jungle, /mid, /farm, /roam)`,
     `- [Tier list maker](${base}/tier-lists): make and share your own tier list`,
     `- [Build lab](${base}/build-lab): try a build, items and arcana with the computed stats`,
     `- [Items](${base}/items), [Arcana](${base}/arcana), [Spells](${base}/spells): the game data, one page per piece (${base}/items/<id>)`,

@@ -1,5 +1,5 @@
 // The roulettes in the database: made, read back, changed only from the version that was read (two control devices at
-// once never overwrite each other), and deleted after 7 days without use.
+// once never overwrite each other), and kept for ever.
 import assert from "node:assert/strict";
 import { after, describe, test } from "node:test";
 import { startTestServer } from "../../../testing/test-app.js";
@@ -42,20 +42,13 @@ describe("the casino store", { skip }, () => {
     assert.deepEqual((await app.store.readCasino(id)).state.banned, ["first"]);
   });
 
-  test("a roulette untouched for 7 days is purged", async () => {
-    const now = Date.now() + 100 * DAY;
+  test("a roulette is never deleted, however long it stays untouched (owner, 2026-12-15)", async () => {
     const old = newId();
-    const recent = newId();
     await app.store.createCasino(
       { id: old, keyHash: "c".repeat(64), state: emptyState(pools) },
-      now - 7 * DAY - 1
+      Date.now() - 400 * DAY
     );
-    await app.store.createCasino(
-      { id: recent, keyHash: "d".repeat(64), state: emptyState(pools) },
-      now - 6 * DAY
-    );
-    assert.ok((await app.store.purgeCasinos(now)) >= 1);
-    assert.equal(await app.store.readCasino(old), null);
-    assert.ok(await app.store.readCasino(recent));
+    assert.equal(app.store.purgeCasinos, undefined, "the store has no purge of roulettes");
+    assert.ok(await app.store.readCasino(old));
   });
 });

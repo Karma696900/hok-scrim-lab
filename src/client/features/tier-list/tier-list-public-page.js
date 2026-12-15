@@ -1,6 +1,6 @@
 // The public tier list (/tier-list, /tier-list/{lane}): the heroes of each lane from SS to D, as
-// the server computes them (server/features/tier-lists/public-tier-list.js): tournament games
-// first, the editors' ratings for the heroes played too little. The server
+// the server serves them (server/features/tier-lists/public-tier-list.js): the editors' ratings,
+// placed by hand on /ratings. The server
 // draws the page for search engines; this module draws it again with the same answer and keeps the
 // lane tabs on their own addresses.
 import { pageRoot } from "../../app/view-wrapper.js";

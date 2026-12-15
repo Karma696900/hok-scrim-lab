@@ -3079,3 +3079,14 @@
 3247|Tier list Honor of Kings, {when}: {heroes} dẫn đầu.
 3248|Mọi tướng từ SS đến D, theo các trận giải đấu.
 3187|Ai khắc chế {name}, đối thủ dễ thắng và đồng đội tốt nhất, theo các trận giải đấu.
+3251|Những gì bạn lưu ở đây lập tức trở thành tier list công khai.
+3252|Biên tập viên của trang xếp hạng từng tướng bằng tay, theo từng đường, từ SS (mạnh nhất) đến D. Họ thay đổi danh sách mỗi khi trò chơi thay đổi: trang này luôn hiển thị phiên bản mới nhất.
+3253|Tướng chưa được xếp sẽ nằm ở mục “Chưa xếp hạng”.
+3254|Những tướng Honor of Kings Global mạnh nhất ở từng đường, từ SS đến D, do biên tập viên của trang xếp hạng bằng tay.
+3255|Theo thứ tự: {heroes}. Biên tập viên xếp hạng họ bằng tay.
+3256|Tướng mạnh nhất mỗi đường, do biên tập viên xếp hạng bằng tay:
+3257|Đúng. Danh sách chỉ dành cho phiên bản toàn cầu của trò chơi: các tướng và tên của họ.
+3258|Mỗi khi biên tập viên thay đổi.
+3259|Mọi tướng từ SS đến D, được xếp hạng bằng tay.
+3260|Tier list Honor of Kings Global của mọi đường, từ SS đến D, được biên tập viên của trang xếp hạng thủ công.
+3261|Đã sao chép liên kết · có thể chỉnh sửa · cho mọi người, miễn là tier list còn tồn tại

@@ -663,3 +663,18 @@ Le propriétaire veut sortir sur toutes les recherches « HOK » (hors site offi
 - **Titres de 60 caractères au plus, descriptions de 158 au plus** (`page-description.js` ne coupe jamais une phrase), les mots cherchés d'abord. Le titre de la tier list est fait par un seul fichier (`shared/tier-list-title.js`) : le navigateur remplaçait celui du serveur par un titre général sans la saison.
 - **La page d'un objet** dit en phrases son prix, ce qu'il donne, ce qu'il permet de fabriquer et les héros dont le build recommandé le contient.
 - **La tier list ne se vide plus** quand les tournois s'arrêtent : si la dernière partie date de plus d'un mois, la période devient les trois mois qui finissent ce jour-là, et la page l'écrit (`shared/period.js`, `playedPeriod`). `/popular` garde sa période d'avant.
+
+## Révision n°52 — la tier list publique est celle des éditeurs, et rien d'autre (15 décembre)
+
+Le propriétaire : « je ne veux pas de la tier list générée à partir des tournois, je veux juste /ratings que j'ai fait à la main, et que je peux modifier à n'importe quel moment ».
+
+- `/tier-list`, ses cinq voies, la fiche d'un héros, l'API et les textes pour les moteurs lisent **uniquement** les listes de `/ratings` : le tier et l'ordre que l'éditeur a donnés. Un héros de la voie qu'il n'a pas placé est « pas encore classé ». La date « mise à jour » est celle du dernier enregistrement.
+- Plus de calcul à partir des parties ni de cache : deux lectures courtes, donc un enregistrement se voit aussitôt. L'éditeur ne montre plus de héros grisés « classés par les tournois ». La période « trois mois » et l'avertissement des parties anciennes (révision 51) disparaissent avec. Les statistiques de tournoi restent sur la fiche d'un héros et dans « Populaire ».
+
+## Révision n°53 — rien n'expire : ni les roulettes, ni les liens d'une tier list (15 décembre)
+
+Le propriétaire : « les tier lists ne doivent pas expirer du tout », « pareil aussi pour les roulettes ». Trois compositions de son équipe (`/casino/<id>`) avaient été effacées vers le 6 décembre, sept jours après leur dernier changement.
+
+- **Roulettes** : plus aucune purge. `purgeCasinos` et son appel horaire disparaissent ; une roulette reste tant que la base existe. La page d'une adresse inconnue dit « Cette roulette n'existe pas. ». Les trois compositions ont été remises en base à partir de la sauvegarde chiffrée du 6 décembre, avec leurs adresses et leurs clés d'origine.
+- **Liens d'une tier list** : le lien « modifier » suit la règle du lien « voir » (révision du 14 novembre) : sans date de fin ni nombre d'usages, pour tous ceux qui l'ont, tant que la liste existe. Le propriétaire de la liste peut toujours le révoquer par l'API. Les anciens liens « modifier » (7 jours, un seul usage) s'ouvrent aussi. Les liens d'une série gardent leur date de fin et leur usage unique.
+- Les tier lists elles-mêmes n'étaient pas effacées : celles d'un invité restent même quand l'invité est purgé (déjà la règle de `purgeExpired`).

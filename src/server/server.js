@@ -162,16 +162,9 @@ const stopDetailsSchedule = startDetailsSchedule({
   logger,
   startupDelayMs: config.detailsSyncStartupDelayMs
 });
-// the roulettes of /casino untouched for 7 days, at start-up and then with the hourly purge
-const purgeCasinos = () =>
-  store
-    .purgeCasinos()
-    .then(count => count && logger.info("purged roulettes", { count }))
-    .catch(error => logger.warn("roulette purge failed", { message: error.message }));
-purgeCasinos();
+// the hourly purge of the sessions that ended (the roulettes of /casino are never purged: owner, 2026-12-15)
 const purgeTimer = setInterval(
   () => {
-    purgeCasinos();
     store
       .purgeExpired()
       .then(result => {

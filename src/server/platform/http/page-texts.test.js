@@ -123,24 +123,23 @@ const HEROES = [
   { id: 3, name: "Kongming", lanes: ["Mid Lane"] },
   { id: 4, name: "Lam", lanes: ["Jungle"] }
 ];
-const LIST = {
-  updatedAt: "2026-11-10",
-  lanes: [
+// the editors' lists (/ratings): the public tier list is them and nothing else
+const RATED = new Map([
+  [
+    "Mid Lane",
     {
-      lane: "Mid Lane",
       tiers: [
-        { label: "SS", heroes: [{ heroId: 1 }, { heroId: 2 }] },
-        { label: "S", heroes: [{ heroId: 3 }] }
-      ]
-    },
-    { lane: "Jungle", tiers: [{ label: "SS", heroes: [{ heroId: 4 }] }] }
-  ]
-};
+        { label: "SS", heroes: [1, 2] },
+        { label: "S", heroes: [3] }
+      ],
+      updatedAt: 0
+    }
+  ],
+  ["Jungle", { tiers: [{ label: "SS", heroes: [4] }], updatedAt: Date.parse("2026-11-10") }]
+]);
 const tierStore = {
-  competitiveSummary: async () => ({ first: "2026-08-01", last: "2026-11-10" }),
-  listOfficialTierLists: async () => new Map(),
-  readHeroes: async () => HEROES,
-  rememberCompetitive: async () => LIST
+  listOfficialTierLists: async () => RATED,
+  readHeroes: async () => HEROES
 };
 const tierPage = address =>
   describeTierList({ store: tierStore }, matchRoute(address), "en", say, localized);
@@ -159,11 +158,13 @@ describe("the description of the public tier list", () => {
     const mid = await tierPage("/tier-list/mid");
     assert.equal(new Set([all.description, jungle.description, mid.description]).size, 3);
     assert.match(jungle.description, /Lam/);
+    assert.match(all.description, /ranked by hand\.$/);
+    assert.doesNotMatch(all.description, /tournament/i);
   });
 });
 
 describe("the title of the public tier list", () => {
-  const withSeason = { ...tierStore, rememberCompetitive: async () => ({ ...LIST, season: 15 }) };
+  const withSeason = { ...tierStore, currentSeason: async () => 15 };
   const page = (store, address) =>
     describeTierList({ store }, matchRoute(address), "en", say, localized);
 

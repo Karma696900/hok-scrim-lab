@@ -141,7 +141,8 @@ describe("the casino markup", () => {
 
   test("the missing roulette offers to create one", () => {
     const html = missingMarkup(view);
-    assert.match(html, /This roulette does not exist or has expired/);
+    assert.match(html, /This roulette does not exist\./);
+    assert.doesNotMatch(html, /expired/);
     assert.match(html, /data-action="casino-create"/);
   });
 

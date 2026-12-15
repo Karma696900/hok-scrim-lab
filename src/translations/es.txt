@@ -3079,3 +3079,14 @@
 3246|Tier list de Honor of Kings {lane}, {when}: {heroes} en cabeza.
 3247|Tier list de Honor of Kings, {when}: {heroes} en cabeza.
 3248|Todos los héroes de SS a D, según las partidas de torneo.
+3251|Lo que guardas aquí se convierte al instante en la tier list pública.
+3252|Los editores del sitio clasifican a mano cada héroe, línea por línea, de SS (el mejor) a D. Cambian la lista cada vez que el juego cambia: esta página muestra siempre su última versión.
+3253|Un héroe que aún no han colocado espera en «Aún sin clasificar».
+3254|Los mejores héroes de Honor of Kings Global en cada línea, de SS a D, clasificados a mano por los editores del sitio.
+3255|En este orden: {heroes}. Los editores los clasifican a mano.
+3256|El mejor héroe de cada línea, clasificado a mano por los editores:
+3257|Sí. Solo cubre la versión global del juego: sus héroes y sus nombres.
+3258|Cada vez que los editores la modifican.
+3259|Cada héroe de SS a D, clasificado a mano.
+3260|La tier list de Honor of Kings Global de cada línea, de SS a D, clasificada a mano por los editores del sitio.
+3261|Enlace copiado · puede editar · para todos, mientras exista la tier list

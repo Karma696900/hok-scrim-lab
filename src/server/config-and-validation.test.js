@@ -342,9 +342,9 @@ describe("validation", () => {
     assert.throws(() => parseInviteRequest({ maxUses: 0 }));
   });
 
-  test("only the view links of tier lists are open to everyone for ever", () => {
+  test("only the links of tier lists, to view or to edit, are open to everyone for ever", () => {
     assert.equal(isOpenLink("tierList", "viewer"), true);
-    assert.equal(isOpenLink("tierList", "editor"), false);
+    assert.equal(isOpenLink("tierList", "editor"), true);
     assert.equal(isOpenLink("series", "viewer"), false);
     assert.equal(isOpenLink("series", "editor"), false);
   });

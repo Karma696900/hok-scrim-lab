@@ -11,9 +11,6 @@
   color: var(--muted);
   font-size: 14px;
 }
-.tlp-stage .tlp-stale {
-  margin: 4px 0 8px;
-}
 /* six tabs (every lane, then each lane): a grid that folds instead of one row that overflows */
 .tlp-tabs {
   grid-auto-flow: row;
@@ -69,11 +66,6 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.tlp-hero small {
-  color: var(--muted);
-  font-size: 13px;
-  font-variant-numeric: tabular-nums;
-}
 .tlp-unranked {
   margin: 0;
   color: var(--muted);
@@ -123,8 +115,5 @@
 @media (max-width: 640px) {
   .tlp-hero {
     width: 64px;
-  }
-  .tlp-hero small {
-    display: none;
   }
 }

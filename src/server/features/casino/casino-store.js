@@ -1,6 +1,6 @@
 // The roulettes in the database (spec 2026-11-07 casino): one row each, the state as JSON, changed only from the
-// version that was read, and purged 7 days after the last change.
-const KEEP_MS = 7 * 24 * 60 * 60 * 1000;
+// version that was read. A roulette is kept for ever (owner, 2026-12-15: teams come back to their compositions weeks
+// later; until then they were purged 7 days after the last change).
 
 const rowToRoll = row => ({
   id: row.id,
@@ -36,14 +36,6 @@ export function createCasinoStore({ pool }) {
         [JSON.stringify(state), now, id, version]
       );
       return result.affectedRows === 1;
-    },
-
-    /** Deletes the roulettes untouched for 7 days; returns how many. */
-    async purgeCasinos(now = Date.now()) {
-      const [result] = await pool.execute("DELETE FROM casino_rolls WHERE updated_at < ?", [
-        now - KEEP_MS
-      ]);
-      return result.affectedRows;
     }
   };
 }

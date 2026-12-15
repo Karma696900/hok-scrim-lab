@@ -154,7 +154,7 @@ export function registerHeroSheetRoutes(ctx) {
         builds,
         profile,
         // the tier of the hero in each of its lanes (SS to D), as the public tier list gives it, and
-        // where it comes from: "tournaments" (played enough) or "editors" (their rating)
+        // where it comes from: "editors" (the ratings of /ratings, the only source of the tier list)
         ratings: tiers.ratings,
         ratingSources: tiers.sources,
         // the combos the editors wrote for the hero, in their order (steps are skills of `details`)

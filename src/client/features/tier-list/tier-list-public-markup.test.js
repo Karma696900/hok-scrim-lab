@@ -1,5 +1,6 @@
 // The words of the public tier list that search engines read: the season in the heading, the best heroes of each lane
-// in a sentence, and the questions players type ("best hero honor of kings", "best jungle hero").
+// in a sentence, and the questions players type ("best hero honor of kings", "best jungle hero"). The list is the
+// editors' one, ranked by hand (owner, 2026-12-15): the page never speaks of tournament games.
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 import { installFakeDom } from "../../../testing/fake-dom.js";
@@ -23,12 +24,10 @@ const lane = (name, slug, heroes) => ({
 const DATA = {
   season: 15,
   updatedAt: "2026-11-10",
-  totalGames: 120,
-  minGames: 10,
   lanes: [
     lane("Clash Lane", "clash", [
-      { heroId: "1", source: "tournaments", games: 29, winRate: 0.62 },
-      { heroId: "2", source: "tournaments", games: 20, winRate: 0.55 },
+      { heroId: "1", source: "editors" },
+      { heroId: "2", source: "editors" },
       { heroId: "3", source: "editors" }
     ]),
     lane("Jungle", "jungle", [{ heroId: "4", source: "editors" }])
@@ -71,25 +70,20 @@ describe("the public tier list says in words what it shows", () => {
     }
   });
 
-  test("a list whose last game is old says so plainly, a fresh one does not", () => {
+  test("it says the editors rank the heroes by hand, never a number of tournament games", () => {
     const page = view();
     page.root = { innerHTML: "" };
     page.paint();
-    assert.doesNotMatch(page.root.innerHTML, /tlp-stale/);
-    page.data = { ...DATA, stale: true, lastGame: "2026-10-15" };
-    page.paint();
-    assert.match(text(page.root.innerHTML), /was played on October 15, 2026/);
+    const words = text(page.root.innerHTML);
+    assert.match(words, /ranked by hand/);
+    assert.match(words, /Updated on November 10, 2026/);
+    assert.doesNotMatch(words, /tournament/i);
+    assert.doesNotMatch(page.root.innerHTML, /tlp-stale|<small>/);
   });
 
-  test("each lane names its best heroes in order, and the record of the first", () => {
+  test("each lane names its best heroes in the editors' order", () => {
     const words = text(view().laneSummary(DATA.lanes[0]));
     assert.match(words, /Best Clash Lane heroes right now: Dharma, Devara(,)? and Fuzi\./);
-    assert.match(words, /Dharma has won 62\s?% of 29 tournament games\./);
-  });
-
-  test("a lane ranked by the editors alone says no tournament record", () => {
-    const words = text(view().laneSummary(DATA.lanes[1]));
-    assert.match(words, /Best Jungle heroes right now: Lam\./);
     assert.doesNotMatch(words, /has won/);
   });
 
@@ -101,6 +95,8 @@ describe("the public tier list says in words what it shows", () => {
     assert.match(words, /Is this tier list for Honor of Kings Global\?/);
     assert.match(words, /How often does the tier list change\?/);
     assert.match(words, /November 10, 2026/);
+    assert.match(words, /ranked by hand/);
+    assert.doesNotMatch(words, /tournament games/);
   });
 
   test("on the page of a lane, the first question is about that lane", () => {

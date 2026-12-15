@@ -3079,3 +3079,14 @@
 3246|Tier list Honor of Kings {lane}, {when}: {heroes} di puncak.
 3247|Tier list Honor of Kings, {when}: {heroes} di puncak.
 3248|Semua hero dari SS ke D, menurut game turnamen.
+3251|Apa yang Anda simpan di sini langsung menjadi tier list publik.
+3252|Editor situs memeringkat setiap hero secara manual, lane demi lane, dari SS (terbaik) sampai D. Mereka mengubah daftar setiap kali game berubah: halaman ini selalu menampilkan versi terbaru mereka.
+3253|Hero yang belum mereka tempatkan menunggu di “Belum diperingkat”.
+3254|Hero Honor of Kings Global terbaik di setiap lane, dari SS sampai D, diperingkat manual oleh editor situs.
+3255|Dengan urutan ini: {heroes}. Editor memeringkat mereka secara manual.
+3256|Hero terbaik di setiap lane, diperingkat manual oleh editor:
+3257|Ya. Hanya mencakup versi global game: hero-nya dan nama mereka.
+3258|Setiap kali editor mengubahnya.
+3259|Setiap hero dari SS sampai D, diperingkat manual.
+3260|Tier list Honor of Kings Global untuk setiap lane, dari SS sampai D, disusun manual oleh editor situs.
+3261|Tautan disalin · bisa mengedit · untuk semua orang, selama tier list masih ada

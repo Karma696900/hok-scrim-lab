@@ -3079,3 +3079,14 @@
 3247|Honor of Kings Tierliste, {when}: {heroes} ganz oben.
 3248|Alle Helden von SS bis D, nach Turnierspielen.
 3187|Konter, gute Gegner und beste Partner von {name}, aus Turnierspielen.
+3251|Was du hier speicherst, ist sofort die öffentliche Tierliste.
+3252|Die Redaktion der Seite stuft jeden Helden von Hand ein, Lane für Lane, von SS (am besten) bis D. Sie ändert die Liste, sobald sich das Spiel ändert: Diese Seite zeigt immer ihre neueste Fassung.
+3253|Ein Held, den sie noch nicht eingeordnet haben, steht unter „Noch nicht eingestuft“.
+3254|Die besten Honor of Kings Global Helden jeder Lane, von SS bis D, von der Redaktion der Seite von Hand eingestuft.
+3255|In dieser Reihenfolge: {heroes}. Die Redaktion stuft sie von Hand ein.
+3256|Der beste Held jeder Lane, von der Redaktion von Hand eingestuft:
+3257|Ja. Sie gilt nur für die globale Version des Spiels: ihre Helden und deren Namen.
+3258|Immer dann, wenn die Redaktion sie ändert.
+3259|Jeder Held von SS bis D, von Hand eingestuft.
+3260|Die Honor of Kings Global Tierliste jeder Lane, von SS bis D, von der Redaktion der Seite von Hand erstellt.
+3261|Link kopiert · Bearbeiten erlaubt · für alle, solange die Tier List existiert
